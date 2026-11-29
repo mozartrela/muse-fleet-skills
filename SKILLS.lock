@@ -1,6 +1,6 @@
 {
   "version": "4.1",
-  "file_count": 440,
+  "file_count": 441,
   "files": {
     "__init__.py": "b03f7e9c3d7b0ce180435324a1438ac5a12f99ea60d4aef731c7363c8d23cb99",
     "AGENTS.md": "87d6a18801adc2774a3a50b1066a22c55fd05703b8be2c5b5b1af7353e193ddf",
@@ -22,7 +22,8 @@
     "docs\\USER.md": "58da2f9bd16887b31fd44fc0fbad52b9e11fdbcb5650371ab6a7843b0ee4068a",
     "FLEET-GATE.md": "a3412873ee4d945ac6de48ed47801c0c7eb8da07d8ffe28603f726d33d9f9e09",
     "fleet.py": "f8a2cc3b5d836a8a3e307941e94a81d942b2890cfe4618cf599c0b40cfa8a849",
-    "fleet_init.py": "b9f5dd5872a81860fa92d2835c857a76f14b57fa20086aff1f52e3c4ea4f8101",
+    "fleet_audit.py": "743b59acfd8ba5de852f011f5277e25a83cb4c73ca41f3fd69b6afda2db90dc1",
+    "fleet_init.py": "c36d1148d7804979a5c7ce2bafcf4c67b6ce2e2b22b7064ca43c4f6cbbbedf09",
     "FLOWMAP.md": "3f516d057e86683fbb3b61f256961604c373f4ec1ea4af4d99517664dbf556d0",
     "GUIDE.md": "096abf1c6da004236853a37347ea8bd8b49a1dd12a9195d536d16557220073cd",
     "hermes-bridge\\adapter.py": "302668495ac37acc05061cdca50c9d4f1f103e01c796d1e371fc2bedb0366be0",
@@ -443,5 +444,5 @@
     "WHY-FLEET.md": "f3d72d1b1d99291f8e822a98ddbebc8b6544464ab180d97909a68eeab6bbfb11",
     "workflows\\README.md": "5e43cbd5afaae375e5be14d408e5fee9feb9c8581c73003a76b48fc1e5a57fa5"
   },
-  "manifest_sha256": "74c2fb01277f1611cf3554cfe71216622f34bf6b76aec62bd599edb4c7894d68"
+  "manifest_sha256": "574dfcfdebfeb2b468c488b6673b304d07adbb8a2c698e5b12ccb487ced95f9a"
 }
