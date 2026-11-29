@@ -1,6 +1,6 @@
 {
   "version": "4.1",
-  "file_count": 437,
+  "file_count": 439,
   "files": {
     "__init__.py": "b03f7e9c3d7b0ce180435324a1438ac5a12f99ea60d4aef731c7363c8d23cb99",
     "AGENTS.md": "87d6a18801adc2774a3a50b1066a22c55fd05703b8be2c5b5b1af7353e193ddf",
@@ -20,6 +20,8 @@
     "docs\\TIME.md": "6d97c41a3441ee7813163801eab3f1bcbe05922350fa6f1449054799519faa36",
     "docs\\TOOLS.md": "d9270629ef0b89784b296e3da142e8ff9a865476e8c4dfafd33a117c1a83edc4",
     "docs\\USER.md": "58da2f9bd16887b31fd44fc0fbad52b9e11fdbcb5650371ab6a7843b0ee4068a",
+    "FLEET-GATE.md": "09d8009f20a83b9d0200978b8f08549d1bb7e44ad5d364a65568e52aec815a8e",
+    "fleet.py": "f8a2cc3b5d836a8a3e307941e94a81d942b2890cfe4618cf599c0b40cfa8a849",
     "FLOWMAP.md": "3f516d057e86683fbb3b61f256961604c373f4ec1ea4af4d99517664dbf556d0",
     "GUIDE.md": "096abf1c6da004236853a37347ea8bd8b49a1dd12a9195d536d16557220073cd",
     "hermes-bridge\\adapter.py": "302668495ac37acc05061cdca50c9d4f1f103e01c796d1e371fc2bedb0366be0",
@@ -440,5 +442,5 @@
     "WHY-FLEET.md": "f3d72d1b1d99291f8e822a98ddbebc8b6544464ab180d97909a68eeab6bbfb11",
     "workflows\\README.md": "5e43cbd5afaae375e5be14d408e5fee9feb9c8581c73003a76b48fc1e5a57fa5"
   },
-  "manifest_sha256": "cdd724f030a673d46050a4c8cb924af40c1b06dcaadf6ff13d837715d733a6a4"
+  "manifest_sha256": "8efb2b3990505b1d5feb063e150486153861bf974c218c4a1eaa5412a8743db5"
 }
