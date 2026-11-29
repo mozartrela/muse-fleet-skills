@@ -27,7 +27,7 @@
     "GUIDE.md": "096abf1c6da004236853a37347ea8bd8b49a1dd12a9195d536d16557220073cd",
     "hermes-bridge\\adapter.py": "302668495ac37acc05061cdca50c9d4f1f103e01c796d1e371fc2bedb0366be0",
     "hermes-bridge\\README.md": "328d46ffe3e662bcecb840d1d3332c41876c920fa30a1a453958e753cd9d1817",
-    "HUNTER.md": "52f5629bb33c6c9a02e64e2930e4d0a08afcc5aebe6d9790f6bdb76018d30daf",
+    "HUNTER.md": "8d58a1f451f0ca2cbc119655dce41982b055c9d023dc8dca78b7a5f1e167ffaa",
     "IDENTITY.md": "05202dfb359ede3ddd94f652db477c46d4ffedb52c0ac1ddd8fcf6c59970a866",
     "INDEX.md": "336d88299c293ab5455c074cef996ae5330b2f70e00a7f758f372e4b82eadb01",
     "README.md": "b228130eed4523f0752b8f9ef1a9ca295ed732a5bc2e7b24620f0a88ae0c76cb",
@@ -443,5 +443,5 @@
     "WHY-FLEET.md": "f3d72d1b1d99291f8e822a98ddbebc8b6544464ab180d97909a68eeab6bbfb11",
     "workflows\\README.md": "5e43cbd5afaae375e5be14d408e5fee9feb9c8581c73003a76b48fc1e5a57fa5"
   },
-  "manifest_sha256": "65d01e50f883e0128ba57f08415b572a268cf1b22ad391bcd8105a653dfa43fb"
+  "manifest_sha256": "74c2fb01277f1611cf3554cfe71216622f34bf6b76aec62bd599edb4c7894d68"
 }
