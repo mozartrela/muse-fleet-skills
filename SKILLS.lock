@@ -1,6 +1,6 @@
 {
   "version": "4.1",
-  "file_count": 444,
+  "file_count": 445,
   "files": {
     "__init__.py": "b03f7e9c3d7b0ce180435324a1438ac5a12f99ea60d4aef731c7363c8d23cb99",
     "AGENTS.md": "87d6a18801adc2774a3a50b1066a22c55fd05703b8be2c5b5b1af7353e193ddf",
@@ -25,6 +25,7 @@
     "fleet.py": "f8a2cc3b5d836a8a3e307941e94a81d942b2890cfe4618cf599c0b40cfa8a849",
     "fleet_audit.py": "743b59acfd8ba5de852f011f5277e25a83cb4c73ca41f3fd69b6afda2db90dc1",
     "fleet_init.py": "c36d1148d7804979a5c7ce2bafcf4c67b6ce2e2b22b7064ca43c4f6cbbbedf09",
+    "fleet_mission.py": "b731b73d45a0db10ddafba96a15c71beeaec14146a2d85f70de2812fe7214bc1",
     "fleet_run.py": "c0d74a74381808ad36725f8ece2148cbf83dddbd7fedfa3e343cbaa57b5ba4f8",
     "FLOWMAP.md": "3f516d057e86683fbb3b61f256961604c373f4ec1ea4af4d99517664dbf556d0",
     "GUIDE.md": "096abf1c6da004236853a37347ea8bd8b49a1dd12a9195d536d16557220073cd",
@@ -33,7 +34,7 @@
     "HUNTER.md": "8d58a1f451f0ca2cbc119655dce41982b055c9d023dc8dca78b7a5f1e167ffaa",
     "IDENTITY.md": "05202dfb359ede3ddd94f652db477c46d4ffedb52c0ac1ddd8fcf6c59970a866",
     "INDEX.md": "336d88299c293ab5455c074cef996ae5330b2f70e00a7f758f372e4b82eadb01",
-    "muse-fleet-SKILL.md": "369bd77737d30cf9beff2854f0737cef7b78c3d0cc0de8627e9173f665e74934",
+    "muse-fleet-SKILL.md": "3e909df1a0d5939011e80aa36b7461a180cd6504d35bea3c9bd5759718098ce2",
     "README.md": "b228130eed4523f0752b8f9ef1a9ca295ed732a5bc2e7b24620f0a88ae0c76cb",
     "RELEASE.md": "3691ceb9c52439177f05f292c3fdbc08900cb608fae23ad5dca41998bb74f775",
     "SKILL.md": "53240e30e263f51058f087abe238caa19b1fc8d4e3822648ee3e6c91b56ad688",
@@ -447,5 +448,5 @@
     "WHY-FLEET.md": "f3d72d1b1d99291f8e822a98ddbebc8b6544464ab180d97909a68eeab6bbfb11",
     "workflows\\README.md": "5e43cbd5afaae375e5be14d408e5fee9feb9c8581c73003a76b48fc1e5a57fa5"
   },
-  "manifest_sha256": "a2c03f9cca63c183656d2a644af265105f03a17593ccc6a2e485014837d3d24e"
+  "manifest_sha256": "da4d38345a861e7d44693f1866ebb70dacfdc97af72e64499ae68a1ba901cc6c"
 }
