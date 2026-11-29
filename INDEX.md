@@ -12,12 +12,12 @@
 - `RELEASE.md` — release - `GUIDE.md` — complete user guide (usage, prompting, update, troubleshooting)
 - `BUGBOUNTY-GUIDE.md` — full bug-bounty walkthrough (engine, 108 playbooks, phases, reporting) (usage, prompting, update, troubleshooting)
 - `docs/MANIFEST.md` — full file inventory
-- `WHY-(Fleet).md` demo guide (how to show it off)
+- `WHY-FLEET.md` demo guide (how to show it off)
 - `install.sh` — one-command local setup + verify
 - `GUIDE.md` — complete user guide (usage, prompting, update, troubleshooting)
 - `BUGBOUNTY-GUIDE.md` — full bug-bounty walkthrough (engine, 108 playbooks, phases, reporting) (usage, prompting, update, troubleshooting)
 - `docs/MANIFEST.md` — full file inventory
-- `WHY-(Fleet).md` — intro, keunggulan, pembeda (Fleet) (baca pertama)
+- `WHY-FLEET.md` — intro, keunggulan, pembeda (Fleet) (baca pertama)
 - `README.md` — install + overview
 - `docs/CONTRIBUTORS.md` — credits
 - `docs/AUDIT.md` — full audit report (security, consistency, hardening)

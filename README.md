@@ -1,6 +1,6 @@
 # Fleet Agent 🔥
 
-> 📖 **Baru di sini? Baca [`WHY-(Fleet).md`](WHY-(Fleet).md)** — intro, keunggulan, dan apa yang bikin (Fleet) beda.
+> 📖 **Baru di sini? Baca [`WHY-FLEET.md`](WHY-FLEET.md)** — intro, keunggulan, dan apa yang bikin (Fleet) beda.
 
 > 🚀 **Setup & demo:** `./install.sh` then `./demo.sh` — see `RELEASE.md` for the full release & demo guide.
 >
@@ -16,7 +16,7 @@ unzip Fleet.zip && cd Fleet
 ./demo.sh             # live showcase (router, gate, autopilot, hunt-plan)
 ```
 
-Core needs only **Python 3.8+** (standard library). Optional crypto/web3 tools use `pip install` where flagged. New here? Read [`WHY-(Fleet).md`](WHY-(Fleet).md) → [`GUIDE.md`](GUIDE.md) → [`BUGBOUNTY-GUIDE.md`](BUGBOUNTY-GUIDE.md).
+Core needs only **Python 3.8+** (standard library). Optional crypto/web3 tools use `pip install` where flagged. New here? Read [`WHY-FLEET.md`](WHY-FLEET.md) → [`GUIDE.md`](GUIDE.md) → [`BUGBOUNTY-GUIDE.md`](BUGBOUNTY-GUIDE.md).
 
 ## CLI Commands
 

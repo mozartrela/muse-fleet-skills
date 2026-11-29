@@ -62,7 +62,7 @@ cat <<'USAGE'
     python3 tools/hunt_orchestrator.py demo     discover→gate→hunt-plan
 
   Read next:
-    WHY-(Fleet).md          intro, pillars, what's different
+    WHY-FLEET.md          intro, pillars, what's different
     FLOWMAP.md          how everything connects
     docs/ARCHITECTURE.md   the design
     RELEASE.md          release & demo guide

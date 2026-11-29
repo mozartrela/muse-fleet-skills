@@ -39,7 +39,7 @@ Then load individual skills **only when their keywords match** the task.
 
 Full catalog & keywords → `skills/00-core/skill-registry.md`. File index → `INDEX.md`. Folder map → `STRUCTURE.md`.
 
-New here? Read `WHY-(Fleet).md` then `GUIDE.md`. See `FLOWMAP.md` for the global flow graph.
+New here? Read `WHY-FLEET.md` then `GUIDE.md`. See `FLOWMAP.md` for the global flow graph.
 
 ## Flagship: 24/7 autonomous bug-bounty
 `skills/09-security/autonomy/bug-bounty-autonomy.md` lets the agent **self-source public bug-bounty fields** on the internet and hunt them continuously behind a hard Authorization Gate. Engine modules in `skills/references/bug-bounty-autonomy/`; tools `tools/bounty_discovery.py`, `tools/bounty_gate.py`, and the runnable **`tools/hunt_orchestrator.py`** (discover→qualify→gate→hunt-plan).

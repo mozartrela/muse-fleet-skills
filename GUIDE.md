@@ -565,7 +565,7 @@ The pack itself makes no network calls in its core/tools (they're offline/determ
 Skill/tool/test counts, `SKILLS.lock` integrity (SHA-256), broken-link scan across all docs, and a smoke test of the router + autonomy engine. Run `python3 tools/selfcheck.py` anytime.
 
 **Q: Which file should I read first?**
-`WHY-(Fleet).md` (why) → this `GUIDE.md` (how) → `BUGBOUNTY-GUIDE.md` (if hunting bugs) → `FLOWMAP.md` (how it connects).
+`WHY-FLEET.md` (why) → this `GUIDE.md` (how) → `BUGBOUNTY-GUIDE.md` (if hunting bugs) → `FLOWMAP.md` (how it connects).
 
 **Q: Can I use it commercially / resell it?**
 See `LICENSE`. In short: it's a commercial-license pack — check the file for exact terms.
@@ -611,7 +611,7 @@ SECURITY ENGINE (safe, offline)
   python3 tools/hunt_orchestrator.py demo        discover→gate→hunt-plan
 
 READ (in order)
-  WHY-(Fleet).md            why (Fleet) exists (intro, pillars, what's different)
+  WHY-FLEET.md            why (Fleet) exists (intro, pillars, what's different)
   GUIDE.md              this file — everything, how to use it all
   BUGBOUNTY-GUIDE.md    full security/bug-bounty walkthrough
   FLOWMAP.md            how it all connects
@@ -624,4 +624,4 @@ READ (in order)
 
 ---
 
-> **Golden rule:** describe the goal → the router loads the right skill → the agent executes → it names your next step. For anything security, the gate keeps it legal. When unsure, run `python3 tools/selfcheck.py` and skim `WHY-(Fleet).md`. You now know everything you need. 🚀
+> **Golden rule:** describe the goal → the router loads the right skill → the agent executes → it names your next step. For anything security, the gate keeps it legal. When unsure, run `python3 tools/selfcheck.py` and skim `WHY-FLEET.md`. You now know everything you need. 🚀

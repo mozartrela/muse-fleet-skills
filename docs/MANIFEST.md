@@ -24,7 +24,7 @@ Every file in Fleet, grouped by location, with what each does. Generated to matc
 | `SKILLS.lock` | SHA-256 integrity manifest, verified at boot. |
 | `SOUL.md` | Execution doctrine, engineering-first persona, named safeguards. |
 | `STRUCTURE.md` | Folder map of the whole pack. |
-| `WHY-(Fleet).md` | The complete guide — intro, 5 pillars, what makes (Fleet) different, capability map (read first). |
+| `WHY-FLEET.md` | The complete guide — intro, 5 pillars, what makes (Fleet) different, capability map (read first). |
 | `__init__.py` | Python package marker. |
 | `demo.sh` | One-command live showcase: router + gate + autopilot + hunt-plan (offline). |
 | `install.sh` | One-command local setup: checks Python, verifies health, runs the test suite. |

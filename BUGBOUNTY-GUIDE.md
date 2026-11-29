@@ -423,4 +423,4 @@ Copy, adapt, use. Always state that the target is authorized/in-scope.
 - ✅ Reports are prepared; **you** submit, by hand.
 - ✅ When unsure → the answer is *stop and confirm*, never *proceed*.
 
-> **Where to go next:** `WHY-(Fleet).md` (the why) · `GUIDE.md` (general usage) · `FLOWMAP.md` (how it all connects) · `skills/09-security/README.md` (the domain index) · `skills/09-security/FLOWMAP.md` (the security flow graph).
+> **Where to go next:** `WHY-FLEET.md` (the why) · `GUIDE.md` (general usage) · `FLOWMAP.md` (how it all connects) · `skills/09-security/README.md` (the domain index) · `skills/09-security/FLOWMAP.md` (the security flow graph).

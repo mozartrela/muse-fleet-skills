@@ -91,7 +91,7 @@ python3 tools/hunt_orchestrator.py demo --gate-mode auto
 
 ## 6. Reading path for a new user
 
-1. `WHY-(Fleet).md` — the complete guide (intro, pillars, what's different).
+1. `WHY-FLEET.md` — the complete guide (intro, pillars, what's different).
 2. `FLOWMAP.md` — how everything connects.
 3. `STRUCTURE.md` — where everything lives.
 4. `docs/ARCHITECTURE.md` — the design reference.

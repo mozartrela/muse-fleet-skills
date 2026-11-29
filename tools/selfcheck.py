@@ -121,7 +121,7 @@ def check_docs_counts():
     }
     # a stale number is any 2-3 digit count sitting next to skill/tool wording
     # that is NOT one of the valid current numbers.
-    docs = ["README.md", "GUIDE.md", "WHY-(Fleet).md", "BUGBOUNTY-GUIDE.md",
+    docs = ["README.md", "GUIDE.md", "WHY-FLEET.md", "BUGBOUNTY-GUIDE.md",
             "RELEASE.md", "STRUCTURE.md", "SKILL.md", "INDEX.md",
             "docs/MANIFEST.md", "docs/ARCHITECTURE.md"]
     stale = []
