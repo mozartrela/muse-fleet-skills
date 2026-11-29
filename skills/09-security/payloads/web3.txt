@@ -1,0 +1,9 @@
+# Foundry PoC skeleton (invariant break)
+forge test --fork-url $RPC -vvvv
+# classes to probe
+reentrancy (call before state update)
+access control (missing onlyOwner/role)
+oracle manipulation (spot price via flash loan)
+ERC4626 first-depositor share inflation
+signature replay (no nonce / chainId)
+proxy/upgrade (unprotected initializer / delegatecall)

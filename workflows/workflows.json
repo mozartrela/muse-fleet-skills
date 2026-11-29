@@ -1,0 +1,67 @@
+{
+  "version": "1.0",
+  "workflows": {
+    "ship-product": {
+      "title": "Idea → shipped product",
+      "description": "Turn a raw idea into a spec, code, and a deployment.",
+      "steps": [
+        {"skill": "product-spec",         "do": "Turn the idea into a PRD + user stories"},
+        {"skill": "deep-strategy",        "do": "Design the architecture"},
+        {"skill": "software-engineering", "do": "Build backend + tests"},
+        {"skill": "interface-builder",    "do": "Build the UI"},
+        {"skill": "infra-deploy",         "do": "Deploy to a VPS with nginx"},
+        {"skill": "compliance-cicd",      "do": "Wire CI/CD for future pushes"}
+      ]
+    },
+    "content-machine": {
+      "title": "One idea → omni-channel content",
+      "description": "Research a topic and produce + distribute content everywhere.",
+      "steps": [
+        {"skill": "content-analytics", "do": "Research trend + competitor gaps"},
+        {"skill": "content-strategy",  "do": "Plan pillars + calendar"},
+        {"skill": "content-creation",  "do": "Write the core piece"},
+        {"skill": "hook-ab-lab",       "do": "Generate + rank hook variants"},
+        {"skill": "omni-repurpose",    "do": "Repurpose to thread/carousel/scripts"},
+        {"skill": "video-pipeline",    "do": "Script a short video version"}
+      ]
+    },
+    "bug-bounty": {
+      "title": "Authorized bug-bounty engagement",
+      "description": "Full security engagement from scope to report (gated).",
+      "steps": [
+        {"skill": "sec:core/scope-guard",        "do": "Confirm scope + the 5 gates"},
+        {"skill": "sec:recon/subdomain",         "do": "Enumerate the attack surface"},
+        {"skill": "sec:recon/js-mining",         "do": "Mine endpoints + secrets"},
+        {"skill": "sec:web/idor",                "do": "Hunt the top class (IDOR/BOLA)"},
+        {"skill": "sec:api/graphql",             "do": "Test the API layer"},
+        {"skill": "sec:core/chaining",           "do": "Chain findings for impact"},
+        {"skill": "sec:exploit-dev/poc-engineering", "do": "Build a safe PoC"},
+        {"skill": "sec:reporting/validation-gate","do": "Run the 7-question gate"},
+        {"skill": "sec:reporting/writeup",       "do": "Write + (manually) submit"}
+      ]
+    },
+    "airdrop-farm": {
+      "title": "Discover → farm → exit an airdrop",
+      "description": "End-to-end airdrop operation with safety checks.",
+      "steps": [
+        {"skill": "alpha-radar",       "do": "Find pre-TGE projects worth farming"},
+        {"skill": "anti-scam-sentinel","do": "Verify the site/contract is legit"},
+        {"skill": "web3-ops",          "do": "Run the farming actions on-chain"},
+        {"skill": "farm-roi",          "do": "Track ROI: gas vs expected reward"},
+        {"skill": "tokenomics-unlock", "do": "Plan the exit around unlocks"},
+        {"skill": "airdrop-intel",     "do": "Score eligibility + time the sell"}
+      ]
+    },
+    "launch-money": {
+      "title": "Service → first revenue",
+      "description": "Package a service and drive it to paying clients.",
+      "steps": [
+        {"skill": "monetization",     "do": "Price + package the offer"},
+        {"skill": "copywriting-mastery","do": "Write the sales copy"},
+        {"skill": "interface-builder","do": "Build a landing page"},
+        {"skill": "client-revenue",   "do": "Harvest + reach leads at scale"},
+        {"skill": "auto-monetization","do": "Set up P&L + revenue tracking"}
+      ]
+    }
+  }
+}

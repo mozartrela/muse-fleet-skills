@@ -1,0 +1,11 @@
+# ✅ Autonomy Pre-Flight (before enabling /autohunt)
+- [ ] DISCLAIMER + authorization-gate read and understood
+- [ ] gate_mode set (strict recommended)
+- [ ] budgets set (global/min, per-program/hour, max new programs/day)
+- [ ] daily_active_window set
+- [ ] autosubmit = false (unless explicitly, lawfully enabled per program)
+- [ ] filters set (min_score, require_bounty, exclude_tags)
+- [ ] human-confirm channel wired for gate prompts
+- [ ] killswitch controls reachable (pause/abort/dry_run)
+- [ ] memory stores + ledgers writable
+- [ ] scope fence verified to block out-of-scope requests

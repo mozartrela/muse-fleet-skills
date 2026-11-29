@@ -1,0 +1,6 @@
+# Prototype pollution (authorized testing only)
+{"__proto__":{"polluted":"yes"}}
+{"constructor":{"prototype":{"polluted":"yes"}}}
+?__proto__[polluted]=yes
+?constructor[prototype][polluted]=yes
+{"__proto__":{"isAdmin":true}}

