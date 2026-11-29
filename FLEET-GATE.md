@@ -63,3 +63,14 @@ python3 fleet.py status
 - Gate butuh `MUSE2API_HUNTER_ACCOUNTS` (opsional) atau pendaftaran via admin API.
 - Perubahan kode gate ada di `approval_rules.py` + `approval.py` (penanda `MUSE_HUNTER_GATE`).
 - Setelah ubah kode: `systemctl restart muse-agent`.
+
+## Fleet init (bind akun jadi hunter)
+
+```bash
+# di VPS — bind semua akun yang belum terpakai jadi hunter-02..N, prime, daftarkan gate (mode recon)
+/root/venv_xl/bin/python /root/fleet_init.py
+```
+
+Idempoten: hunter yang sudah primed dilewati. Tahan 502 upstream (retry backoff),
+akun yang gagal dilaporkan di akhir dan tidak menghentikan sisanya.
+
