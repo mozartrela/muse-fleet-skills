@@ -3,7 +3,7 @@ skill: nosql-injection
 title: "NoSQL Injection"
 category: "Security · Web"
 load_when: "nosql injection, mongodb injection, nosqli, operator injection, $ne, $gt, $where, json injection auth bypass"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

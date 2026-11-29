@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-tools/e2e_demo.py — SUPERAGENT V10 End-to-End Pipeline Demo
+tools/e2e_demo.py — Fleet End-to-End Pipeline Demo
 ═══════════════════════════════════════════════════════════════════════
 
-Proves the full SUPERAGENT V10 pipeline works end-to-end:
+Proves the full Fleet pipeline works end-to-end:
 
     auth → bridge → revenue → P&L
 
@@ -15,7 +15,7 @@ Stage 4: treasury.py        — Transaction logging + P&L report generation
 Stdlib-only dependencies (no real private keys — test data only).
 Run: python3 tools/e2e_demo.py
 
-Author: SUPERAGENT 4.2 IRONCLAW
+Author: Fleet 4.2 Fleet Agent
 Version: 1.0.0
 Date: 2026-07-08
 """
@@ -36,7 +36,7 @@ from typing import Any, Dict, List, Optional, Tuple
 # ─── PATH SETUP ───
 SCRIPT_DIR = Path(__file__).resolve().parent         # tools/
 PKG_DIR = SCRIPT_DIR.parent                          # openclaw/
-ROOT_DIR = PKG_DIR.parent                            # SUPERAGENT/
+ROOT_DIR = PKG_DIR.parent                            # Fleet/
 for p in [str(SCRIPT_DIR), str(PKG_DIR), str(ROOT_DIR)]:
     if p not in sys.path:
         sys.path.insert(0, p)
@@ -262,7 +262,7 @@ def run_stage_auth(config_path: Path) -> Dict[str, Any]:
     challenge = auth.generate_challenge(scope="auth", address=TEST_ADDRESS)
     _ok("Challenge generated successfully")
     _det("Challenge", challenge)
-    print(f"    {_c('  Format:', Color.DIM)} SUPERAGENT-V7-AUTH:{{timestamp}}:{{nonce}}")
+    print(f"    {_c('  Format:', Color.DIM)} Fleet-V7-AUTH:{{timestamp}}:{{nonce}}")
 
     _sub("1.3 — Sign Challenge with Test Key (ECDSA secp256k1)")
     _info("Signing via eth_account (EIP-191 personal_sign) with fallback to pure Python ECDSA")
@@ -637,7 +637,7 @@ def print_final_summary(auth_data, bridge_data, revenue_data, treasury_data):
 
     # Header
     print(_c("\n" + "=" * 72, Color.BOLD + Color.CYAN))
-    print(_c("  🏆  SUPERAGENT V10 — END-TO-END PIPELINE DEMO  🏆", Color.BOLD + Color.CYAN))
+    print(_c("  🏆  Fleet — END-TO-END PIPELINE DEMO  🏆", Color.BOLD + Color.CYAN))
     print(_c("=" * 72, Color.BOLD + Color.CYAN))
     print(_c("  Pipeline:  auth → bridge → revenue → P&L", Color.DIM))
     print(_c("=" * 72, Color.CYAN))
@@ -707,7 +707,7 @@ def print_final_summary(auth_data, bridge_data, revenue_data, treasury_data):
         treasury_data.get("total_balance", 0) > 0
     )
     if all_stages_ok:
-        print(_c("  ✅  ALL 4 STAGES PASSED — SUPERAGENT V10 PIPELINE VERIFIED", Color.GREEN + Color.BOLD))
+        print(_c("  ✅  ALL 4 STAGES PASSED — Fleet PIPELINE VERIFIED", Color.GREEN + Color.BOLD))
     else:
         print(_c("  ⚠️  SOME STAGES FAILED — CHECK ERRORS ABOVE", Color.YELLOW + Color.BOLD))
     print(_c("  " + "=" * 68, Color.CYAN))
@@ -720,7 +720,7 @@ def print_final_summary(auth_data, bridge_data, revenue_data, treasury_data):
 def main():
     """Run the full end-to-end pipeline demo."""
     print(_c("\n" + "█" * 72, Color.CYAN + Color.BOLD))
-    print(_c("  SUPERAGENT V10 — END-TO-END PIPELINE DEMO", Color.CYAN + Color.BOLD))
+    print(_c("  Fleet — END-TO-END PIPELINE DEMO", Color.CYAN + Color.BOLD))
     print(_c("  Running: auth → bridge → revenue → P&L", Color.DIM))
     print(_c("█" * 72 + "\n", Color.CYAN + Color.BOLD))
 

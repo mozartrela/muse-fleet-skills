@@ -3,7 +3,7 @@ skill: scm-exposure
 title: "Exposed Source Control (.git/.svn)"
 category: "Security · Recon"
 load_when: "insecure source code management, .git exposure, exposed git, .svn, source code disclosure, git dumper, repo leak"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

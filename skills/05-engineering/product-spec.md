@@ -3,7 +3,7 @@ skill: product-spec
 title: "Product & Spec Workflows"
 category: "Engineering"
 load_when: "PRD, to-issues, grill me, spec, user story, TDD, product requirement, breakdown task"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Product & Spec Workflows

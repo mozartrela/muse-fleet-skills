@@ -3,7 +3,7 @@ skill: request-smuggling
 title: "HTTP Request Smuggling (Desync)"
 category: "Security · Web Exploitation"
 load_when: "Chained proxy/CDN + origin; CL/TE handling quirks."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # HTTP Request Smuggling (Desync)

@@ -3,7 +3,7 @@ skill: ctf-forensics
 title: "CTF Forensics & Stego"
 category: "Security"
 load_when: "CTF forensics, stego, pcap, memory dump, volatility, binwalk, carving, exiftool, zsteg, steghide"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # CTF Forensics & Stego

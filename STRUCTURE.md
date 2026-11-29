@@ -1,7 +1,7 @@
-# 📂 SUPERAGENT V10 — Structure
+# 📂 Fleet — Structure
 
 ```
-SUPERAGENT-V10/
+Fleet/
 │
 ├── SKILL.md                 ← entry-point manifest (harness reads first)
 ├── AGENTS.md                ← router: rules, keyword weights, autonomous triggers

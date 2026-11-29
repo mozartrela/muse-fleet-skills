@@ -3,7 +3,7 @@ skill: content-strategy
 title: "Content Strategy & Social Media"
 category: "Content & Marketing"
 load_when: "content calendar, content strategy, content pillar, carousel, reels, platform adapter, social media"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Content Strategy & Social Media

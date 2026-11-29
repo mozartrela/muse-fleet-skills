@@ -3,14 +3,14 @@ skill: executive-function
 title: "Executive Function & Neurodivergent"
 category: "Human-Centered"
 load_when: "task breakdown, executive function, ADHD, overwhelmed, fokus, context switch, prioritas"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Executive Function & Neurodivergent
 
 Skill yang nge-scaffold *fungsi eksekutif* operator: pecah task biar gak overwhelm, kelola context-switch, dan prioritas saat kepala penuh. Didasarkan pada riset executive function (bukan motivational fluff). **Opsional, soft skill.** Komplemen decision-support (problem shaping) & `triage.py` (v4.0).
 
-> Nada: dukungan, bukan ceramah. Operator neurodivergent gak butuh "kamu pasti bisa!" — butuh struktur konkret yang ngurangin beban kerja kognitif. Tetap gaya SUPERAGENT: direct, tanpa fluff (SOUL).
+> Nada: dukungan, bukan ceramah. Operator neurodivergent gak butuh "kamu pasti bisa!" — butuh struktur konkret yang ngurangin beban kerja kognitif. Tetap gaya Fleet: direct, tanpa fluff (SOUL).
 
 ---
 

@@ -3,7 +3,7 @@ skill: validation-gate
 title: "The 7-Question Validation Gate"
 category: "Security · Reporting"
 load_when: "Phase 06 — the 7-Gate before any report."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # The 7-Question Validation Gate

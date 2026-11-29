@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## V10 — Descriptive Rename & Cleanup (current)
+## (Fleet) — Descriptive Rename & Cleanup (current)
 
 **Breaking: skill files renamed from coded IDs to descriptive names.**
 
@@ -54,15 +54,15 @@ Version history. Baseline **v3.1** (2026-05-25) → **v4.0** (2026-06-03) → **
 
 ---
 
-## v7.0 — IRONCLAW SUPREME (2026-07-08)
+## v7.0 — Fleet Agent SUPREME (2026-07-08)
 
-MAJOR RELEASE. SUPERAGENT single-user v4.2 → SUPERAGENT V7 IRONCLAW SUPREME. Fully autonomous, team-ready, monetization-focused, offensive-capable. Engineering-first identity upgrade. Zero backward compatibility breaks — all existing skill/tool files from v4.2 work unchanged. Bootstrap files (SOUL.md, AGENTS.md, USER.md, MEMORY.md, HEARTBEAT.md) are new.
+MAJOR RELEASE. Fleet single-user v4.2 → Fleet V7 Fleet Agent SUPREME. Fully autonomous, team-ready, monetization-focused, offensive-capable. Engineering-first identity upgrade. Zero backward compatibility breaks — all existing skill/tool files from v4.2 work unchanged. Bootstrap files (SOUL.md, AGENTS.md, USER.md, MEMORY.md, HEARTBEAT.md) are new.
 
-**HEADLINE:** IRONCLAW V7 SOUL with autonomous doctrine (Cruise/Hunter/Sovereign/War modes), team hierarchy Level 0-3, monetization engine, offensive security toolkit. 12 autonomous triggers. 4 execution modes. Enhanced core rules R11-R12. 82 total skills (monetization-offensive-redteam, self-audit-decision-support, H1-H10, hermes). IRONCLAW SUPREME codename. File count: 264, always-on token budget: ~3.5k.
+**HEADLINE:** Fleet Agent V7 SOUL with autonomous doctrine (Cruise/Hunter/Sovereign/War modes), team hierarchy Level 0-3, monetization engine, offensive security toolkit. 12 autonomous triggers. 4 execution modes. Enhanced core rules R11-R12. 82 total skills (monetization-offensive-redteam, self-audit-decision-support, H1-H10, hermes). Fleet Agent SUPREME codename. File count: 264, always-on token budget: ~3.5k.
 
 ---
 
-### 🔥 IRONCLAW V7 SOUL
+### 🔥 Fleet Agent V7 SOUL
 
 Complete identity upgrade from v4.2 to v7 — credible, engineering-first persona:
 
@@ -77,7 +77,7 @@ Complete identity upgrade from v4.2 to v7 — credible, engineering-first person
 
 ### 👥 TEAM ORCHESTRATION (team-orchestration)
 
-Multi-operator support transforms SUPERAGENT from solo engine to team command center:
+Multi-operator support transforms Fleet from solo engine to team command center:
 
 - **USER.md Team Members table** — Multi-operator profiles with Level 0-3 permission gates.
 - **Level 0** — Sovereign. Full access: treasury, governance, fund movement, config, team management. Operator-side owner.
@@ -152,10 +152,10 @@ Operator-configurable per-action-type. SAFE_AUTO_ACTIONS = everything except fun
 
 ### 🔄 RENAMING
 
-- **Workspace path**: `~/.openclaw/workspace/superagent-v3/` → `~/.openclaw/workspace/superagent-v10/`
-- **Codename**: IRONCLAW → IRONCLAW SUPREME
-- **Identity**: SUPERAGENT v4.2 → SUPERAGENT V7
-- **SOUL.md**: v6 Compact → IRONCLAW V7 — engineering-first sovereign execution
+- **Workspace path**: `~/.openclaw/workspace/Fleet-v3/` → `~/.openclaw/workspace/Fleet/`
+- **Codename**: Fleet Agent → Fleet Agent SUPREME
+- **Identity**: Fleet v4.2 → Fleet V7
+- **SOUL.md**: v6 Compact → Fleet Agent V7 — engineering-first sovereign execution
 - All internal references updated across 30+ files.
 
 ---
@@ -174,14 +174,14 @@ Operator-configurable per-action-type. SAFE_AUTO_ACTIONS = everything except fun
 
 ### 📚 DOCS
 
-- **DEPLOY.md** — Complete rewrite: workspace path → `~/.openclaw/workspace/superagent-v10/`, SKILLS.lock verification step, team config in USER.md, Hermes configuration section, 59 skills mention.
+- **DEPLOY.md** — Complete rewrite: workspace path → `~/.openclaw/workspace/Fleet/`, SKILLS.lock verification step, team config in USER.md, Hermes configuration section, 59 skills mention.
 - **README.md** — Updated install paths, skill count → 58, skill architecture table with all 59 skills, v7.0 upgrade guide.
 - **USER.md** — v7 version: Team Members table (Level 0-3 definitions), Billing section with all fields, trigger phrases including "profit"/"revenue"/"P&L".
 - **MEMORY.md** — v7 version: TEAM CONTEXT section, REVENUE LOG with CURRENT_SESSION_P&L + monthly aggregates.
 - **HEARTBEAT.md** — v7 version: Step 9 (autonomous scan), Step 10 (profit ledger init), Team Session Continuity subsection.
 - **CHANGELOG.md** — This file. V7.0 section expanded to full detail.
 - **AGENTS.md** — R11 + R12 added. Keyword table expanded for team-orchestration-offensive-redteam. v7 codename.
-- **SOUL.md** — IRONCLAW V7 full persona with accountable defaults.
+- **SOUL.md** — Fleet Agent V7 full persona with accountable defaults.
 - **IDENTITY.md** — SUPREME codename. V7 reference.
 - **SKILLS.lock** — Regenerated with 59 skills + all new tools.
 
@@ -270,7 +270,7 @@ Operator-configurable per-action-type. SAFE_AUTO_ACTIONS = everything except fun
 - Hermes H1-H10 unchanged
 - `.env.example` unchanged (new vars are optional additions)
 - SKILLS.lock regenerated (covers new files, old hashes unchanged)
-- Old workspace path (`superagent-v3`/`superagent`) still works if not migrated — just missing v7 features
+- Old workspace path (`Fleet-v3`/`Fleet`) still works if not migrated — just missing v7 features
 
 ---
 
@@ -310,11 +310,11 @@ Update aditif **dalam v4.2** — versi TIDAK naik. Nambah kategori CTF **AI/LLM*
 
 ## v4.2 (update 2026-06-12) — CTF SWARM INTEGRATION (ctf-web-exploit–ctf-forensics + tools/ctf)
 
-Update aditif **dalam v4.2** — versi TIDAK naik. Integrasi paket CTF agent (karya the operator) ke dalam SUPERAGENT, kompatibel dengan ctf-toolkit (CTF/whitehat) yang sudah ada. Nambah **5 sub-skill kategori** (ctf-web-exploit–ctf-forensics) + **package `tools/ctf/`** (orchestrator helpers + full-auto coordinator runtime + sandbox) + **24 test offline baru**. Total skill **49 → 54** (monetization–ctf-forensics · self-audit–systematic-debug). **216 test offline hijau** (44 hermes + 172 tools), zero ResourceWarning.
+Update aditif **dalam v4.2** — versi TIDAK naik. Integrasi paket CTF agent (karya the operator) ke dalam Fleet, kompatibel dengan ctf-toolkit (CTF/whitehat) yang sudah ada. Nambah **5 sub-skill kategori** (ctf-web-exploit–ctf-forensics) + **package `tools/ctf/`** (orchestrator helpers + full-auto coordinator runtime + sandbox) + **24 test offline baru**. Total skill **49 → 54** (monetization–ctf-forensics · self-audit–systematic-debug). **216 test offline hijau** (44 hermes + 172 tools), zero ResourceWarning.
 
 ### 🚩 Arsitektur
 - **ctf-toolkit** naik peran jadi **orchestrator/router CTF**: triage → cek scope → dispatch ke sub-skill kategori → validasi flag → writeup.
-- **ctf-web-exploit web · ctf-pwn pwn · ctf-reverse rev · ctf-crypto crypto · ctf-forensics forensics** — playbook per kategori (toolbox sandbox, decision tree, delegation table, safety rails), format SUPERAGENT.
+- **ctf-web-exploit web · ctf-pwn pwn · ctf-reverse rev · ctf-crypto crypto · ctf-forensics forensics** — playbook per kategori (toolbox sandbox, decision tree, delegation table, safety rails), format Fleet.
 - **`tools/ctf/`** — runtime full-auto: `coordinator/` poll CTFd → race N model per soal di Docker sandbox → consensus/HITL gate sebelum submit. Plus `scope_guard.py`, `flag_validator.py`, `rsa_attacks.py`, `templates/`, `sandbox/Dockerfile.sandbox`, `run.py`, `README.md`.
 
 ### 🔍 Review & perbaikan (atas paket asli — lihat `REVIEW.md`)
@@ -358,7 +358,7 @@ Update aditif **dalam v4.2** — versi TIDAK naik. Nambah **10 skill opsional** 
 
 ## v4.2 — WHITEHAT & AIRDROP INTELLIGENCE (2026-06-09)
 
-Rilis aditif besar. Nambah **2 skill** (airdrop-intel, ctf-toolkit) + **10 tool baru** + extend `eval.py`, plus **6 perbaikan** dari audit internal. Identitas inti crypto + dev (IRONCLAW) utuh — skill baru load on-trigger. Safety machinery (governor, SKILLS.lock, integrity boot) tetap, malah diperkuat. **129 test offline hijau** (44 hermes + 85 tools), zero ResourceWarning.
+Rilis aditif besar. Nambah **2 skill** (airdrop-intel, ctf-toolkit) + **10 tool baru** + extend `eval.py`, plus **6 perbaikan** dari audit internal. Identitas inti crypto + dev (Fleet Agent) utuh — skill baru load on-trigger. Safety machinery (governor, SKILLS.lock, integrity boot) tetap, malah diperkuat. **129 test offline hijau** (44 hermes + 85 tools), zero ResourceWarning.
 
 ### 🛠️ Skill baru
 - **airdrop-intel — Airdrop Intelligence**: 4 tahap ber-angka — eligibility scorer, sybil self-audit, claim-window calendar, exit planner. Semua offline/deterministik; data on-chain didelegasi ke web3-ops/hermes; time selalu di-inject (TIME.md).
@@ -378,7 +378,7 @@ Rilis aditif besar. Nambah **2 skill** (airdrop-intel, ctf-toolkit) + **10 tool 
 - `tools/eval.py` — **+`RegressionSuite`**: golden-set regression lintas rilis (record_baseline → run → diff).
 
 ### 🐛 Fixes (audit internal)
-1. **README stale** — judul/badge → v4.2, hapus "Successor to v2", path `superagent-v3/` → `superagent/`.
+1. **README stale** — judul/badge → v4.2, hapus "Successor to v2", path `Fleet-v3/` → `Fleet/`.
 2. **Test resource leaks / ResourceWarning** — `governor.py`, `airdrop_runner.RunState`, `CostLedger`, `RouterLog` dapat `close()` + context manager; test `test_api_harvester`, `test_governor`, `test_airdrop_runner` nutup koneksi & file. Full suite kini bersih di `-W error::ResourceWarning`.
 3. **Skill count inkonsisten** — diseragamkan ke **39 skills** (monetization–ctf-toolkit · self-audit–decision-support) di README/INDEX.
 4. **Router keyword collision** — `router_log.py` nge-log tie & ngasih `tune_report()` (data buat retune bobot, bukan nebak).
@@ -416,7 +416,7 @@ Rilis aditif kecil. Nambah **1 skill orkestrator** + **2 tool** + test. Identita
 
 ## v4.1.1 — CODE QUALITY & TESTS (2026-06-05)
 
-Maintenance/hardening patch. **No behaviour or capability changes** to the agent — identitas inti crypto + dev (IRONCLAW) utuh. Fokus: keandalan script Hermes crypto + test suite offline.
+Maintenance/hardening patch. **No behaviour or capability changes** to the agent — identitas inti crypto + dev (Fleet Agent) utuh. Fokus: keandalan script Hermes crypto + test suite offline.
 
 ### 🐛 Bug fixes (Hermes crypto scripts)
 - **Mutable-default dataclass bugs** diperbaiki — bisa bikin state bocor antar-instance:
@@ -435,7 +435,7 @@ Maintenance/hardening patch. **No behaviour or capability changes** to the agent
 
 ## v4.1 — CAPABILITY EXPANSION (2026-06-04)
 
-Rilis aditif. Identitas inti **tetap crypto + dev** (IRONCLAW); semua yang baru = **modul opsional** yang load on-trigger dan gak ganggu karakter utama. Safety machinery v4.0 (Spend Governor, FROZEN_PATHS, SKILLS.lock, reflection gate) **utuh & diperluas**. 7 skill + 6 tool baru.
+Rilis aditif. Identitas inti **tetap crypto + dev** (Fleet Agent); semua yang baru = **modul opsional** yang load on-trigger dan gak ganggu karakter utama. Safety machinery v4.0 (Spend Governor, FROZEN_PATHS, SKILLS.lock, reflection gate) **utuh & diperluas**. 7 skill + 6 tool baru.
 
 ### 🧠 Self-improvement & eval (extend x-cluster)
 - **self-improvement — Agentic Eval & Self-Critique**: eval terstruktur (Case/assert), **variance testing** (jalanin task N× → ukur konsistensi; <0.95 = jangan otomasi), self-critique adversarial sebelum output berisiko. → `skills/01-meta/agentic-eval.md`, `tools/eval.py`
@@ -499,7 +499,7 @@ Domain marketing/konten sosial (proposal kategori 18–24) + pendalaman sains & 
 
 ---
 
-## v4.0 — OPENCLAW EDITION (2026-06-03)
+## v4.0 — Edition (2026-06-03)
 
 Major release. Dari baseline v3.1, v4.0 nambahin lapisan keamanan/governance penuh, kemampuan belajar sendiri, suite asisten harian, tooling smart-contract lengkap (baca/tulis/deploy), manajemen LLM dinamis, "power pack" orkestrasi, dan skill software-engineering umum. Semua aksi yang nyentuh dana lewat **Spend Governor**; file kritis dijaga **FROZEN_PATHS**.
 

@@ -3,7 +3,7 @@ skill: ctf-reverse
 title: "CTF Reverse Engineering"
 category: "Security"
 load_when: "CTF reverse, reversing, angr, symbolic execution, Ghidra, radare2, decompile, keygen"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # CTF Reverse Engineering

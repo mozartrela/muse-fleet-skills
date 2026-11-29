@@ -3,7 +3,7 @@ skill: idor
 title: "IDOR / BOLA"
 category: "Security · Web Exploitation"
 load_when: "Any endpoint referencing an object by id/uuid/slug — the #1 class."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # IDOR / BOLA

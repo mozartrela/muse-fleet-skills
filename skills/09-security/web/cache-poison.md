@@ -3,7 +3,7 @@ skill: cache-poison
 title: "Cache Poisoning / Deception"
 category: "Security · Web Exploitation"
 load_when: "CDN/edge-cached apps; unkeyed inputs influencing responses."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Cache Poisoning / Deception

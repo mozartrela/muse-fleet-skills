@@ -3,7 +3,7 @@ skill: deobfuscation
 title: "Deobfuscation & Anti-Analysis"
 category: "Security · Reverse Engineering"
 load_when: "Binary packed/obfuscated or fights the debugger."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Deobfuscation & Anti-Analysis

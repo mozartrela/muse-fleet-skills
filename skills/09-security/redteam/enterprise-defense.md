@@ -3,7 +3,7 @@ skill: enterprise-defense
 title: "Enterprise & Defensive Ops"
 category: "Security"
 load_when: "KQL, azure, log analytics, HIDS, auto firewall, intrusion, kusto, sentinel"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Enterprise & Defensive Ops

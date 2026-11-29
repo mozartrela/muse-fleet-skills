@@ -3,7 +3,7 @@ skill: daily-watchdog
 title: "Daily Assistant II: Watchdog/Vault/Triage"
 category: "Operations"
 load_when: "watchdog, restart kalau mati, simpen alamat, macro, voice note, screenshot, triage"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Daily Assistant II: Watchdog/Vault/Triage

@@ -3,7 +3,7 @@ skill: crlf-injection
 title: "CRLF Injection / HTTP Response Splitting"
 category: "Security · Web"
 load_when: "crlf injection, http response splitting, header injection, response splitting, %0d%0a, log injection, set-cookie injection"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

@@ -3,7 +3,7 @@ skill: mfa-bypass
 title: "MFA / 2FA Bypass"
 category: "Security · Auth"
 load_when: "Any login enforcing MFA/OTP/2FA."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # MFA / 2FA Bypass

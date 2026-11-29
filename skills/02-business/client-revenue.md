@@ -3,7 +3,7 @@ skill: client-revenue
 title: "Client Revenue Engine"
 category: "Business & Monetization"
 load_when: "client revenue, garapan, harvest, scrape API, anti-browser, parse curl, mass akun"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Client Revenue Engine

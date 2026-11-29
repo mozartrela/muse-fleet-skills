@@ -3,7 +3,7 @@ skill: creative-media
 title: "Creative & Media Generation"
 category: "Design & Media"
 load_when: "comfyui, manim, excalidraw, ascii video, slide, design system, animasi, diagram"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Creative & Media Generation
@@ -137,7 +137,7 @@ Komposisi visual programmatic (poster, social card, thumbnail, generative art) t
 from PIL import Image, ImageDraw, ImageFont
 img = Image.new("RGB", (1200, 630), "#0A2540")            # OG card 1200×630
 d = ImageDraw.Draw(img)
-d.text((60, 260), "SUPERAGENT", fill="#635BFF", font=ImageFont.truetype("Inter-Bold.ttf", 72))
+d.text((60, 260), "Fleet", fill="#635BFF", font=ImageFont.truetype("Inter-Bold.ttf", 72))
 img.save("card.png")
 ```
 - **Generative/AI art** → routing ke ComfyUI (§1) buat raster, atau SVG programmatic buat vektor.

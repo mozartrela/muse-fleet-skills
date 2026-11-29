@@ -3,7 +3,7 @@ skill: deserialization
 title: "Insecure Deserialization"
 category: "Security · Web Exploitation"
 load_when: "Serialized blobs in cookies/params (Java/.NET/PHP/pickle/Ruby/Node); viewstate."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Insecure Deserialization

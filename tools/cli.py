@@ -1,26 +1,26 @@
 #!/usr/bin/env python3
 """
-tools/cli.py — SUPERAGENT V10 IRONCLAW Unified CLI
+tools/cli.py — Fleet Agent Unified CLI
 
 Single entry point exposing all major tools via subcommands.
 Lazy-loaded: each module is imported only when its subcommand is called,
 so missing optional deps don't block unrelated commands.
 
 Usage:
-  superagent scan
-  superagent auth <challenge> <signature>
-  superagent bridge status
-  superagent treasury [daily|weekly|monthly]
-  superagent deploy-gateway
-  superagent dashboard [--serve PORT]
-  superagent eval <label> [--case NAME EXPECT_TYPE VALUE...]
-  superagent watchdog tick
-  superagent reflection cycle
-  superagent triage [--source SOURCE] [--top-k N]
-  superagent integrity verify
-  superagent model list|add|remove
-  superagent upgrade <zip_path> [--dry-run]
-  superagent version
+  Fleet scan
+  Fleet auth <challenge> <signature>
+  Fleet bridge status
+  Fleet treasury [daily|weekly|monthly]
+  Fleet deploy-gateway
+  Fleet dashboard [--serve PORT]
+  Fleet eval <label> [--case NAME EXPECT_TYPE VALUE...]
+  Fleet watchdog tick
+  Fleet reflection cycle
+  Fleet triage [--source SOURCE] [--top-k N]
+  Fleet integrity verify
+  Fleet model list|add|remove
+  Fleet upgrade <zip_path> [--dry-run]
+  Fleet version
 """
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ VERSION = "7.0.0"
 
 def cmd_scan(args) -> int:
     """Run revenue optimizer scan on available data sources."""
-    print("🔍 SUPERAGENT V10 — Revenue Scan")
+    print("🔍 Fleet — Revenue Scan")
     try:
         from revenue_optimizer import scan as ro_scan
 
@@ -65,7 +65,7 @@ def cmd_scan(args) -> int:
 
 def cmd_auth(args) -> int:
     """Verify team auth challenge/signature pair using team_auth module (EIP-712 / SIWE)."""
-    print("🔐 SUPERAGENT V10 — Team Auth Verify")
+    print("🔐 Fleet — Team Auth Verify")
     challenge = args.challenge
     signature = args.signature
 
@@ -93,7 +93,7 @@ def cmd_auth(args) -> int:
         print(f"   ✅ recovered address (eth-account): {recovered}")
         return 0
     except ImportError:
-        print("   ⚠️  eth-account not installed — install with: pip install superagent-v10[crypto]")
+        print("   ⚠️  eth-account not installed — install with: pip install Fleet[crypto]")
         print("   → displaying raw signature bytes only")
         print(f"   signature hex: {signature}")
         return 0
@@ -104,7 +104,7 @@ def cmd_auth(args) -> int:
 
 def cmd_bridge(args) -> int:
     """Show HermesBridge status (multi-chain bridge adapter)."""
-    print("🌉 SUPERAGENT V10 — HermesBridge Status")
+    print("🌉 Fleet — HermesBridge Status")
 
     # Try hermes_bridge adapter first (v7)
     try:
@@ -148,7 +148,7 @@ def cmd_treasury(args) -> int:
     windows = {"daily": 86400, "weekly": 604800, "monthly": 2592000}
     seconds = windows.get(window, 86400)
 
-    print(f"💰 SUPERAGENT V10 — Treasury Report ({window})")
+    print(f"💰 Fleet — Treasury Report ({window})")
 
     try:
         from cost_ledger import CostLedger
@@ -169,7 +169,7 @@ def cmd_treasury(args) -> int:
 
 def cmd_deploy_gateway(args) -> int:
     """Deploy gateway manager — manages multi-provider AI gateway (V7)."""
-    print("🚀 SUPERAGENT V10 — Deploy Gateway")
+    print("🚀 Fleet — Deploy Gateway")
 
     # Try gateway_manager first (V7)
     try:
@@ -201,7 +201,7 @@ def cmd_deploy_gateway(args) -> int:
 
 def cmd_dashboard(args) -> int:
     """Generate or serve the live web dashboard."""
-    print("📊 SUPERAGENT V10 — Dashboard")
+    print("📊 Fleet — Dashboard")
 
     try:
         from dashboard import build_dashboard_html, gather
@@ -217,7 +217,7 @@ def cmd_dashboard(args) -> int:
             from pathlib import Path
 
             port = int(args.serve)
-            html_path = Path("/tmp/superagent-dashboard.html")
+            html_path = Path("/tmp/Fleet-dashboard.html")
             html_path.write_text(html)
 
             class Handler(http.server.SimpleHTTPRequestHandler):
@@ -241,12 +241,12 @@ def cmd_dashboard(args) -> int:
                 print("\n   🛑 Server stopped")
                 server.shutdown()
         else:
-            out_path = args.output or "/tmp/superagent-dashboard.html"
+            out_path = args.output or "/tmp/Fleet-dashboard.html"
             from pathlib import Path
 
             Path(out_path).write_text(html)
             print(f"   ✅ Dashboard written to {out_path}")
-            print(f"   → Open in browser or serve with: superagent dashboard --serve 8080")
+            print(f"   → Open in browser or serve with: Fleet dashboard --serve 8080")
         return 0
     except ImportError as e:
         print(f"   ❌ dashboard module not available: {e}")
@@ -255,7 +255,7 @@ def cmd_dashboard(args) -> int:
 
 def cmd_eval(args) -> int:
     """Run agentic eval suite."""
-    print(f"🧪 SUPERAGENT V10 — Eval: {args.label}")
+    print(f"🧪 Fleet — Eval: {args.label}")
 
     try:
         from eval import Eval, Case
@@ -291,7 +291,7 @@ def cmd_eval(args) -> int:
 
 def cmd_watchdog(args) -> int:
     """Run a single watchdog tick."""
-    print("🛡️ SUPERAGENT V10 — Watchdog Tick")
+    print("🛡️ Fleet — Watchdog Tick")
 
     try:
         from watchdog import Watchdog
@@ -313,7 +313,7 @@ def cmd_watchdog(args) -> int:
 
 def cmd_reflection(args) -> int:
     """Run self-improvement reflection cycle."""
-    print("🔄 SUPERAGENT V10 — Reflection Cycle")
+    print("🔄 Fleet — Reflection Cycle")
 
     try:
         from reflection import daily_cycle, SAFE_AUTO_ACTIONS, FROZEN_PATHS
@@ -337,7 +337,7 @@ def cmd_reflection(args) -> int:
 
 def cmd_triage(args) -> int:
     """Run inbox triage (demo mode if no messages fed)."""
-    print("📥 SUPERAGENT V10 — Inbox Triage")
+    print("📥 Fleet — Inbox Triage")
 
     try:
         from triage import Message, triage as do_triage, format_digest
@@ -362,7 +362,7 @@ def cmd_triage(args) -> int:
 
 def cmd_integrity(args) -> int:
     """Verify skill integrity (SKILLS.lock)."""
-    print("🔒 SUPERAGENT V10 — Skill Integrity")
+    print("🔒 Fleet — Skill Integrity")
 
     try:
         from skill_integrity import build_manifest, sha256
@@ -380,7 +380,7 @@ def cmd_integrity(args) -> int:
         current = build_manifest()
         lock_path = Path("SKILLS.lock")
         if not lock_path.exists():
-            print("   ⚠️  SKILLS.lock not found — run 'superagent integrity generate' first")
+            print("   ⚠️  SKILLS.lock not found — run 'Fleet integrity generate' first")
             return 1
 
         stored = json.loads(lock_path.read_text())
@@ -467,23 +467,23 @@ def cmd_model(args) -> int:
 
 
 def cmd_upgrade(args) -> int:
-    """Run SUPERAGENT upgrade from zip."""
-    print("⬆️  SUPERAGENT V10 — Upgrade")
+    """Run Fleet upgrade from zip."""
+    print("⬆️  Fleet — Upgrade")
 
     try:
         from upgrade import main as upgrade_main
 
         # Reconstruct sys.argv for the upgrade module
         sys.argv = [
-            "superagent-upgrade",
+            "Fleet-upgrade",
             args.zip_path,
         ]
         if args.dry_run:
             sys.argv.append("--dry-run")
         if args.list_backups:
-            sys.argv = ["superagent-upgrade", "--list-backups"]
+            sys.argv = ["Fleet-upgrade", "--list-backups"]
         if args.rollback:
-            sys.argv = ["superagent-upgrade", "--rollback", args.rollback]
+            sys.argv = ["Fleet-upgrade", "--rollback", args.rollback]
 
         upgrade_main()
         return 0
@@ -495,9 +495,9 @@ def cmd_upgrade(args) -> int:
 
 
 def cmd_version(args) -> int:
-    """Print SUPERAGENT version and tool summary."""
-    print(f"🔥 SUPERAGENT V10 IRONCLAW — v{VERSION}")
-    print(f"   Codename: ironclaw")
+    """Print Fleet version and tool summary."""
+    print(f"🔥 Fleet Agent — v{VERSION}")
+    print(f"   Codename: fleet-agent")
     print(f"   Python:   {sys.version_info.major}.{sys.version_info.minor}.{sys.version_info.micro}")
     print(f"   Tools:    53 (m0-m48, H1-H10, core)")
     print(f"   Skills:   59")
@@ -541,16 +541,16 @@ def cmd_version(args) -> int:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="superagent",
-        description="SUPERAGENT V10 IRONCLAW — Sovereign Autonomous Agent Framework CLI",
+        prog="Fleet",
+        description="Fleet Agent — Sovereign Autonomous Agent Framework CLI",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=textwrap.dedent("""\
             examples:
-              superagent scan                      # run revenue scan
-              superagent treasury monthly          # monthly P&L report
-              superagent dashboard --serve 8080    # serve live dashboard
-              superagent model list                # list registered LLM models
-              superagent version                   # version + tool summary
+              Fleet scan                      # run revenue scan
+              Fleet treasury monthly          # monthly P&L report
+              Fleet dashboard --serve 8080    # serve live dashboard
+              Fleet model list                # list registered LLM models
+              Fleet version                   # version + tool summary
         """),
     )
 
@@ -586,7 +586,7 @@ def build_parser() -> argparse.ArgumentParser:
     # ── dashboard ──
     p_dash = sub.add_parser("dashboard", help="Generate or serve live dashboard")
     p_dash.add_argument("--serve", metavar="PORT", help="Serve dashboard on localhost:PORT")
-    p_dash.add_argument("--output", "-o", help="Output HTML path (default: /tmp/superagent-dashboard.html)")
+    p_dash.add_argument("--output", "-o", help="Output HTML path (default: /tmp/Fleet-dashboard.html)")
     p_dash.set_defaults(func=cmd_dashboard)
 
     # ── eval ──
@@ -636,7 +636,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_mod.set_defaults(func=cmd_model)
 
     # ── upgrade ──
-    p_up = sub.add_parser("upgrade", help="Upgrade SUPERAGENT from zip")
+    p_up = sub.add_parser("upgrade", help="Upgrade Fleet from zip")
     p_up.add_argument("zip_path", nargs="?", help="Path to upgrade zip")
     p_up.add_argument("--dry-run", action="store_true", help="Preview changes without applying")
     p_up.add_argument("--rollback", help="Rollback to a backup directory")

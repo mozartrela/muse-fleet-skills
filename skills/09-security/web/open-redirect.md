@@ -3,7 +3,7 @@ skill: open-redirect
 title: "Open Redirect"
 category: "Security · Web Exploitation"
 load_when: "Any redirect param (next/redirect/url/return/callback)."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Open Redirect

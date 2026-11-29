@@ -3,7 +3,7 @@ skill: hook-ab-lab
 title: "Hook A/B Lab"
 category: "Content & Marketing"
 load_when: "hook, judul konten, headline, a/b test judul, stop scroll, opening line, prediksi engagement"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Hook A/B Lab

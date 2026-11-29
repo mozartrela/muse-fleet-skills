@@ -3,7 +3,7 @@ skill: data-insight
 title: "Data Transformation & Insight"
 category: "Data & Integration"
 load_when: "spreadsheet, excel, csv, dataset, snapshot, data, analytics, report, laporan"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Data Transformation & Insight

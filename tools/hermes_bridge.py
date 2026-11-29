@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-tools/hermes_bridge.py — Hermes Bridge Adapter (SUPERAGENT V10)
+tools/hermes_bridge.py — Hermes Bridge Adapter (Fleet)
 ═══════════════════════════════════════════════════════════════════════
 
 Cross-chain bridge status check and operation dispatch adapter.
@@ -17,7 +17,7 @@ Usage:
     status = adapter.check_bridge_status("ethereum", "arbitrum", "USDC")
     routes = adapter.get_available_routes("ethereum", "arbitrum")
 
-Author: SUPERAGENT 4.2 IRONCLAW
+Author: Fleet 4.2 Fleet Agent
 Version: 1.0.0
 Date: 2026-07-08
 """

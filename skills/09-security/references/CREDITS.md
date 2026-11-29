@@ -1,9 +1,9 @@
 # Credits & Positioning
 
-**SUPER AGENT BUG HUNTER V10 is original work, written from scratch** — its own taxonomy, wording, flow graph, and autonomy engine. No third-party text is reused.
+**SUPER AGENT BUG HUNTER (Fleet) is original work, written from scratch** — its own taxonomy, wording, flow graph, and autonomy engine. No third-party text is reused.
 
-## What makes V10 distinct
-1. **Autonomous Program-Discovery Engine** — the agent sources its *own* public bug-bounty fields on the internet 24/7 (`autonomy/00-01`), behind a hard **Authorization Gate** (`autonomy/02`) and **Safety Killswitch** (`autonomy/05`). Conventional agents wait for the owner to supply a target; V10 prospects its own.
+## What makes (Fleet) distinct
+1. **Autonomous Program-Discovery Engine** — the agent sources its *own* public bug-bounty fields on the internet 24/7 (`autonomy/00-01`), behind a hard **Authorization Gate** (`autonomy/02`) and **Safety Killswitch** (`autonomy/05`). Conventional agents wait for the owner to supply a target; (Fleet) prospects its own.
 2. **Continuous, memory-backed scheduler loop** (`autonomy/03-04`): discover → qualify → gate → hunt → learn, forever.
 3. **Fully interconnected flow** (`../FLOWMAP.md`) — every node names its next hop; no dead ends.
 4. **Broad fused coverage** — web + api + auth + mobile + cloud + reverse-engineering + exploit-dev + web3.

@@ -3,7 +3,7 @@ skill: js-mining
 title: "JavaScript Mining"
 category: "Security · Recon"
 load_when: "Phase 01/02 for SPAs — richest endpoint source."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # JavaScript Mining

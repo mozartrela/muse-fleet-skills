@@ -3,7 +3,7 @@ skill: bridge-defi
 title: "Cross-Chain Bridge & DeFi Logic"
 category: "Security · Web3"
 load_when: "bridge security, cross-chain bridge, defi exploit, flash loan attack, price oracle manipulation, liquidity, amm, lp drain"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

@@ -3,7 +3,7 @@ skill: mass-assignment
 title: "Mass Assignment & Excessive Data Exposure"
 category: "Security · API"
 load_when: "Any create/update endpoint + any JSON response (API3)."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Mass Assignment & Excessive Data Exposure

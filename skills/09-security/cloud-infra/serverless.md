@@ -3,7 +3,7 @@ skill: serverless
 title: "Serverless Security (Lambda/Functions)"
 category: "Security · Cloud/Infra"
 load_when: "serverless, lambda, cloud functions, azure functions, event injection, function url, denial of wallet, cold start"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

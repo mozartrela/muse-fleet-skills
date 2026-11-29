@@ -3,7 +3,7 @@ skill: ssrf
 title: "SSRF"
 category: "Security · Web Exploitation"
 load_when: "Any server-side fetch — url params, webhooks, importers, PDF/img generators, SSO metadata."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # SSRF

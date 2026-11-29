@@ -3,7 +3,7 @@ skill: infra-deploy
 title: "Infrastructure & Deployment"
 category: "Infrastructure & DevOps"
 load_when: "VPS, deploy, SSH, nginx, docker, systemd, server, linux, bash, sysadmin"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Infrastructure & Deployment

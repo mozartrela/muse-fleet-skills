@@ -3,7 +3,7 @@ skill: command-injection
 title: "OS Command Injection"
 category: "Security · Web"
 load_when: "command injection, os command injection, rce, shell injection, cmd injection, command execution, system()"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

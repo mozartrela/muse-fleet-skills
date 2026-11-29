@@ -3,7 +3,7 @@ skill: container-k8s
 title: "Container / Kubernetes"
 category: "Security · Cloud/Infra"
 load_when: "Containers/K8s; exposed kubelet/dashboard/etcd or SSRF into cluster."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Container / Kubernetes

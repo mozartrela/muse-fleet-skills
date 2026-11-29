@@ -1,13 +1,13 @@
 ---
-name: superagent-v10
-title: "SUPERAGENT V10 IRONCLAW"
-version: "10.0.0"
+name: Fleet
+title: "Fleet Agent"
+version: "1.0.0"
 description: "Sovereign autonomous agent — 159 on-demand skills across security, web3, content, infra, engineering, AI, plus a 24/7 autonomous bug-bounty engine. Harness-agnostic."
 entrypoint: true
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
-# SUPERAGENT V10 IRONCLAW — Skill Manifest
+# Fleet Agent — Skill Manifest
 
 > Single entry-point. A harness loads this file first; it bootstraps the router and loads skills **on demand** by matching intent (never preload everything — token cost).
 
@@ -39,7 +39,7 @@ Then load individual skills **only when their keywords match** the task.
 
 Full catalog & keywords → `skills/00-core/skill-registry.md`. File index → `INDEX.md`. Folder map → `STRUCTURE.md`.
 
-New here? Read `WHY-V10.md` then `GUIDE.md`. See `FLOWMAP.md` for the global flow graph.
+New here? Read `WHY-(Fleet).md` then `GUIDE.md`. See `FLOWMAP.md` for the global flow graph.
 
 ## Flagship: 24/7 autonomous bug-bounty
 `skills/09-security/autonomy/bug-bounty-autonomy.md` lets the agent **self-source public bug-bounty fields** on the internet and hunt them continuously behind a hard Authorization Gate. Engine modules in `skills/references/bug-bounty-autonomy/`; tools `tools/bounty_discovery.py`, `tools/bounty_gate.py`, and the runnable **`tools/hunt_orchestrator.py`** (discover→qualify→gate→hunt-plan).

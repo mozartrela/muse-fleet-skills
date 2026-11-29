@@ -3,7 +3,7 @@ skill: video-pipeline
 title: "Video Script-to-Screen Pipeline"
 category: "Content & Marketing"
 load_when: "bikin video, script video, storyboard, voiceover, subtitle, tiktok video, reels, naskah video"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Video Script-to-Screen Pipeline

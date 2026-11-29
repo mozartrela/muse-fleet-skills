@@ -3,7 +3,7 @@ skill: ssi-injection
 title: "Server-Side Includes (SSI/ESI) Injection"
 category: "Security · Web"
 load_when: "ssi injection, server side includes, esi injection, edge side includes, #exec, #include virtual"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

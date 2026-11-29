@@ -3,7 +3,7 @@ skill: mindset
 title: "Hunter Mindset"
 category: "Security · Bug-Hunt Core"
 load_when: "When stuck, scanning blindly, or chasing low-value noise."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Hunter Mindset

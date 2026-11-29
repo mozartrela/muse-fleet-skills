@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 tools/cve_mapper.py — Technology → known-CVE mapper (runnable)
-(V10 bug-bounty — a fingerprinted tech stack suggests which CVEs to check)
+((Fleet) bug-bounty — a fingerprinted tech stack suggests which CVEs to check)
 
 Given a technology (and optional version) seen during recon, returns a curated
 set of well-known, high-impact CVEs to check, each with a class and a one-line

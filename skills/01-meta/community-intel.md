@@ -3,7 +3,7 @@ skill: community-intel
 title: "Community Intelligence"
 category: "Meta & Self-Improvement"
 load_when: "topik trending komunitas, sentimen komunitas, FUD, analisis chat, pertanyaan member"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Community Intelligence

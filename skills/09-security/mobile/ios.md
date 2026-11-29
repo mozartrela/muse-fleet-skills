@@ -3,7 +3,7 @@ skill: ios
 title: "iOS Testing"
 category: "Security · Mobile"
 load_when: "Any iOS app in scope."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # iOS Testing

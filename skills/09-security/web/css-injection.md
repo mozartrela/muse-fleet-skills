@@ -3,7 +3,7 @@ skill: css-injection
 title: "CSS Injection"
 category: "Security · Web"
 load_when: "css injection, style injection, css exfiltration, attribute selector leak, css keylogger, scoped style"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

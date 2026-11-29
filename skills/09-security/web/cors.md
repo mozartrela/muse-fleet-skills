@@ -3,7 +3,7 @@ skill: cors
 title: "CORS Misconfiguration"
 category: "Security · Web Exploitation"
 load_when: "Any API returning sensitive data with CORS headers."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # CORS Misconfiguration

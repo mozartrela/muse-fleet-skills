@@ -3,7 +3,7 @@ skill: web-cache-deception
 title: "Web Cache Deception"
 category: "Security · Web"
 load_when: "web cache deception, cache deception, path confusion cache, cached private page, .css suffix cache"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

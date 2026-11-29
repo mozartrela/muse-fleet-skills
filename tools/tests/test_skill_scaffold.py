@@ -13,7 +13,7 @@ class SkillScaffoldTest(unittest.TestCase):
         self.assertEqual(name, "seo-growth")
         self.assertIn("skill: seo-growth", content)
         self.assertIn('title: "SEO & Organic Growth"', content)
-        self.assertIn("pack: SUPERAGENT V10", content)
+        self.assertIn("pack: Fleet", content)
         self.assertTrue(content.startswith("---"))
 
     def test_name_is_slugified(self):

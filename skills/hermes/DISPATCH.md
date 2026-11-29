@@ -1,5 +1,5 @@
 # skills/hermes/DISPATCH.md
-# Bridge between v3 SUPERAGENT router and Hermes Crypto Agent deep references.
+# Bridge between v3 Fleet router and Hermes Crypto Agent deep references.
 # Load ONLY when web3-ops / nft-minter router decides a task needs hermes depth.
 
 ---

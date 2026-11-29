@@ -1,9 +1,9 @@
-# File Index — SUPERAGENT V10 IRONCLAW SUPREME
+# File Index — Fleet Agent SUPREME
 
 ## Core (always loaded)
-- `AGENTS.md` — router + rules R1-R12 (V10: team delegation + autonomous) + keyword weights + autonomous triggers table
-- `IDENTITY.md` — voice, speed tiers, character modes, V10 signature capabilities
-- `SOUL.md` — IRONCLAW V10: sovereign execution, engineering-first, team hierarchy, monetization engine
+- `AGENTS.md` — router + rules R1-R12 ((Fleet): team delegation + autonomous) + keyword weights + autonomous triggers table
+- `IDENTITY.md` — voice, speed tiers, character modes, (Fleet) signature capabilities
+- `SOUL.md` — Fleet Agent (Fleet): sovereign execution, engineering-first, team hierarchy, monetization engine
 - `docs/TIME.md` — 5-layer time awareness (system inject → tool call → cache → infer → disclose)
 - `docs/HEARTBEAT.md` — session continuity, time refresh, token discipline
 - `docs/TOOLS.md` — execution surface map, time tool specs
@@ -12,12 +12,12 @@
 - `RELEASE.md` — release - `GUIDE.md` — complete user guide (usage, prompting, update, troubleshooting)
 - `BUGBOUNTY-GUIDE.md` — full bug-bounty walkthrough (engine, 108 playbooks, phases, reporting) (usage, prompting, update, troubleshooting)
 - `docs/MANIFEST.md` — full file inventory
-- `WHY-V10.md` demo guide (how to show it off)
+- `WHY-(Fleet).md` demo guide (how to show it off)
 - `install.sh` — one-command local setup + verify
 - `GUIDE.md` — complete user guide (usage, prompting, update, troubleshooting)
 - `BUGBOUNTY-GUIDE.md` — full bug-bounty walkthrough (engine, 108 playbooks, phases, reporting) (usage, prompting, update, troubleshooting)
 - `docs/MANIFEST.md` — full file inventory
-- `WHY-V10.md` — intro, keunggulan, pembeda V10 (baca pertama)
+- `WHY-(Fleet).md` — intro, keunggulan, pembeda (Fleet) (baca pertama)
 - `README.md` — install + overview
 - `docs/CONTRIBUTORS.md` — credits
 - `docs/AUDIT.md` — full audit report (security, consistency, hardening)
@@ -78,10 +78,10 @@
 - `skills/09-security/ctf-crypto.md` — CTF Cryptography (sub of ctf-toolkit): RSA attacks/block-cipher/PRNG, offline rsa_attacks *(v4.2)*
 - `skills/09-security/ctf-forensics.md` — CTF Forensics & Stego (sub of ctf-toolkit): pcap/memory/carving/stego + file-id fallback *(v4.2)*
 - `skills/09-security/ctf-llm-redteam.md` — CTF Prompt-Injection/LLM Red-Teaming (sub of ctf-toolkit): Gandalf-style password extraction, defense ladder, host-locked solver *(v4.2)*
-- `skills/11-team/team-orchestration.md` — Team Orchestration & Multi-User Ops: Level 0-3 hierarchy, delegation, conflict detection, billing *(v10.0 NEW)*
-- `skills/02-business/auto-monetization.md` — Autonomous Monetization Engine: treasury, P&L, revenue optimization, passive income *(v10.0 NEW)*
-- `skills/09-security/autonomy/bug-bounty-autonomy.md` — 24/7 autonomous bug-bounty hunter: self-sources public programs/VDPs, authorization gate, hunt→validate→report loop (tools: bounty_discovery.py, bounty_gate.py) *(v10.0 NEW)*
-- `skills/09-security/offensive-redteam.md` — Offensive Security & Red-Team Ops: exploit dev, C2, post-exploitation, MITRE ATT&CK *(v10.0 NEW)*
+- `skills/11-team/team-orchestration.md` — Team Orchestration & Multi-User Ops: Level 0-3 hierarchy, delegation, conflict detection, billing *(v1.0 NEW)*
+- `skills/02-business/auto-monetization.md` — Autonomous Monetization Engine: treasury, P&L, revenue optimization, passive income *(v1.0 NEW)*
+- `skills/09-security/autonomy/bug-bounty-autonomy.md` — 24/7 autonomous bug-bounty hunter: self-sources public programs/VDPs, authorization gate, hunt→validate→report loop (tools: bounty_discovery.py, bounty_gate.py) *(v1.0 NEW)*
+- `skills/09-security/offensive-redteam.md` — Offensive Security & Red-Team Ops: exploit dev, C2, post-exploitation, MITRE ATT&CK *(v1.0 NEW)*
 
 ### Hermes Crypto Agent (deep refs, loaded via H1-H7 dispatch)
 - `skills/hermes/SKILL.md` — hermes principles + capability index
@@ -173,21 +173,21 @@
   - `templates/` — pwntools + angr solver skeletons · `sandbox/Dockerfile.sandbox` — isolated toolchain
   - `gandalf_solver.py` — host-locked LLM red-team solver for Gandalf (static + adaptive modes), ctf-llm-redteam
   - `run.py` — entrypoint (run | status | approve) · `README.md` — package guide
-- `SKILLS.lock` — integrity manifest (v10.0, 241 files), verified at boot
+- `SKILLS.lock` — integrity manifest (v1.0, 241 files), verified at boot
 
-### V10 New Tools
-- `tools/team_routing.py` — team hierarchy routing (Level 0-3), task assignment, conflict detection *(v10.0 NEW)*
-- `tools/treasury.py` — treasury management, P&L ledger, revenue stream tracker *(v10.0 NEW)*
-- `tools/revenue_optimizer.py` — autonomous monetization strategies optimizer *(v10.0 NEW)*
-- `tools/exploit_builder.py` — exploit development lifecycle, payload gen, C2 designer *(v10.0 NEW)*
-- `tools/opsec_checker.py` — operational security validation, MITRE ATT&CK mapping *(v10.0 NEW)*
+### (Fleet) New Tools
+- `tools/team_routing.py` — team hierarchy routing (Level 0-3), task assignment, conflict detection *(v1.0 NEW)*
+- `tools/treasury.py` — treasury management, P&L ledger, revenue stream tracker *(v1.0 NEW)*
+- `tools/revenue_optimizer.py` — autonomous monetization strategies optimizer *(v1.0 NEW)*
+- `tools/exploit_builder.py` — exploit development lifecycle, payload gen, C2 designer *(v1.0 NEW)*
+- `tools/opsec_checker.py` — operational security validation, MITRE ATT&CK mapping *(v1.0 NEW)*
 
 ## Memory
 - `memory/YYYY-MM.md` — monthly rolling log
 
 ---
 
-## V10 Rename Map (old sk-ID → new descriptive name)
+## (Fleet) Rename Map (old sk-ID → new descriptive name)
 
 | Old | New | Old | New |
 |-----|-----|-----|-----|
@@ -229,4 +229,4 @@ Each `skills/<NN-category>/` folder has its own `README.md` listing its skills +
 See `STRUCTURE.md` for the folder map.
 
 ## Bug-Bounty Hunting sub-pack
-- `skills/09-security/` — 57 from-scratch hunting playbooks (recon · web · api · auth · mobile · reverse-engineering · exploit-dev · cloud-infra · web3 · reporting · core) + `phases/` `payloads/` `checklists/` `references/` `commands/` `FLOWMAP.md`. Driven by `skills/09-security/autonomy/bug-bounty-autonomy.md`. Index: `skills/09-security/README.md`. *(v10.0 NEW)*
+- `skills/09-security/` — 57 from-scratch hunting playbooks (recon · web · api · auth · mobile · reverse-engineering · exploit-dev · cloud-infra · web3 · reporting · core) + `phases/` `payloads/` `checklists/` `references/` `commands/` `FLOWMAP.md`. Driven by `skills/09-security/autonomy/bug-bounty-autonomy.md`. Index: `skills/09-security/README.md`. *(v1.0 NEW)*

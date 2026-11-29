@@ -3,7 +3,7 @@ skill: prototype-pollution
 title: "Prototype Pollution (JS/Node)"
 category: "Security · Web"
 load_when: "prototype pollution, __proto__, constructor prototype, js pollution, node pollution, gadget, client-side prototype pollution"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

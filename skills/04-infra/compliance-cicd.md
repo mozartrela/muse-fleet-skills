@@ -3,7 +3,7 @@ skill: compliance-cicd
 title: "Compliance, CI/CD & Code Migration"
 category: "Infrastructure & DevOps"
 load_when: "compliance, regulasi, GDPR, CI/CD, pipeline, code migration, SOC2, audit regulasi"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Compliance, CI/CD & Code Migration

@@ -3,7 +3,7 @@ skill: binary-triage
 title: "Binary Triage"
 category: "Security · Reverse Engineering"
 load_when: "Any compiled artifact/firmware needing fast orientation."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Binary Triage

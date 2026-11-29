@@ -3,7 +3,7 @@ skill: contract-watcher
 title: "Contract-Change & Claim-Address Watcher"
 category: "Web3 & Crypto"
 load_when: "kontrak berubah, proxy upgrade, claim address, aman claim gak, watch kontrak"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Contract-Change & Claim-Address Watcher

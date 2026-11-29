@@ -3,7 +3,7 @@ skill: tokenomics-unlock
 title: "Tokenomics & Unlock Pressure Engine"
 category: "Web3 & Crypto"
 load_when: "unlock token, vesting, cliff, kalender unlock, sell pressure, tokenomics, jual sebelum unlock"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Tokenomics & Unlock Pressure Engine

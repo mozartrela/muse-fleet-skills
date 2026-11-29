@@ -3,7 +3,7 @@ skill: password-reset
 title: "Password Reset"
 category: "Security · Auth"
 load_when: "Any forgot-password/reset/recovery flow."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Password Reset

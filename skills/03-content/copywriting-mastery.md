@@ -3,7 +3,7 @@ skill: copywriting-mastery
 title: "Copywriting & Writing Mastery"
 category: "Content & Marketing"
 load_when: "AIDA, PAS, CHEF, copywriting framework, SEO writing, storytelling, headline, copy"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Copywriting & Writing Mastery

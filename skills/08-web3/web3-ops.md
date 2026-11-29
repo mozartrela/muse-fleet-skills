@@ -3,7 +3,7 @@ skill: web3-ops
 title: "Web3 / On-Chain Operations"
 category: "Web3 & Crypto"
 load_when: "wallet, airdrop, on-chain, RPC, ethers, crypto, web3, token, blockchain, ETH"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Web3 / On-Chain Operations

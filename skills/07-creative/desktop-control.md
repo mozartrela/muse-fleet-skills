@@ -3,7 +3,7 @@ skill: desktop-control
 title: "Desktop & Physical Control"
 category: "Desktop & Robotics"
 load_when: "isaac sim, omniverse, robot, macos control, applescript, scene, usd"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Desktop & Physical Control

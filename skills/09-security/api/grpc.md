@@ -3,7 +3,7 @@ skill: grpc
 title: "gRPC / Protobuf Security"
 category: "Security · API"
 load_when: "grpc, protobuf, grpc-web, protocol buffers, grpc reflection, grpc fuzzing, api modern"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

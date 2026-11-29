@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-hermes-bridge/adapter.py — SUPERAGENT V10 ↔ Hermes Runtime Bridge
-Maps SUPERAGENT tools (sk*) to Hermes function calls.
-Enables Hermes-native execution of SUPERAGENT crypto ops.
+hermes-bridge/adapter.py — Fleet ↔ Hermes Runtime Bridge
+Maps Fleet tools (sk*) to Hermes function calls.
+Enables Hermes-native execution of Fleet crypto ops.
 
 Usage:
   python3 adapter.py swap ETH USDC 100 --from-chain ethereum --to-chain base
@@ -13,7 +13,7 @@ Usage:
   python3 adapter.py status
 
 Architecture:
-  SUPERAGENT skills (sk10/sk13/H1-H10) → Hermes dispatch → hermes/scripts/*.py
+  Fleet skills (sk10/sk13/H1-H10) → Hermes dispatch → hermes/scripts/*.py
   This adapter provides a unified CLI that routes to the right script.
 
 v2.0 — Adds HermesNativeBridge (direct Python import, no subprocess) +
@@ -33,9 +33,9 @@ from typing import Any, Callable, Optional
 # ─── Hermes paths ───
 HERMES_ROOT = Path(os.environ.get("HERMES_ROOT", Path.home() / ".hermes"))
 HERMES_SCRIPTS = HERMES_ROOT / "skills" / "hermes" / "scripts"
-SUPERAGENT_ROOT = Path(__file__).parent.parent  # openclaw/ root
+Fleet_ROOT = Path(__file__).parent.parent  # openclaw/ root
 
-# ─── Tool mapping: SUPERAGENT → Hermes script ───
+# ─── Tool mapping: Fleet → Hermes script ───
 TOOL_MAP = {
     "swap": {
         "script": "swap_engine.py",
@@ -165,7 +165,7 @@ class HermesMCPTool:
 # ══════════════════════════════════════════════════════════════════════
 
 class HermesBridgeLegacy:
-    """Adapter between SUPERAGENT V10 and Hermes runtime (subprocess CLI)."""
+    """Adapter between Fleet and Hermes runtime (subprocess CLI)."""
 
     def __init__(self, hermes_root: Optional[Path] = None):
         self.hermes_root = hermes_root or HERMES_ROOT
@@ -257,7 +257,7 @@ class HermesBridgeLegacy:
 
     def _verify_integrity(self) -> BridgeResult:
         """Run SKILLS.lock integrity check (subprocess)."""
-        integrity_script = SUPERAGENT_ROOT / "tools" / "skill_integrity.py"
+        integrity_script = Fleet_ROOT / "tools" / "skill_integrity.py"
         if not integrity_script.exists():
             return BridgeResult(
                 success=False, tool="verify-integrity",
@@ -267,7 +267,7 @@ class HermesBridgeLegacy:
             r = subprocess.run(
                 [sys.executable, str(integrity_script), "verify"],
                 capture_output=True, text=True, timeout=30,
-                cwd=str(SUPERAGENT_ROOT),
+                cwd=str(Fleet_ROOT),
             )
             return BridgeResult(
                 success=r.returncode == 0,
@@ -301,7 +301,7 @@ class HermesBridgeLegacy:
             "ready_tools": available,
             "unconfigured_tools": unavailable,
             "scripts_present": script_status,
-            "superagent_root": str(SUPERAGENT_ROOT),
+            "Fleet_root": str(Fleet_ROOT),
         }
 
 
@@ -530,7 +530,7 @@ class HermesNativeBridge:
         Precedence:
         1. Configured self.scripts_dir
         2. Path relative to THIS file (hermes-bridge/../skills/hermes/scripts/)
-        3. SUPERAGENT_ROOT/skills/hermes/scripts/
+        3. Fleet_ROOT/skills/hermes/scripts/
         """
         if self.scripts_dir.exists():
             return self.scripts_dir
@@ -541,7 +541,7 @@ class HermesNativeBridge:
         if adjacent.exists():
             return adjacent
 
-        # SUPERAGENT_ROOT fallback
+        # Fleet_ROOT fallback
         sa_root = Path(__file__).parent.parent
         sa_scripts = sa_root / "skills" / "hermes" / "scripts"
         if sa_scripts.exists():
@@ -1115,7 +1115,7 @@ class HermesNativeBridge:
             "ready_tools": available,
             "unconfigured_tools": unavailable,
             "scripts_present": script_status,
-            "superagent_root": str(SUPERAGENT_ROOT),
+            "Fleet_root": str(Fleet_ROOT),
             "mcp_tools_count": len(self.get_tools()),
         }
 

@@ -3,7 +3,7 @@ skill: writeup
 title: "Writing the Report"
 category: "Security · Reporting"
 load_when: "Phase 07, for every finding."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Writing the Report

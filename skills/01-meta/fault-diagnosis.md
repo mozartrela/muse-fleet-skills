@@ -3,7 +3,7 @@ skill: fault-diagnosis
 title: "Fault Diagnosis & Resolution"
 category: "Meta & Self-Improvement"
 load_when: "debug, gak jalan, error, bug, troubleshoot, diagnosis, resolution, perbaiki"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Fault Diagnosis & Resolution

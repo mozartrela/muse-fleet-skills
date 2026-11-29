@@ -3,7 +3,7 @@ skill: anti-scam-sentinel
 title: "Anti-Scam Sentinel"
 category: "Web3 & Crypto"
 load_when: "situs palsu, domain palsu, typosquat, phishing airdrop, scam check, fake claim, drainer"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Anti-Scam Sentinel

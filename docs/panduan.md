@@ -1,6 +1,6 @@
-# Panduan Operator — Hermes + SUPERAGENT v10.0 IRONCLAW SUPREME
+# Panduan Operator — Hermes + Fleet v1.0 Fleet Agent SUPREME
 
-Cara ngomong sama Hermes setelah v10.0 OPENCLAW EDITION + hermes-crypto-agent ke-combo.
+Cara ngomong sama Hermes setelah v1.0 Edition + hermes-crypto-agent ke-combo.
 *Update v4.2 (2026-06-09): Airdrop Intelligence (airdrop-intel), CTF/Whitehat (ctf-toolkit), + observability & safety tooling.*
 
 ---
@@ -19,7 +19,7 @@ Cara ngomong sama Hermes setelah v10.0 OPENCLAW EDITION + hermes-crypto-agent ke
 8\. [Beli NFT di marketplace](#beli-nft-di-marketplace)  
 9\. [Whale & smart-money tracker](#whale--smart-money-tracker)
 
-**Airdrop Intelligence & Whitehat — BARU di v10.0**
+**Airdrop Intelligence & Whitehat — BARU di v1.0**
 
 10\. [Airdrop Intelligence (airdrop-intel)](#airdrop-intelligence-airdrop-intel--baru-v42)  
 11\. [CTF / Whitehat toolkit (ctf-toolkit)](#ctf--whitehat-toolkit-ctf-toolkit--baru-v42)  
@@ -40,7 +40,7 @@ Cara ngomong sama Hermes setelah v10.0 OPENCLAW EDITION + hermes-crypto-agent ke
 
 **Skill non-crypto & referensi**
 
-20\. [Skill non-crypto (v10.0) — contoh ngomong](#skill-non-crypto-v41--contoh-ngomong)  
+20\. [Skill non-crypto (v1.0) — contoh ngomong](#skill-non-crypto-v41--contoh-ngomong)  
 21\. [Cheat sheet — natural language ke skill route](#cheat-sheet--natural-language-ke-skill-route)  
 22\. [Yang perlu Operator siapin sebelum mulai](#yang-perlu-operator-siapin-sebelum-mulai)  
 23\. [Cara cepat verify](#cara-cepat-verify-v42--hermes-udah-jalan)
@@ -633,7 +633,7 @@ Verdict: **SAFE / CAUTION / DANGER**. Cocok juga jadi bahan edukasi konten Airdr
 
 ---
 
-## Observability & safety baru — v10.0
+## Observability & safety baru — v1.0
 
 Mostly otomatis di belakang layar, tapi bisa Operator panggil:
 
@@ -790,25 +790,25 @@ Cukup ngomong langsung ke Hermes, gak perlu syntax khusus:
 | `wallet list` | Liat semua wallet di vault |
 | `balance <wallet>` | Liat balance multi-chain wallet |
 | `revoke approval <spender> di <wallet>` | Revoke ERC-20/721 approval |
-| `cost report` | **v10.0** — biaya terpusat: token + gas (USD) + API, per provider/chain |
-| `router log` / `router tune` | **v10.0** — log keputusan router + deteksi tie + saran retune |
-| `regression run <suite>` | **v10.0** — golden-set regression lintas rilis |
-| `skor eligibility <wallet> buat <proyek>` | **v10.0 (airdrop-intel)** — skor 0-100 + gap + flags |
-| `sybil audit <N wallet>` | **v10.0 (airdrop-intel)** — cek korelasi antar-wallet sendiri |
-| `kalender airdrop` / `claim window minggu ini` | **v10.0 (airdrop-intel)** — alert H-48/H-2/H-0 |
-| `exit plan <amount> <token>` | **v10.0 (airdrop-intel)** — exit ladder, via governor |
-| `rugcheck <token> di <chain>` | **v10.0** — verdict SAFE/CAUTION/DANGER |
-| `triage soal CTF ...` / `decode ...` | **v10.0 (ctf-toolkit)** — whitehat, in-scope only |
-| `scan proyek pre-TGE di <chain>` | **v10.0 (alpha-radar)** — alpha radar, skor + tier |
-| `hitung ROI posisi farming` | **v10.0 (farm-roi)** — EV/ROI, keep/trim/drop |
-| `bikinin panduan <proyek>` | **v10.0 (guide-studio)** — guide ID + varian TG/X + referral |
-| `kalender unlock <token>` | **v10.0 (tokenomics-unlock)** — tekanan jual per event |
-| `cek domain <situs> resminya <situs>` | **v10.0 (anti-scam-sentinel)** — typosquat + drainer signals |
-| `kontrak <proyek> berubah gak? aman claim?` | **v10.0 (contract-watcher)** — diff + safe_to_claim gate |
-| `analisis chat grup <window>` | **v10.0 (community-intel)** — topik, FUD, sentimen, ide |
-| `repurpose konten ini ke semua platform` | **v10.0 (omni-repurpose)** — X/TG/IG/TikTok/YT |
-| `bikinin paket video <durasi> soal <topik>` | **v10.0 (video-pipeline)** — script+storyboard+SRT |
-| `kasih varian hook + ranking` | **v10.0 (hook-ab-lab)** — skor stop-scroll 0-100 |
+| `cost report` | **v1.0** — biaya terpusat: token + gas (USD) + API, per provider/chain |
+| `router log` / `router tune` | **v1.0** — log keputusan router + deteksi tie + saran retune |
+| `regression run <suite>` | **v1.0** — golden-set regression lintas rilis |
+| `skor eligibility <wallet> buat <proyek>` | **v1.0 (airdrop-intel)** — skor 0-100 + gap + flags |
+| `sybil audit <N wallet>` | **v1.0 (airdrop-intel)** — cek korelasi antar-wallet sendiri |
+| `kalender airdrop` / `claim window minggu ini` | **v1.0 (airdrop-intel)** — alert H-48/H-2/H-0 |
+| `exit plan <amount> <token>` | **v1.0 (airdrop-intel)** — exit ladder, via governor |
+| `rugcheck <token> di <chain>` | **v1.0** — verdict SAFE/CAUTION/DANGER |
+| `triage soal CTF ...` / `decode ...` | **v1.0 (ctf-toolkit)** — whitehat, in-scope only |
+| `scan proyek pre-TGE di <chain>` | **v1.0 (alpha-radar)** — alpha radar, skor + tier |
+| `hitung ROI posisi farming` | **v1.0 (farm-roi)** — EV/ROI, keep/trim/drop |
+| `bikinin panduan <proyek>` | **v1.0 (guide-studio)** — guide ID + varian TG/X + referral |
+| `kalender unlock <token>` | **v1.0 (tokenomics-unlock)** — tekanan jual per event |
+| `cek domain <situs> resminya <situs>` | **v1.0 (anti-scam-sentinel)** — typosquat + drainer signals |
+| `kontrak <proyek> berubah gak? aman claim?` | **v1.0 (contract-watcher)** — diff + safe_to_claim gate |
+| `analisis chat grup <window>` | **v1.0 (community-intel)** — topik, FUD, sentimen, ide |
+| `repurpose konten ini ke semua platform` | **v1.0 (omni-repurpose)** — X/TG/IG/TikTok/YT |
+| `bikinin paket video <durasi> soal <topik>` | **v1.0 (video-pipeline)** — script+storyboard+SRT |
+| `kasih varian hook + ranking` | **v1.0 (hook-ab-lab)** — skor stop-scroll 0-100 |
 
 ### Per-wallet alias
 ```
@@ -957,9 +957,9 @@ Tabel cepat: Operator ngomong apa → skill apa yang fire.
 
 ---
 
-## Skill v10.0 — contoh ngomong (Airdrop Intelligence & Whitehat)
+## Skill v1.0 — contoh ngomong (Airdrop Intelligence & Whitehat)
 
-Net-new di v10.0. Semua tool offline+deterministik; data on-chain didelegasi ke web3-ops/hermes; fund movement lewat Spend Governor.
+Net-new di v1.0. Semua tool offline+deterministik; data on-chain didelegasi ke web3-ops/hermes; fund movement lewat Spend Governor.
 
 ### Airdrop Intelligence (airdrop-intel)
 ```
@@ -987,7 +987,7 @@ Operator: regression run mint-detector → cek ada yang rusak gak abis upgrade
 
 ---
 
-## Skill non-crypto (v10.0) — contoh ngomong
+## Skill non-crypto (v1.0) — contoh ngomong
 
 Semua di bawah ini **modul opsional**. Identitas inti tetap crypto+dev — skill ini cuma nyala kalau Operator nyebut. Gak nyentuh dana, jadi gak ada gate governor (kecuali aksi OS/desktop/robot fisik & firewall → satu kali gate R9).
 
@@ -1083,14 +1083,14 @@ Setelah 6 hal ini ready → Hermes bisa langsung run. Mau gua bikin **bootstrap 
 
 ---
 
-## Cara cepat verify v10.0 + hermes udah jalan
+## Cara cepat verify v1.0 + hermes udah jalan
 
 Setelah install + restart, cek 5 hal:
 
 ```bash
 # 1. Agent boot tanpa error
 pm2 logs hermes --lines 20
-# harus muncul: [BOOT] v10.0 IRONCLAW SUPREME loaded
+# harus muncul: [BOOT] v1.0 Fleet Agent SUPREME loaded
 
 # 2. Env var ke-load
 env | grep -E "HERMES_|RPC_|ARKHAM_" | head -10
@@ -1109,6 +1109,6 @@ bash skills/hermes/tests/run_tests.sh   # 44 tests OK
 # total 129 pass, 0 ResourceWarning di -W error::ResourceWarning
 ```
 
-Kalau 5 hal di atas ✅, SUPERAGENT v10.0 siap eksekusi.
+Kalau 5 hal di atas ✅, Fleet v1.0 siap eksekusi.
 
 > Catatan: tiap habis edit/tambah file `.md` atau `.py`, jalanin `python3 tools/skill_integrity.py generate` lalu `verify`. Verify gagal (exit≠0) = boot rail nahan operasi on-chain sampai diaudit.

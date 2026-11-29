@@ -3,7 +3,7 @@ skill: orm-leak
 title: "ORM Leak / Mass Query Injection"
 category: "Security · API"
 load_when: "orm leak, orm injection, graphql filter leak, prisma leak, django orm leak, relational filter abuse, nested filter"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

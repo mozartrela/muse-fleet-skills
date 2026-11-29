@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 tools/hunt_orchestrator.py — Autonomous Bug-Bounty Orchestrator
-(V10, skill: 09-security/autonomy/bug-bounty-autonomy)
+((Fleet), skill: 09-security/autonomy/bug-bounty-autonomy)
 
 Runnable end-to-end pipeline that wires the passive discovery + qualifier +
 authorization gate into one loop, then emits an in-scope HUNT PLAN mapping each

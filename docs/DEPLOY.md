@@ -1,8 +1,8 @@
-# DEPLOY.md — Pasang SUPERAGENT V10.0 di OpenClaw (dari nol)
+# DEPLOY.md — Pasang Fleet di OpenClaw (dari nol)
 
 Panduan deploy *agent*-nya ke runtime OpenClaw di VPS lo. (Beda dari `skills/hermes/references/deploy.md` yang itu soal deploy *smart contract*.)
 
-> Ini **menggantikan** instruksi quick-start lama di README. Jalur workspace V10: `~/.openclaw/workspace/superagent-v10/`.
+> Ini **menggantikan** instruksi quick-start lama di README. Jalur workspace (Fleet): `~/.openclaw/workspace/Fleet/`.
 
 ---
 
@@ -24,7 +24,7 @@ OpenClaw nge-inject bootstrap file (AGENTS.md, SOUL.md, IDENTITY.md, USER.md, TO
 
 ```bash
 # salin folder openclaw ke lokasi tetap
-cp -r openclaw ~/.openclaw/workspace/superagent-v10
+cp -r openclaw ~/.openclaw/workspace/Fleet
 
 # init config OpenClaw kalau belum
 openclaw setup           # bikin ~/.openclaw/openclaw.json
@@ -36,7 +36,7 @@ Edit `~/.openclaw/openclaw.json`, arahin workspace ke folder tadi:
 {
   "agents": {
     "defaults": {
-      "workspace": "~/.openclaw/workspace/superagent-v10"
+      "workspace": "~/.openclaw/workspace/Fleet"
     }
   }
 }
@@ -49,7 +49,7 @@ Sekarang AGENTS.md / SOUL.md / IDENTITY.md / USER.md / TOOLS.md / HEARTBEAT.md /
 ## 2. Install dependency Python
 
 ```bash
-cd ~/.openclaw/workspace/superagent-v10
+cd ~/.openclaw/workspace/Fleet
 
 # inti Hermes (wallet, swap, web3, dll)
 pip install web3 eth-account mnemonic solders solana httpx \
@@ -69,10 +69,10 @@ pip install playwright && playwright install chromium
 # voice input — STT lokal gratis (daily-watchdog/multimodal)
 pip install faster-whisper
 
-# crypto dev: compile/test/deploy kontrak (v10.0)
+# crypto dev: compile/test/deploy kontrak (v1.0)
 curl -L https://foundry.paradigm.xyz | bash && foundryup
 
-# ── v10.0 modul opsional (install hanya yang dipakai) ──
+# ── v1.0 modul opsional (install hanya yang dipakai) ──
 # creative-media creative & media
 pip install manim                       # animasi math (+ butuh ffmpeg & LaTeX)
 brew install chafa ffmpeg               # ASCII/retro video
@@ -130,7 +130,7 @@ Verifikasi kapan pun:
 python tools/skill_integrity.py verify              # exit 0 = bersih
 ```
 
-Boot sequence V10 otomatis jalanin `verify` — kalau exit != 0, operasi on-chain ditahan sampai diaudit.
+Boot sequence (Fleet) otomatis jalanin `verify` — kalau exit != 0, operasi on-chain ditahan sampai diaudit.
 
 ---
 
@@ -164,7 +164,7 @@ Cek boot sequence jalan (lihat AGENTS.md): inject identity → TIME → skill-re
 Tes cepat dari channel (Telegram/chat):
 
 ```
-"siapa lo?"            → harusnya jawab sebagai SUPERAGENT V10 IRONCLAW SUPREME
+"siapa lo?"            → harusnya jawab sebagai Fleet Agent SUPREME
 "cek gas ethereum"     → trigger web3 (web3-ops/H-skill)
 "baca kontrak 0x...."  → trigger H9 contract reader
 "profit"               → trigger revenue P&L ledger
@@ -177,7 +177,7 @@ Tes cepat dari channel (Telegram/chat):
 ```bash
 # alert engine (poll terus)        → jalanin sebagai service/background task
 # daily briefing (sekali/hari)     → cron, contoh jam 7 WIB:
-0 7 * * *  cd ~/.openclaw/workspace/superagent-v10 && python -c "..."   # wire push_briefing ke notifier lo
+0 7 * * *  cd ~/.openclaw/workspace/Fleet && python -c "..."   # wire push_briefing ke notifier lo
 # watchdog (mantau proses)         → service interval 30s
 ```
 
@@ -186,7 +186,7 @@ Tes cepat dari channel (Telegram/chat):
 ## Checklist ringkas
 
 ```
-☐ openclaw setup → workspace = ~/.openclaw/workspace/superagent-v10
+☐ openclaw setup → workspace = ~/.openclaw/workspace/Fleet
 ☐ pip install deps inti (+ playwright/whisper/foundry sesuai fitur)
 ☐ cp .env.example .env → isi HERMES_MASTER_PW + RPC + caps governor
 ☐ edit USER.md (identity + team + billing)

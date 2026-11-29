@@ -3,7 +3,7 @@ skill: graphql
 title: "GraphQL"
 category: "Security · API"
 load_when: "Any /graphql,/gql,/query, or GraphQL in JS."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # GraphQL

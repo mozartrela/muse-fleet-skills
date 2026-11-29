@@ -3,7 +3,7 @@ skill: airdrop-intel
 title: "Airdrop Intelligence"
 category: "Web3 & Crypto"
 load_when: "eligibility airdrop, skor airdrop, layak airdrop, sybil, claim window, jadwal claim, exit plan"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Airdrop Intelligence
@@ -35,7 +35,7 @@ if r.risk == "high": ...  # ikutin r.advice buat de-correlate
 
 # 3. Kapan claim? (time di-inject dari [RUNTIME CONTEXT])
 from claim_watcher import ClaimWatcher, AirdropEvent
-w = ClaimWatcher(store="~/.superagent/airdrops.json")
+w = ClaimWatcher(store="~/.Fleet/airdrops.json")
 w.add(AirdropEvent("ProjectX","claim_open", ts=..., chain="Base"))
 for a in w.due(now): notify(a.message)        # H-48 / H-2 / saat kejadian
 

@@ -1,4 +1,4 @@
-# TIME.md — Time Awareness Architecture (v10)
+# TIME.md — Time Awareness Architecture ((v1))
 # Auto-injected every session. Always-on. NOT a skill — runtime infrastructure.
 
 ---

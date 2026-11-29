@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 tools/workflow_runner.py — Multi-skill workflow runner (runnable)
-(V10 — shows skills collaborating, not just existing)
+((Fleet) — shows skills collaborating, not just existing)
 
 Workflows are named recipes that chain multiple skills into a repeatable
 pipeline (e.g. "idea → PRD → code → deploy", or "recon → hunt → report").

@@ -3,7 +3,7 @@ skill: latex-injection
 title: "LaTeX Injection"
 category: "Security · Web"
 load_when: "latex injection, latex rce, pdf generation injection, input, write18, tex injection, overleaf injection"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

@@ -3,7 +3,7 @@ skill: software-engineering
 title: "Software Engineering & Coding"
 category: "Engineering"
 load_when: "coding, bikin app, backend, API, database, testing, fastapi, express, golang, rust"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Software Engineering & Coding

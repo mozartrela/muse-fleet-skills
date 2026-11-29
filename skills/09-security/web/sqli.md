@@ -3,7 +3,7 @@ skill: sqli
 title: "SQL / NoSQL Injection"
 category: "Security · Web Exploitation"
 load_when: "Any param reaching a DB query (search/filter/sort/id/login/import)."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # SQL / NoSQL Injection

@@ -3,7 +3,7 @@ skill: ssti
 title: "SSTI"
 category: "Security · Web Exploitation"
 load_when: "User input rendered through a server template (emails/PDFs/pages/notifications)."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # SSTI

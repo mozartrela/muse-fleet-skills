@@ -3,7 +3,7 @@ skill: ctf-llm-redteam
 title: "CTF Prompt-Injection/LLM Red-Team"
 category: "Security"
 load_when: "CTF prompt injection, LLM red-team, jailbreak, Gandalf, Lakera, Mosscap, OWASP LLM01"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # CTF Prompt-Injection/LLM Red-Team

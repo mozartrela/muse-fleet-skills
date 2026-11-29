@@ -10,7 +10,7 @@ DISCOVER → QUALIFY → GATE → (pass) ENGAGE → LEARN ─┐
       (killswitch can ABORT at any state)
 ```
 
-## Wire into SUPERAGENT heartbeat
+## Wire into Fleet heartbeat
 Add autonomous triggers (AGENTS.md table):
 | Trigger | Condition | Action | Mode |
 |---|---|---|---|

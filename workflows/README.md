@@ -1,6 +1,6 @@
 # 🔗 workflows/ — multi-skill recipes
 
-Named pipelines that chain several skills into one repeatable flow — showing that SUPERAGENT's skills **collaborate**, not just coexist.
+Named pipelines that chain several skills into one repeatable flow — showing that Fleet's skills **collaborate**, not just coexist.
 
 | Workflow | Does | Steps |
 |----------|------|:-----:|

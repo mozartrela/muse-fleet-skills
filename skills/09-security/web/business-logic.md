@@ -3,7 +3,7 @@ skill: business-logic
 title: "Business Logic"
 category: "Security · Web Exploitation"
 load_when: "Any multi-step flow, pricing, quotas, permissions, state machine."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Business Logic

@@ -3,7 +3,7 @@ skill: rate-limit
 title: "Rate Limiting & Resource Abuse"
 category: "Security · API"
 load_when: "Login/OTP/reset/invite/coupon and expensive endpoints (API4)."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Rate Limiting & Resource Abuse

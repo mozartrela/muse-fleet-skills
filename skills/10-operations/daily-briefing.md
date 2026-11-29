@@ -3,7 +3,7 @@ skill: daily-briefing
 title: "Daily Assistant: Briefing & Alerts"
 category: "Operations"
 load_when: "briefing, ringkasan harian, alert, kabarin kalau, pantau harga, alarm"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Daily Assistant: Briefing & Alerts
@@ -48,7 +48,7 @@ await push_briefing(notifier, memory_engine=MemoryEngine(), alert_engine=AlertEn
 
 ```bash
 # contoh cron jam 7 pagi WIB
-0 7 * * *  cd ~/superagent-v3 && python -c "import asyncio; from tools.briefing import ..."  # sesuaikan
+0 7 * * *  cd ~/Fleet-v3 && python -c "import asyncio; from tools.briefing import ..."  # sesuaikan
 ```
 
 ---

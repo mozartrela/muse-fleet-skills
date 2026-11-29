@@ -3,7 +3,7 @@ skill: tabnabbing
 title: "Reverse Tabnabbing"
 category: "Security · Web"
 load_when: "tabnabbing, reverse tabnabbing, window.opener, target blank, noopener, opener redirect"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

@@ -3,7 +3,7 @@ skill: humanizer-voice
 title: "Humanizer & Brand Voice"
 category: "Human-Centered"
 load_when: "humanizer, brand voice, AI tone, natural, manusiawi, rewrite, nada, voice profile"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Humanizer & Brand Voice

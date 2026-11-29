@@ -22,9 +22,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Optional
 
-DEFAULT_DB = Path(os.environ.get("SUPERAGENT_ROUTER_DB", "~/.superagent/router.db")).expanduser()
+DEFAULT_DB = Path(os.environ.get("Fleet_ROUTER_DB", "~/.Fleet/router.db")).expanduser()
 # Selisih skor <= TIE_MARGIN (fraksi dari skor primary) dianggap "tie/ambigu".
-TIE_MARGIN = float(os.environ.get("SUPERAGENT_ROUTER_TIE_MARGIN", "0.2"))
+TIE_MARGIN = float(os.environ.get("Fleet_ROUTER_TIE_MARGIN", "0.2"))
 
 
 @dataclass

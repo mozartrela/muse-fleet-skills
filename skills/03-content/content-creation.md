@@ -3,7 +3,7 @@ skill: content-creation
 title: "Content Creation & Distribution"
 category: "Content & Marketing"
 load_when: "viral, hook, caption, thread, naskah, content, post, copywriting, konten"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Content Creation & Distribution

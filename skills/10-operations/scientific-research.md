@@ -3,7 +3,7 @@ skill: scientific-research
 title: "Scientific & Deep Research"
 category: "Human-Centered"
 load_when: "deep research, AI-Q, tooluniverse, hipotesis, citations, riset ilmiah, eksperimen"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Scientific & Deep Research

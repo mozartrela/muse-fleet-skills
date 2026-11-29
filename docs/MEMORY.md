@@ -1,4 +1,4 @@
-# MEMORY.md — Long-Term Context (v10)
+# MEMORY.md — Long-Term Context ((v1))
 # Auto-injected every session. Compact format — token-budget aware.
 # Private/main sessions only. Never inject in shared/group contexts.
 #

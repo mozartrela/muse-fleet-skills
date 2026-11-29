@@ -3,7 +3,7 @@ skill: content-analytics
 title: "Content Research & Analytics"
 category: "Content & Marketing"
 load_when: "competitor analysis, trend research, social listening, audience insight, content pipeline, engagement"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Content Research & Analytics

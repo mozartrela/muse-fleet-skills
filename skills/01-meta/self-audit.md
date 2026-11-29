@@ -3,7 +3,7 @@ skill: self-audit
 title: "Self-Audit & System Refinement"
 category: "Meta & Self-Improvement"
 load_when: "self-audit, audit diri, system check, health check, refinement, perbaikan sistem"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Self-Audit & System Refinement

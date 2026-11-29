@@ -3,7 +3,7 @@ skill: ctf-toolkit
 title: "CTF / Whitehat Toolkit"
 category: "Security"
 load_when: "CTF, capture the flag, whitehat, bug bounty, decode flag, crypto challenge, caesar, xor cipher"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # CTF / Whitehat Toolkit

@@ -125,7 +125,7 @@ class GatewayManager:
     """Deploy, configure, and manage the multi-provider AI gateway."""
 
     def __init__(self, install_dir: Optional[Path] = None):
-        self.install_dir = install_dir or Path.home() / "superagent-gateway"
+        self.install_dir = install_dir or Path.home() / "Fleet-gateway"
         self.config = GatewayConfig()
 
     def load_config(self, config_path: Optional[Path] = None) -> GatewayConfig:
@@ -238,19 +238,19 @@ class GatewayManager:
 
     def start(self) -> dict:
         """Start the gateway as PM2 service."""
-        pm2_name = "superagent-gateway"
+        pm2_name = "Fleet-gateway"
         cmd = f"cd {self.install_dir} && pm2 start server.js --name {pm2_name} --env-file .env --no-warnings"
         r = self._run(cmd)
         return {"started": r["ok"], "name": pm2_name, "port": self.config.port}
 
     def stop(self) -> dict:
         """Stop the gateway."""
-        r = self._run("pm2 stop superagent-gateway")
+        r = self._run("pm2 stop Fleet-gateway")
         return {"stopped": r["ok"]}
 
     def restart(self) -> dict:
         """Restart the gateway."""
-        r = self._run("pm2 restart superagent-gateway")
+        r = self._run("pm2 restart Fleet-gateway")
         return {"restarted": r["ok"]}
 
     def add_cf_account(self, token: str, account_id: str = "") -> dict:

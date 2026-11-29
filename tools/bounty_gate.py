@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 tools/bounty_gate.py — Authorization Gate for autonomous bug-bounty testing
-(V10, skill: bug-bounty-autonomy)
+((Fleet), skill: bug-bounty-autonomy)
 
 The HARD legal checkpoint between "found a field" and "allowed to test it."
 Deterministic, offline. Returns PASS / HUMAN_CONFIRM / FAIL. The autonomous

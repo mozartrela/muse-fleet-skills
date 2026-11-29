@@ -1,4 +1,4 @@
-# 🏛️ SUPERAGENT V10 — Architecture
+# 🏛️ Fleet — Architecture
 
 > How the whole system is designed and why. This is the engineering reference behind `FLOWMAP.md` (the flow) and `STRUCTURE.md` (the folders).
 
@@ -118,7 +118,7 @@ Run it: `python3 tools/hunt_orchestrator.py run --gate-mode strict`
 
 ## 6. Tools layer (L4)
 
-> **Runnable surface (demo-able live):** `demo.sh` · `selfcheck.py` (doctor) · `skill_router.py` · `autopilot.py` · `hunt_orchestrator.py` · `bounty_discovery.py` · `bounty_gate.py`. These make V10's design *executable*, not just documented.
+> **Runnable surface (demo-able live):** `demo.sh` · `selfcheck.py` (doctor) · `skill_router.py` · `autopilot.py` · `hunt_orchestrator.py` · `bounty_discovery.py` · `bounty_gate.py`. These make (Fleet)'s design *executable*, not just documented.
 
 
 65 stdlib-only Python tools. Security additions:
@@ -171,4 +171,4 @@ Default posture for autonomy: **discover auto · test gated · submit manual.**
 - **New tool:** `tools/<name>.py` (stdlib-only), add `tools/tests/test_<name>.py`, keep the suite green.
 - Always regenerate `SKILLS.lock` after changes.
 
-See `CHANGELOG.md` for the V7→V10 evolution and `FLOWMAP.md` for the live flow.
+See `CHANGELOG.md` for the V7→(Fleet) evolution and `FLOWMAP.md` for the live flow.

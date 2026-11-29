@@ -3,7 +3,7 @@ skill: websocket
 title: "WebSocket Security"
 category: "Security · Web"
 load_when: "websocket, ws, wss, socket.io, websocket hijacking, cswsh, websocket injection, origin bypass"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

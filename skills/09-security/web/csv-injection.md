@@ -3,7 +3,7 @@ skill: csv-injection
 title: "CSV / Formula Injection"
 category: "Security · Web"
 load_when: "csv injection, formula injection, excel injection, spreadsheet injection, =cmd, DDE, export injection"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

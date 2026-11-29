@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 tools/autopilot.py — Autonomous engagement loop (runnable)
-(V10 — the executable form of the 09-security autonomy scheduler)
+((Fleet) — the executable form of the 09-security autonomy scheduler)
 
 One tick of the autonomous bug-bounty loop, wired together and auditable:
 

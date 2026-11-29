@@ -3,7 +3,7 @@ skill: protocol-re
 title: "Protocol & Format RE"
 category: "Security · Reverse Engineering"
 load_when: "Thick clients/games/IoT/custom binary protocols or formats."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Protocol & Format RE

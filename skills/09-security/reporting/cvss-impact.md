@@ -3,7 +3,7 @@ skill: cvss-impact
 title: "CVSS & Impact"
 category: "Security · Reporting"
 load_when: "Phase 06/07, to set/justify severity."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # CVSS & Impact

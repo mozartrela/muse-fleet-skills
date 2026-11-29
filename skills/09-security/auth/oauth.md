@@ -3,7 +3,7 @@ skill: oauth
 title: "OAuth / OIDC"
 category: "Security · Auth"
 load_when: "Any 'Sign in with…' / OAuth / OIDC / SSO."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # OAuth / OIDC

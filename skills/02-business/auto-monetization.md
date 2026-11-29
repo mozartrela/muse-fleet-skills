@@ -3,7 +3,7 @@ skill: auto-monetization
 title: "Autonomous Monetization Engine"
 category: "Business & Monetization"
 load_when: "monetize otomatis, auto revenue, passive income, auto jual, auto pricing, dynamic pricing"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Autonomous Monetization Engine
@@ -31,7 +31,7 @@ balance, saldo, net worth, kekayaan bersih
 
 ## OVERVIEW
 
-auto-monetization is the Autonomous Monetization Engine — the financial brain of SUPERAGENT V10.
+auto-monetization is the Autonomous Monetization Engine — the financial brain of Fleet.
 It tracks all revenue streams and costs across the operator's digital operations,
 maintains treasury accounting (daily/weekly/monthly P&L), and executes autonomous
 revenue optimization strategies including MEV extraction, airdrop farming, yield
@@ -466,4 +466,4 @@ monetization:
 
 ## VERSION
 
-1.0.0 — 2026-07-08 — Initial release for SUPERAGENT V10
+1.0.0 — 2026-07-08 — Initial release for Fleet

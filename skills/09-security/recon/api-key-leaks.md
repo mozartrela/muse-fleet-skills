@@ -3,7 +3,7 @@ skill: api-key-leaks
 title: "API Key & Secret Leakage"
 category: "Security · Recon"
 load_when: "api key leaks, secret leak, leaked credentials, hardcoded key, github dork secret, js secret, exposed token"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

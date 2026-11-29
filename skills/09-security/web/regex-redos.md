@@ -3,7 +3,7 @@ skill: regex-redos
 title: "ReDoS (Regular Expression DoS)"
 category: "Security · Web"
 load_when: "redos, regex dos, regular expression dos, catastrophic backtracking, evil regex, regex denial of service"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

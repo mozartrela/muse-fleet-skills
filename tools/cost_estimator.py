@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 tools/cost_estimator.py — Token & cost estimator (runnable)
-(V10 — makes the agent cost-aware: estimate before you spend)
+((Fleet) — makes the agent cost-aware: estimate before you spend)
 
 Estimates the token footprint and dollar cost of a task BEFORE running it:
   boot context + the skill(s) the router would load + your prompt + an expected

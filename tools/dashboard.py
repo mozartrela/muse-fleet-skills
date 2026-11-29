@@ -73,8 +73,8 @@ def build_dashboard_html(data: dict) -> str:
     ver = data.get("version", "v4.0")
     return f"""<!doctype html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SUPERAGENT {html.escape(ver)}</title><style>{_CSS}</style></head><body>
-<h1>SUPERAGENT <span class="acc">{html.escape(ver)}</span></h1>
+<title>Fleet {html.escape(ver)}</title><style>{_CSS}</style></head><body>
+<h1>Fleet <span class="acc">{html.escape(ver)}</span></h1>
 <div class="sub">live dashboard · {time.strftime('%Y-%m-%d %H:%M:%S')}</div>
 <div class="grid">{''.join(cards)}</div>
 <script>setTimeout(()=>location.reload(),30000)</script>

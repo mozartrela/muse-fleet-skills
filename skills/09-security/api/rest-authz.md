@@ -3,7 +3,7 @@ skill: rest-authz
 title: "REST Authorization (BOLA/BFLA)"
 category: "Security · API"
 load_when: "Any REST API with ids or role-gated functions (API1/API5)."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # REST Authorization (BOLA/BFLA)

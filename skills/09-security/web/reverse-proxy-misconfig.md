@@ -3,7 +3,7 @@ skill: reverse-proxy-misconfig
 title: "Reverse Proxy Misconfigurations"
 category: "Security · Web"
 load_when: "reverse proxy misconfig, nginx misconfig, path confusion, proxy bypass, X-Accel, off-by-slash, alias traversal, header smuggling proxy"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

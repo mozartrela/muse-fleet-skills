@@ -1,14 +1,14 @@
 # Contributors
 
-SUPERAGENT is built on contributions from the CVC Group and the broader operator ecosystem.
+Fleet is built on contributions from the CVC Group and the broader operator ecosystem.
 
 ---
 
-## V10 Contributor
+## (Fleet) Contributor
 
-**V10 Contributor Setya & CVC Group**
+**(Fleet) Contributor Setya & CVC Group**
 **Contributions:**
-- V10 architecture rework, unified security domain, autonomy engine
+- (Fleet) architecture rework, unified security domain, autonomy engine
 - Runnable tooling suite (router, scope-parser, recon-engine, payload-gen, report-builder, cve-mapper, autopilot, doctor)
 - Documentation set (WHY / GUIDE / BUGBOUNTY-GUIDE / FLOWMAP / STRUCTURE / ARCHITECTURE / AUDIT)
 

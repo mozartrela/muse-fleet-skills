@@ -3,7 +3,7 @@ skill: nft-minter
 title: "Universal NFT Minter"
 category: "Web3 & Crypto"
 load_when: "mint, opensea, manifold, zora, seadrop, NFT, claim, drop, collection"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Universal NFT Minter

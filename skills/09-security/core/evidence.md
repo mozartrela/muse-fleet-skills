@@ -3,7 +3,7 @@ skill: evidence
 title: "Evidence Hygiene"
 category: "Security · Bug-Hunt Core"
 load_when: "Phase 05-07 when confirming a finding."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Evidence Hygiene

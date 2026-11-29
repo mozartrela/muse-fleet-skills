@@ -3,7 +3,7 @@ skill: alpha-radar
 title: "Pre-TGE Alpha Radar"
 category: "Web3 & Crypto"
 load_when: "alpha airdrop, pre-TGE, points program, testnet incentivized, radar airdrop, proyek belum ada token"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Pre-TGE Alpha Radar

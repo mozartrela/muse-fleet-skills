@@ -3,7 +3,7 @@ skill: ctf-crypto
 title: "CTF Cryptography"
 category: "Security"
 load_when: "CTF crypto, RSA attack, Wiener, Hastad, common modulus, Coppersmith, padding oracle, nonce reuse"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # CTF Cryptography

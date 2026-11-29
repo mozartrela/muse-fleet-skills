@@ -3,7 +3,7 @@ skill: dns-rebinding
 title: "DNS Rebinding"
 category: "Security · Web"
 load_when: "dns rebinding, rebind, ssrf dns, ip rebinding, localhost rebind, singularity, internal service access"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

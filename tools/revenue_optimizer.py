@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 revenue_optimizer.py — Autonomous Monetization Optimizer v1.0.0
-SUPERAGENT V10 | Production-Grade Revenue Pipeline
+Fleet | Production-Grade Revenue Pipeline
 
 PASSIVE BY DEFAULT: All execution is simulation-only unless --broadcast flag is set.
 Global circuit breaker caps protect against runaway strategies.

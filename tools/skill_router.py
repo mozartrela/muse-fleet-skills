@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 tools/skill_router.py — Keyword-weighted skill router (runnable)
-(V10 core — the executable form of the AGENTS.md keyword table)
+((Fleet) core — the executable form of the AGENTS.md keyword table)
 
 Turns the keyword weight table in AGENTS.md into a real scorer: given an
 operator request, it computes a weighted score per skill and returns the

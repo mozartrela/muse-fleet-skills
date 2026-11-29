@@ -1,19 +1,19 @@
-# 🚀 SUPERAGENT V10 — Release & Demo Guide
+# 🚀 Fleet — Release & Demo Guide
 
-Everything you need to ship V10 and show it off. This is the "walk a friend through it in 3 minutes" playbook.
+Everything you need to ship (Fleet) and show it off. This is the "walk a friend through it in 3 minutes" playbook.
 
 ---
 
 ## 1. One-line pitch
 
-> **SUPERAGENT V10 IRONCLAW** — one autonomous agent, 159 on-demand skills, a legal gatekeeper, and a bug-bounty engine that finds its own work. Every claim is backed by runnable tools and **458 passing tests**.
+> **Fleet Agent** — one autonomous agent, 159 on-demand skills, a legal gatekeeper, and a bug-bounty engine that finds its own work. Every claim is backed by runnable tools and **458 passing tests**.
 
 ---
 
 ## 2. First-time setup (10 seconds)
 
 ```bash
-unzip SUPERAGENT-V10.zip && cd SUPERAGENT-V10
+unzip Fleet.zip && cd Fleet
 ./install.sh
 ```
 
@@ -23,7 +23,7 @@ unzip SUPERAGENT-V10.zip && cd SUPERAGENT-V10
 ✅ python3 found
 🟢 HEALTHY
 ✓ Ran 458 tests — OK
-✅ SUPERAGENT V10 is ready.
+✅ Fleet is ready.
 ```
 
 Core needs **nothing but Python 3.8+** (standard library only). Heavy security/crypto extras are optional.
@@ -79,9 +79,9 @@ python3 tools/hunt_orchestrator.py demo --gate-mode auto
 
 ---
 
-## 5. Talking points — what makes V10 different
+## 5. Talking points — what makes (Fleet) different
 
-- **It finds its own work.** Most "autonomous" agents wait for a target. V10 prospects public bug-bounty programs itself — then a hard **Authorization Gate** keeps it legal (`strict` by default: no testing without human confirmation).
+- **It finds its own work.** Most "autonomous" agents wait for a target. (Fleet) prospects public bug-bounty programs itself — then a hard **Authorization Gate** keeps it legal (`strict` by default: no testing without human confirmation).
 - **It's executable, not just documented.** The router, gate, autopilot, orchestrator, and doctor are **real Python with 69 dedicated tests** — not Markdown diagrams.
 - **It's one clean system.** 159 skills in 12 category folders, one unified security domain (109 skills), and a documentation trio (`FLOWMAP` · `STRUCTURE` · `ARCHITECTURE`) with **zero dead-end links**.
 - **It's safe by design.** Code-enforced guardrails: Spend Governor, Authorization Gate, scope-guard, wallet-signature treasury gate, `SKILLS.lock` integrity.
@@ -91,11 +91,11 @@ python3 tools/hunt_orchestrator.py demo --gate-mode auto
 
 ## 6. Reading path for a new user
 
-1. `WHY-V10.md` — the complete guide (intro, pillars, what's different).
+1. `WHY-(Fleet).md` — the complete guide (intro, pillars, what's different).
 2. `FLOWMAP.md` — how everything connects.
 3. `STRUCTURE.md` — where everything lives.
 4. `docs/ARCHITECTURE.md` — the design reference.
-5. `docs/CHANGELOG.md` — the V7 → V10 evolution.
+5. `docs/CHANGELOG.md` — the V7 → (Fleet) evolution.
 
 ---
 
@@ -114,8 +114,8 @@ python3 tools/hunt_orchestrator.py demo --gate-mode auto
 
 ## 8. Safety note (say this out loud during a demo)
 
-Everything in the demo runs **offline and contacts no real system**. SUPERAGENT V10 is for **authorized testing only** — your own assets, labs you control, or programs that publicly invite testing. The Authorization Gate and `scope-guard` enforce this; the default posture is **discover auto · test gated · submit manual**.
+Everything in the demo runs **offline and contacts no real system**. Fleet is for **authorized testing only** — your own assets, labs you control, or programs that publicly invite testing. The Authorization Gate and `scope-guard` enforce this; the default posture is **discover auto · test gated · submit manual**.
 
 ---
 
-> **TL;DR for the release post:** "V10 is a 158-skill autonomous agent that finds its own bug-bounty work behind a legal gate — and every piece actually runs. `./demo.sh` proves it in 3 minutes. 458 tests, 0 errors."
+> **TL;DR for the release post:** "(Fleet) is a 158-skill autonomous agent that finds its own bug-bounty work behind a legal gate — and every piece actually runs. `./demo.sh` proves it in 3 minutes. 458 tests, 0 errors."

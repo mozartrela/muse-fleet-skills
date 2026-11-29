@@ -3,7 +3,7 @@ skill: ssl-tls
 title: "SSL/TLS Security"
 category: "Security · Web"
 load_when: "ssl tls, certificate, heartbleed, weak cipher, tls misconfig, cert validation, mitm, hsts"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

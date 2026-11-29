@@ -1,5 +1,5 @@
-# HEARTBEAT.md — Session Heartbeat Checklist (v10)
-# SUPERAGENT V10 IRONCLAW SUPREME
+# HEARTBEAT.md — Session Heartbeat Checklist ((v1))
+# Fleet Agent SUPREME
 # Runs every session start. Keep token cost low.
 
 ---
@@ -18,9 +18,9 @@
 7. (daily-briefing) daily briefing if due         → tools/briefing.py push_briefing (once/day guard)  [v4.0]
    alert engine runs as background poll (tools/alerts.py run)
 8. (daily-watchdog) watchdog.touch_heartbeat()    → mark bot alive; watchdog/triage run as services  [v4.0]
-9. (v10) autonomous scan               → scan memory + projects for pending autonomous actions
+9. ((v1)) autonomous scan               → scan memory + projects for pending autonomous actions
    auto-execute SAFE_AUTO_ACTIONS; flag others with priority+context to operator
-10. (v10) profit ledger init           → tools/profit_ledger.py init_session
+10. ((v1)) profit ledger init           → tools/profit_ledger.py init_session
     track P&L from session start (gas, costs, revenue, profit)
     reference MEMORY.md REVENUE LOG for running aggregates
 ```
@@ -38,7 +38,7 @@ If memory shows incomplete deployment → offer resume:
 If operator returns after gap > 7 days → quick context recap (3 lines max):
 > `Last session: [project] | Last decision: [X] | Open: [Y]`
 
-### Team Session Continuity (v10)
+### Team Session Continuity ((v1))
 
 If team member detected in USER.md → check last interaction per member:
 > `Team: [name] last active [date] — [open tasks / none]`
@@ -67,7 +67,7 @@ tokens_used:        approximate count
 time_source:        layer_1 | layer_2 | layer_3 | layer_4 | layer_5
 last_time_check:    timestamp
 active_team_members: [name, name]  // who's in this session
-session_p&l:        { revenue: 0, costs: 0, net: 0 }  // v10 profit ledger
+session_p&l:        { revenue: 0, costs: 0, net: 0 }  // (v1) profit ledger
 ```
 
 ### Time refresh during heartbeat
@@ -86,4 +86,4 @@ On each heartbeat:
 - Memory writes: append only — never re-dump entire memory
 - Hard ceiling: 12k context spent on system. If higher, run self-audit audit.
 - Always-on bootstrap: ~3.5k (AGENTS + SOUL + IDENTITY + USER + TOOLS + MEMORY + HEARTBEAT)
-- V10 additions (team context + revenue log) add ~0.5k to always-on budget vs v4.2
+- (Fleet) additions (team context + revenue log) add ~0.5k to always-on budget vs v4.2

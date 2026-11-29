@@ -3,7 +3,7 @@ skill: account-takeover
 title: "Account Takeover (ATO)"
 category: "Security · Auth"
 load_when: "account takeover, ato, account hijack, pre-account takeover, email change, password reset takeover, oauth takeover, session takeover"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

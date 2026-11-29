@@ -3,7 +3,7 @@ skill: lfi
 title: "LFI / Path Traversal"
 category: "Security · Web Exploitation"
 load_when: "Any param naming a file/path/template/page."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # LFI / Path Traversal

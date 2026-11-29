@@ -3,7 +3,7 @@ skill: deep-strategy
 title: "Deep Decomposition & Strategy"
 category: "Meta & Self-Improvement"
 load_when: "decompose, breakdown, strategy, strategi, deep analysis, dekomposisi, pecah masalah"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Deep Decomposition & Strategy

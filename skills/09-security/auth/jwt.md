@@ -3,7 +3,7 @@ skill: jwt
 title: "JWT Attacks"
 category: "Security · Auth"
 load_when: "Any JWT (eyJ...)."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # JWT Attacks

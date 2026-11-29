@@ -1,4 +1,4 @@
-# 📘 SUPERAGENT V10 — The Complete User Guide
+# 📘 Fleet — The Complete User Guide
 
 > From absolute zero to total confidence. Every feature, every skill, every tool — explained with tutorials and examples, so you never have to ask "how do I…?" again.
 >
@@ -9,7 +9,7 @@
 ## 📑 Table of Contents
 
 **Part I — Foundation**
-- [1. What SUPERAGENT V10 is (from zero)](#1-what-superagent-v10-is-from-zero)
+- [1. What Fleet is (from zero)](#1-what-Fleet-is-from-zero)
 - [2. Install & verify (step by step)](#2-install--verify-step-by-step)
 - [3. Core concepts (skills, router, tools, modes)](#3-core-concepts)
 - [4. Your first 5 minutes (tutorial)](#4-your-first-5-minutes-tutorial)
@@ -47,9 +47,9 @@
 
 # Part I — Foundation
 
-## 1. What SUPERAGENT V10 is (from zero)
+## 1. What Fleet is (from zero)
 
-Imagine hiring one expert who is, at once, a profitable freelancer, a senior engineer, a viral content creator, an on-chain crypto operator, and a professional security researcher — and who only shows up with the exact expertise a task needs. That's SUPERAGENT V10.
+Imagine hiring one expert who is, at once, a profitable freelancer, a senior engineer, a viral content creator, an on-chain crypto operator, and a professional security researcher — and who only shows up with the exact expertise a task needs. That's Fleet.
 
 Technically, it's a **skill pack for AI agents**: a folder of **159 specialized "skill" files** plus **77 runnable tools**. You load it into an AI agent host (OpenClaw, Claude, Hermes, etc.), and from then on the agent behaves like a focused specialist instead of a generic chatbot.
 
@@ -71,8 +71,8 @@ Three things make it special:
 
 ### Step 1 — Unpack
 ```bash
-unzip SUPERAGENT-V10.zip
-cd SUPERAGENT-V10
+unzip Fleet.zip
+cd Fleet
 ```
 
 ### Step 2 — Run the installer (checks + verifies everything)
@@ -84,7 +84,7 @@ Expected ending:
 ✅ python3 found
 🟢 HEALTHY
 ✓ Ran 458 tests — OK
-✅ SUPERAGENT V10 is ready.
+✅ Fleet is ready.
 ```
 If you see that, you're done. If not, jump to [§21 Troubleshooting](#21-troubleshooting).
 
@@ -468,7 +468,7 @@ Plus dozens more domain tools (revenue, cost-ledger, reflection, eval, watchdog,
 
 ## 20. Updating from an older version
 
-> Coming from **V7** (codes like `sk0`, `m14`, `x1`) or an earlier V10 build? Here's the clean path.
+> Coming from **V7** (codes like `sk0`, `m14`, `x1`) or an earlier (Fleet) build? Here's the clean path.
 
 ### What changed (so nothing surprises you)
 - **Skill names** went from codes to **descriptive names** (`sk1` → `monetization`, `sk43` → `ctf-web-exploit`). Old names are gone. Full old→new map: `INDEX.md`.
@@ -483,8 +483,8 @@ cp -r OLD/memory        ~/sa-backup-memory
 cp    OLD/docs/USER.md  ~/sa-backup-USER.md
 cp    OLD/.env          ~/sa-backup-env 2>/dev/null || true
 
-# 2. Unpack V10 FRESH (don't merge — names changed)
-unzip SUPERAGENT-V10.zip && cd SUPERAGENT-V10
+# 2. Unpack (Fleet) FRESH (don't merge — names changed)
+unzip Fleet.zip && cd Fleet
 
 # 3. Restore your customizations
 cp ~/sa-backup-USER.md docs/USER.md
@@ -496,8 +496,8 @@ cp -r ~/sa-backup-memory/* memory/ 2>/dev/null || true
 ```
 
 ### Don't do this
-- ❌ Don't copy an old `skills/` **over** V10's — names/structure differ; you'll create duplicates + broken links.
-- ❌ Don't keep an old `SKILLS.lock` — V10 regenerates it; a stale lock fails integrity.
+- ❌ Don't copy an old `skills/` **over** (Fleet)'s — names/structure differ; you'll create duplicates + broken links.
+- ❌ Don't keep an old `SKILLS.lock` — Fleet regenerates it; a stale lock fails integrity.
 - ❌ Don't reference old skill IDs in your scripts. Find stragglers: `grep -rnE '\b(sk|m|x)[0-9]+\b' your-scripts/`.
 
 ---
@@ -510,7 +510,7 @@ cp -r ~/sa-backup-memory/* memory/ 2>/dev/null || true
 | `python3: command not found` | Python missing / not on PATH | install Python 3.8+ (`brew install python3` / `apt install python3`) |
 | Doctor shows `🔴 links` | a doc links to a missing file | run `python3 tools/selfcheck.py` — it prints the exact broken links |
 | `No module named 'requests'` | optional network dep absent | `pip install requests` — only needed for that specific tool; core works without it |
-| Test mentions `sha3` | optional crypto lib absent | harmless — V10 has a pure-Python fallback; all 458 tests still pass |
+| Test mentions `sha3` | optional crypto lib absent | harmless — Fleet has a pure-Python fallback; all 458 tests still pass |
 | Router returns "no match" | phrasing missed the keywords | rephrase with the skill/vuln name, or check the table in `AGENTS.md` |
 | Agent loads the "wrong" skill | keyword collision (e.g. "API" outranks "idor") | be specific ("idor on the orders page"); security playbooks win ties |
 | `./demo.sh` shows odd characters | your terminal lacks color/unicode | works fine; or run the tools individually |
@@ -565,7 +565,7 @@ The pack itself makes no network calls in its core/tools (they're offline/determ
 Skill/tool/test counts, `SKILLS.lock` integrity (SHA-256), broken-link scan across all docs, and a smoke test of the router + autonomy engine. Run `python3 tools/selfcheck.py` anytime.
 
 **Q: Which file should I read first?**
-`WHY-V10.md` (why) → this `GUIDE.md` (how) → `BUGBOUNTY-GUIDE.md` (if hunting bugs) → `FLOWMAP.md` (how it connects).
+`WHY-(Fleet).md` (why) → this `GUIDE.md` (how) → `BUGBOUNTY-GUIDE.md` (if hunting bugs) → `FLOWMAP.md` (how it connects).
 
 **Q: Can I use it commercially / resell it?**
 See `LICENSE`. In short: it's a commercial-license pack — check the file for exact terms.
@@ -611,17 +611,17 @@ SECURITY ENGINE (safe, offline)
   python3 tools/hunt_orchestrator.py demo        discover→gate→hunt-plan
 
 READ (in order)
-  WHY-V10.md            why V10 exists (intro, pillars, what's different)
+  WHY-(Fleet).md            why (Fleet) exists (intro, pillars, what's different)
   GUIDE.md              this file — everything, how to use it all
   BUGBOUNTY-GUIDE.md    full security/bug-bounty walkthrough
   FLOWMAP.md            how it all connects
   STRUCTURE.md          folder map
   docs/MANIFEST.md      every file + what it does
   docs/ARCHITECTURE.md  the design
-  INDEX.md              file index + V7→V10 rename map
+  INDEX.md              file index + V7→(Fleet) rename map
   RELEASE.md            how to demo it to others
 ```
 
 ---
 
-> **Golden rule:** describe the goal → the router loads the right skill → the agent executes → it names your next step. For anything security, the gate keeps it legal. When unsure, run `python3 tools/selfcheck.py` and skim `WHY-V10.md`. You now know everything you need. 🚀
+> **Golden rule:** describe the goal → the router loads the right skill → the agent executes → it names your next step. For anything security, the gate keeps it legal. When unsure, run `python3 tools/selfcheck.py` and skim `WHY-(Fleet).md`. You now know everything you need. 🚀

@@ -3,7 +3,7 @@ skill: xslt-injection
 title: "XSLT Injection"
 category: "Security · Web"
 load_when: "xslt injection, xsl injection, xml transformation, document(), php:function, xslt rce, xslt file read"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

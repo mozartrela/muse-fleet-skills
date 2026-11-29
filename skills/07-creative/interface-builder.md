@@ -3,7 +3,7 @@ skill: interface-builder
 title: "Interface Construction"
 category: "Design & Media"
 load_when: "landing page, react, tailwind, frontend, website, UI, HTML, CSS"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Interface Construction

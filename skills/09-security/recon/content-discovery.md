@@ -3,7 +3,7 @@ skill: content-discovery
 title: "Content & Param Discovery"
 category: "Security · Recon"
 load_when: "Phase 01/03 per host, for hidden functionality."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Content & Param Discovery

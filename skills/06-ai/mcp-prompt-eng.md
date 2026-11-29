@@ -3,7 +3,7 @@ skill: mcp-prompt-eng
 title: "MCP-Builder & Prompt Engineering"
 category: "AI & Inference"
 load_when: "MCP server, bikin MCP, prompt engineering, fix prompt, FastMCP, tool schema"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # MCP-Builder & Prompt Engineering

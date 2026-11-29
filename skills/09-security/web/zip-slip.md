@@ -3,7 +3,7 @@ skill: zip-slip
 title: "Zip Slip / Path Traversal in Archives"
 category: "Security · Web"
 load_when: "zip slip, archive traversal, tar slip, zip extraction, path traversal upload, ../ in zip, symlink archive"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

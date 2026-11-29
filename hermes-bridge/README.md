@@ -1,8 +1,8 @@
-# Hermes Bridge — SUPERAGENT V10 ↔ Hermes Runtime
+# Hermes Bridge — Fleet ↔ Hermes Runtime
 
 ## What is this?
 
-The Hermes Bridge maps SUPERAGENT V10 skills and tools to native Hermes runtime calls. 
+The Hermes Bridge maps Fleet skills and tools to native Hermes runtime calls. 
 It enables crypto operations (swap, bridge, mint, deploy) to run through Hermes's 
 `skills/hermes/scripts/` Python templates with proper environment and governance.
 
@@ -41,7 +41,7 @@ export ETHERSCAN_API_KEY="YOUR_KEY"  # For contract verification
 ## Architecture
 
 ```
-SUPERAGENT V10 (web3-ops/nft-minter/H1-H10)
+Fleet (web3-ops/nft-minter/H1-H10)
         ↓
 hermes-bridge/adapter.py (this file)
         ↓
@@ -54,7 +54,7 @@ Blockchain RPC
 
 ## Tool Mapping
 
-| SUPERAGENT Tool | Hermes Script | Required Env |
+| Fleet Tool | Hermes Script | Required Env |
 |----------------|---------------|-------------|
 | swap | swap_engine.py | RPC_URL, PRIVATE_KEY |
 | bridge | bridge_engine.py | RPC_URL, PRIVATE_KEY |

@@ -3,7 +3,7 @@ skill: android
 title: "Android Testing"
 category: "Security · Mobile"
 load_when: "Any Android APK in scope; the app maps the backend."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Android Testing

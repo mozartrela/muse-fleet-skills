@@ -3,7 +3,7 @@ skill: saml
 title: "SAML"
 category: "Security · Auth"
 load_when: "Enterprise SSO using SAML (ACS, SAMLResponse)."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # SAML

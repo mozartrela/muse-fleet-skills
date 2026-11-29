@@ -3,7 +3,7 @@ skill: file-upload
 title: "File Upload"
 category: "Security · Web Exploitation"
 load_when: "Any upload feature (avatar/doc/import/attachment)."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # File Upload

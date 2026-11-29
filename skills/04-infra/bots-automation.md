@@ -3,7 +3,7 @@ skill: bots-automation
 title: "Process Orchestration & Bots"
 category: "Infrastructure & DevOps"
 load_when: "telegram bot, cron, webhook, n8n, automate, bot, otomatis, schedule, jadwal"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Process Orchestration & Bots

@@ -3,14 +3,14 @@ skill: decision-support
 title: "Problem Shaping & Decision Support"
 category: "Meta & Self-Improvement"
 load_when: "problem shaping, decision support, framing, brainstorm, prioritas, keputusan, tradeoff, ambiguitas"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Problem Shaping & Decision Support
 
 Skill "human-level" sebelum eksekusi: ubah tujuan kabur jadi subtask presisi, brainstorm dengan sign-off operator, dan dukung keputusan saat informasi gak lengkap. deep-strategy = dekomposisi/strategi teknis. decision-support = **framing & keputusan di hulu**, saat masalahnya sendiri belum jelas.
 
-> Catatan budaya: ini satu-satunya cluster yang sengaja **memperlambat** sebelum eksekusi. SUPERAGENT default "execute first". decision-support cuma nyala saat tujuan ambigu atau taruhannya tinggi — bukan buat tiap task. Jangan over-shape task yang udah jelas.
+> Catatan budaya: ini satu-satunya cluster yang sengaja **memperlambat** sebelum eksekusi. Fleet default "execute first". decision-support cuma nyala saat tujuan ambigu atau taruhannya tinggi — bukan buat tiap task. Jangan over-shape task yang udah jelas.
 
 ---
 

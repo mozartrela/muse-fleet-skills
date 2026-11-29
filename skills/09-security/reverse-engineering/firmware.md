@@ -3,7 +3,7 @@ skill: firmware
 title: "Firmware RE"
 category: "Security · Reverse Engineering"
 load_when: "IoT/router/embedded firmware images in scope."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Firmware RE

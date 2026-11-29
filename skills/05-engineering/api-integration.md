@@ -3,7 +3,7 @@ skill: api-integration
 title: "Protocol Binding & Service Bridge"
 category: "Data & Integration"
 load_when: "API, REST, webhook, midtrans, integrasi, endpoint, SDK, integration"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Protocol Binding & Service Bridge

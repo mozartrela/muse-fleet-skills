@@ -3,7 +3,7 @@ skill: osint
 title: "Passive OSINT"
 category: "Security · Recon"
 load_when: "Phase 01, first — passive intel, zero target noise."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Passive OSINT

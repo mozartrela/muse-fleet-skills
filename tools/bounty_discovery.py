@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 tools/bounty_discovery.py — Autonomous Bug-Bounty Field Discovery & Qualifier
-(V10, skill: bug-bounty-autonomy)
+((Fleet), skill: bug-bounty-autonomy)
 
 PASSIVE by design. This tool does NOT touch any target asset. It only models
 candidate bug-bounty *fields* (public programs / VDP pages / security.txt

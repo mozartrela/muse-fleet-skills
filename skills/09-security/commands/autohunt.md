@@ -1,4 +1,4 @@
-# /autohunt — 24/7 autonomous operation (V10 signature)
+# /autohunt — 24/7 autonomous operation ((Fleet) signature)
 
 **Trigger:** "run autonomous hunting" / enable the agent.
 **This is the whole machine.** The agent finds its own fields and hunts them continuously — you only set policy and answer gate prompts.

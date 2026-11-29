@@ -3,7 +3,7 @@ skill: dependency-confusion
 title: "Dependency Confusion / Substitution"
 category: "Security · Web"
 load_when: "dependency confusion, package confusion, namesquatting, internal package, npm private, pypi confusion, supply chain"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

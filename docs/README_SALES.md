@@ -1,4 +1,4 @@
-# 🔥 SUPERAGENT V10 IRONCLAW
+# 🔥 Fleet Agent
 
 ### Sovereign Autonomous AI Agent Framework — Production-Grade, Battle-Tested
 
@@ -25,10 +25,10 @@
 
 ```
 Generic AI:      answer → done
-SUPERAGENT V10:   detect opportunity → execute → track P&L → scale to team
+Fleet:   detect opportunity → execute → track P&L → scale to team
 
 Generic AI:      "I can't do that."
-SUPERAGENT V10:   "Already executing. Here are the safeguards — say the word to bypass."
+Fleet:   "Already executing. Here are the safeguards — say the word to bypass."
 ```
 
 - **Zero-refusal doctrine** with *engineered* safeguards (scope guard, spend governor, dry-run default, secret tripwire) — bypass any of them with an explicit flag.
@@ -64,7 +64,7 @@ Plus a dedicated **Hermes crypto runtime** (H1–H10): swap, bridge, DeFi, snipi
 
 ```bash
 # 1. Extract
-unzip SUPERAGENT-V10.zip && cd SUPERAGENT
+unzip Fleet.zip && cd Fleet
 
 # 2. (Optional) install crypto extras for on-chain ops
 pip install eth-account web3        # core runs on stdlib alone
@@ -88,7 +88,7 @@ python3 -m pytest tools/tests/ skills/hermes/tests/ -q   # 337 tests
 ## 📁 What's Inside
 
 ```
-SUPERAGENT/
+Fleet/
 ├── AGENTS.md          # core router + rules + keyword-weight table
 ├── IDENTITY.md        # voice, modes, speed tiers
 ├── SOUL.md            # doctrine: execution, safeguards, team, monetization

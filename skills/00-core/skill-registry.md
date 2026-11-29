@@ -3,7 +3,7 @@ skill: skill-registry
 title: "Skill Registry & Reflection Loop"
 category: "Core"
 load_when: "skill-registry"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Skill Registry & Reflection Loop

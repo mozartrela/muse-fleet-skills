@@ -3,7 +3,7 @@ skill: xss
 title: "XSS (reflected / stored / DOM / blind)"
 category: "Security · Web Exploitation"
 load_when: "Any user input rendered in a page or reachable client-side sink."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # XSS (reflected / stored / DOM / blind)

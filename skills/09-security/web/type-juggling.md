@@ -3,7 +3,7 @@ skill: type-juggling
 title: "Type Juggling / Loose Comparison"
 category: "Security · Web"
 load_when: "type juggling, loose comparison, php type juggling, magic hash, == vs ===, 0e hash collision, json type confusion"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

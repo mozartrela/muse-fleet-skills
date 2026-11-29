@@ -3,7 +3,7 @@ skill: disclosure
 title: "Disclosure & Triage"
 category: "Security · Reporting"
 load_when: "Phases 07-09."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Disclosure & Triage

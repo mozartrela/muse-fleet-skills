@@ -3,7 +3,7 @@ skill: batch-parallel
 title: "Batch / Parallel Operations"
 category: "Engineering"
 load_when: "batch, parallel, bulk, mass, queue, worker, concurrent, throughput"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Batch / Parallel Operations

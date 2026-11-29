@@ -3,7 +3,7 @@ skill: smart-contract-audit
 title: "Smart Contract Audit"
 category: "Security · Web3"
 load_when: "Any Solidity/EVM contract in scope (Immunefi-style)."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Smart Contract Audit

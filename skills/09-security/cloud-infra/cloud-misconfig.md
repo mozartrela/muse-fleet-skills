@@ -3,7 +3,7 @@ skill: cloud-misconfig
 title: "Cloud Misconfiguration"
 category: "Security · Cloud/Infra"
 load_when: "AWS/GCP/Azure target; after SSRF or when buckets/keys surface."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Cloud Misconfiguration

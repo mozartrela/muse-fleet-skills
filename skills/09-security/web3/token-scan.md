@@ -3,7 +3,7 @@ skill: token-scan
 title: "Token / Rug Scanner"
 category: "Security · Web3"
 load_when: "A token/meme contract to assess for rug/honeypot."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Token / Rug Scanner

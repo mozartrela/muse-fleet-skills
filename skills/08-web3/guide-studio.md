@@ -3,7 +3,7 @@ skill: guide-studio
 title: "Auto Guide Studio"
 category: "Web3 & Crypto"
 load_when: "panduan airdrop, tutorial airdrop, guide step by step, artikel airdrop, naskah panduan"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Auto Guide Studio

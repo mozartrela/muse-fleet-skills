@@ -3,7 +3,7 @@ skill: xs-leak
 title: "XS-Leaks (Cross-Site Leaks)"
 category: "Security · Web"
 load_when: "xs-leak, cross-site leak, xsleak, timing attack, frame counting, cache probing, cross-origin leak, status code oracle"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

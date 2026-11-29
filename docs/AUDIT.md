@@ -1,8 +1,8 @@
-# 🔍 SUPERAGENT V10 — Full Audit Report
+# 🔍 Fleet — Full Audit Report
 
 A complete audit across six areas: tests, content security, consistency, tool hardening, code quality, and portability. Honest results — findings and fixes included.
 
-**Audit date:** V10 release candidate · **Verdict:** ✅ PASS (all real findings fixed)
+**Audit date:** (Fleet) release candidate · **Verdict:** ✅ PASS (all real findings fixed)
 
 ---
 
@@ -29,8 +29,8 @@ A complete audit across six areas: tests, content security, consistency, tool ha
 
 ## 2. Content security
 - ✅ **No real hardcoded secrets** in tools or skills (only clearly-labelled dummy samples, e.g. in `secret_tripwire.py` whose job is to *detect* leaks).
-- ✅ The **9 core V10 tools make zero network calls** — fully offline/deterministic.
-- ✅ No `eval()` / `exec()` / dangerous dynamic execution in the V10 toolset.
+- ✅ The **9 core (Fleet) tools make zero network calls** — fully offline/deterministic.
+- ✅ No `eval()` / `exec()` / dangerous dynamic execution in the (Fleet) toolset.
 - 🟡 **Finding (fixed):** `gateway_manager.py` (legacy V7 deploy tool) uses `subprocess(..., shell=True)` with interpolated `repo_url`/`branch`. These are **operator-supplied deploy parameters**, never untrusted/network input — low practical risk. Added an explicit security note at the call site warning never to pass attacker-controlled data.
 
 ## 3. Consistency & integrity
@@ -49,12 +49,12 @@ Tested every new tool with empty input, malformed JSON, missing files, extreme v
 (Earlier in development, 4 input-handling crashes in `cost_estimator`, `skill_scaffold`, `bounty_gate`, `autopilot` were already found and fixed with regression tests.)
 
 ## 5. Code quality
-- ✅ No `TODO`/`FIXME`/`HACK`/dead code in the new V10 tools.
+- ✅ No `TODO`/`FIXME`/`HACK`/dead code in the new (Fleet) tools.
 - ✅ No bare `except:` in new tools; `selfcheck` uses scoped exceptions by design (so one bad file can't abort the health check).
 - ✅ Tools that write files do so to predictable paths; `autopilot` offers `--no-memory` to leave no trace.
 
 ## 6. Dependency & portability
-- ✅ The **9 core V10 tools are standard-library only** — no `pip install` needed.
+- ✅ The **9 core (Fleet) tools are standard-library only** — no `pip install` needed.
 - ✅ No Python-3.10+-only syntax (no `match`/`case`, no 3.9-only str methods); type hints are guarded by `from __future__ import annotations`.
 - ✅ Verified running on **Python 3.9.6** (all 458 tests pass).
 - 🟡 **Finding (fixed):** `pyproject.toml` declared `requires-python = ">=3.11"`, contradicting the docs (`3.8+`) and reality (runs on 3.9). Corrected to `>=3.8` with classifiers for 3.8–3.12.
@@ -81,7 +81,7 @@ cd tools/tests && python3 -m unittest discover -p 'test_*.py'   # 398 tests
 
 ## Deep audit — all 76 tools (incl. 62 V7 legacy)
 
-A second, deeper pass covering every tool, not just the 9 core V10 ones.
+A second, deeper pass covering every tool, not just the 9 core (Fleet) ones.
 
 ### Command / code execution
 - **shell=True:** only 2 tools — `gateway_manager.py` (operator deploy params, security-noted) and `counts.py` (hardcoded `find` command). No injection path.

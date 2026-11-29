@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# demo.sh — SUPERAGENT V10 live showcase (zero external deps, offline, safe)
+# demo.sh — Fleet live showcase (zero external deps, offline, safe)
 # Run this in front of anyone. It proves the whole system actually works.
 #   ./demo.sh
 set -euo pipefail
@@ -12,7 +12,7 @@ rule()  { printf "\033[90m%s\033[0m\n" "─────────────�
 pause() { sleep "${DEMO_SLEEP:-0.6}"; }
 
 clear 2>/dev/null || true
-bold "⚡ SUPERAGENT V10 IRONCLAW — LIVE DEMO"
+bold "⚡ Fleet Agent — LIVE DEMO"
 cyan  "   One agent · 124 skills · autonomous engine · legal gate · all runnable"
 rule; pause
 

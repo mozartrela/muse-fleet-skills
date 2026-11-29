@@ -3,7 +3,7 @@ skill: omni-repurpose
 title: "Omni-Repurpose Engine"
 category: "Content & Marketing"
 load_when: "repurpose konten, ubah jadi thread, carousel IG, multi platform, script tiktok, distribusi konten"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Omni-Repurpose Engine

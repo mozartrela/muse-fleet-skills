@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# install.sh — SUPERAGENT V10 local setup & verification (one command)
+# install.sh — Fleet local setup & verification (one command)
 # Zero external deps. Checks your environment, verifies pack integrity,
 # runs the test suite, and prints how to use it.
 #   ./install.sh
@@ -12,7 +12,7 @@ red()   { printf "\033[31m%s\033[0m\n" "$*"; }
 cyan()  { printf "\033[36m%s\033[0m\n" "$*"; }
 rule()  { printf "\033[90m────────────────────────────────────────────────────────────\033[0m\n"; }
 
-bold "⚡ SUPERAGENT V10 IRONCLAW — Local Setup"
+bold "⚡ Fleet Agent — Local Setup"
 rule
 
 # 1) Python check
@@ -41,17 +41,17 @@ rule; echo
 
 # 4) Test suite
 bold "④ Running the test suite…"
-if python3 -m unittest discover -s tools/tests -p 'test_*.py' >/tmp/sa_v10_tests.log 2>&1; then
-  LINE="$(grep -E '^Ran ' /tmp/sa_v10_tests.log | tail -1)"
+if python3 -m unittest discover -s tools/tests -p 'test_*.py' >/tmp/sa_(v1)_tests.log 2>&1; then
+  LINE="$(grep -E '^Ran ' /tmp/sa_(v1)_tests.log | tail -1)"
   green "  ✓ $LINE — OK"
 else
-  red "  ✗ some tests failed:"; tail -15 /tmp/sa_v10_tests.log; exit 1
+  red "  ✗ some tests failed:"; tail -15 /tmp/sa_(v1)_tests.log; exit 1
 fi
 echo
 
 # 5) Done — usage
 rule
-green "✅ SUPERAGENT V10 is ready."
+green "✅ Fleet is ready."
 rule
 cat <<'USAGE'
   Try it:
@@ -62,7 +62,7 @@ cat <<'USAGE'
     python3 tools/hunt_orchestrator.py demo     discover→gate→hunt-plan
 
   Read next:
-    WHY-V10.md          intro, pillars, what's different
+    WHY-(Fleet).md          intro, pillars, what's different
     FLOWMAP.md          how everything connects
     docs/ARCHITECTURE.md   the design
     RELEASE.md          release & demo guide

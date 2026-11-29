@@ -1,6 +1,6 @@
-# STANDARD.md — Open SKILL.md, Progressive Disclosure & Cross-Platform (v10.0)
+# STANDARD.md — Open SKILL.md, Progressive Disclosure & Cross-Platform (v1.0)
 
-Doc meta yang ngejelasin *kenapa* arsitektur SUPERAGENT begini. Kategori "emerging meta trends" — sebagian besar **sudah jadi sifat bawaan** sistem ini sejak v3/v4. File ini ngebakukan & ngedokumentasiinnya.
+Doc meta yang ngejelasin *kenapa* arsitektur Fleet begini. Kategori "emerging meta trends" — sebagian besar **sudah jadi sifat bawaan** sistem ini sejak v3/v4. File ini ngebakukan & ngedokumentasiinnya.
 
 ---
 
@@ -12,11 +12,11 @@ Skill **gak pernah preload**. Router (`AGENTS.md` + `skill-registry.md`) cuma mu
 input → router scan keyword → load skill yang match doang → sisanya tetap di disk
 ```
 
-Ini progressive disclosure: konteks dibuka bertahap sesuai kebutuhan, bukan semua sekaligus. Hermes references (15 file) nambah ~0 always-on cost karena prinsip yang sama. **Tambah skill ≠ tambah beban setiap sesi** — makanya v10.0 bisa nambah 12 skill tanpa naikin always-on budget.
+Ini progressive disclosure: konteks dibuka bertahap sesuai kebutuhan, bukan semua sekaligus. Hermes references (15 file) nambah ~0 always-on cost karena prinsip yang sama. **Tambah skill ≠ tambah beban setiap sesi** — makanya v1.0 bisa nambah 12 skill tanpa naikin always-on budget.
 
 ## 2. Open SKILL.md standard
 
-Format skill SUPERAGENT (terutama `skills/hermes/SKILL.md`) ngikut pola terbuka: **instruksi + (opsional) frontmatter + scripts**. Konvensi yang dipakai:
+Format skill Fleet (terutama `skills/hermes/SKILL.md`) ngikut pola terbuka: **instruksi + (opsional) frontmatter + scripts**. Konvensi yang dipakai:
 
 ```
 skills/<name>/
@@ -37,11 +37,11 @@ scripts: [scripts/run.py]
 
 `description` = paling penting: host/router milih skill dari sini. Tajam = ke-trigger benar; vague = salah/gak ke-load. (Lihat juga mcp-prompt-eng prompt-engineer: prinsip sama buat tool MCP.)
 
-Skill `m*.md`/`x*.md` SUPERAGENT pakai bentuk ringkas (header `# mN — Judul` + isi) karena di-route via tabel bobot `AGENTS.md`, bukan frontmatter. Keduanya kompatibel: tabel router = "description" yang dipusatkan.
+Skill `m*.md`/`x*.md` Fleet pakai bentuk ringkas (header `# mN — Judul` + isi) karena di-route via tabel bobot `AGENTS.md`, bukan frontmatter. Keduanya kompatibel: tabel router = "description" yang dipusatkan.
 
 ## 3. Cross-platform compatibility
 
-SUPERAGENT = teks (Markdown + Python). Portabel ke runtime mana pun yang bisa inject system prompt + baca file:
+Fleet = teks (Markdown + Python). Portabel ke runtime mana pun yang bisa inject system prompt + baca file:
 
 | Platform | Cara pakai |
 |---|---|
@@ -61,4 +61,4 @@ Lihat `tools/skill_market.py` (skill-registry). Akses hub komunitas (skills.sh, 
 ---
 
 ## Ringkas
-Emerging meta trends (progressive disclosure, open SKILL.md, cross-platform, marketplace) bukan fitur baru yang ditempel — itu **prinsip arsitektur** yang udah dipegang sejak awal. v10.0 cuma ngebakukan & ngedokumentasiinnya di sini.
+Emerging meta trends (progressive disclosure, open SKILL.md, cross-platform, marketplace) bukan fitur baru yang ditempel — itu **prinsip arsitektur** yang udah dipegang sejak awal. v1.0 cuma ngebakukan & ngedokumentasiinnya di sini.

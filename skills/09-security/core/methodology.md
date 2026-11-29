@@ -3,7 +3,7 @@ skill: methodology
 title: "Core Methodology"
 category: "Security · Bug-Hunt Core"
 load_when: "Always — the mental model for every engagement."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Core Methodology

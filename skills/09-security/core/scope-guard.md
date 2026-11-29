@@ -3,7 +3,7 @@ skill: scope-guard
 title: "Scope Guard — the 5 gates"
 category: "Security · Bug-Hunt Core"
 load_when: "Phase 00 and before any new host or aggressive action. Non-negotiable."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Scope Guard — the 5 gates

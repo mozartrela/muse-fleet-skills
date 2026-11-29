@@ -3,7 +3,7 @@ skill: session
 title: "Session Management"
 category: "Security · Auth"
 load_when: "After any login; audit session lifecycle."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Session Management

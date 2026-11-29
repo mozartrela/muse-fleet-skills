@@ -1,61 +1,61 @@
-# ⚡ SUPERAGENT V10 IRONCLAW — The Complete Guide
+# ⚡ Fleet Agent — The Complete Guide
 
 > **One agent. One brain. 159 on-demand skills. A legal gatekeeper. An autonomous engine that actually runs.**
 >
-> V10 is not a version bump — it is a ground-up architectural rebuild that turns a capable-but-messy agent into a clean, interconnected, genuinely powerful system. This document explains what V10 is, why it exists, what makes it different, and how every piece fits together.
+> (Fleet) is not a version bump — it is a ground-up architectural rebuild that turns a capable-but-messy agent into a clean, interconnected, genuinely powerful system. This document explains what (Fleet) is, why it exists, what makes it different, and how every piece fits together.
 
 ---
 
 ## Table of Contents
 
-1. [What SUPERAGENT V10 Is](#1-what-superagent-v10-is)
-2. [The Problem V10 Solves](#2-the-problem-v10-solves)
-3. [The Five Pillars of V10](#3-the-five-pillars-of-v10)
-4. [What Makes V10 Different](#4-what-makes-v10-different)
+1. [What Fleet Is](#1-what-Fleet-is)
+2. [The Problem (Fleet) Solves](#2-the-problem-(v1)-solves)
+3. [The Five Pillars of (Fleet)](#3-the-five-pillars-of-(v1))
+4. [What Makes (Fleet) Different](#4-what-makes-(v1)-different)
 5. [Capability Map — All 159 Skills](#5-capability-map--all-159-skills)
 6. [The Autonomous Bug-Bounty Engine](#6-the-autonomous-bug-bounty-engine)
 7. [Safety by Design](#7-safety-by-design)
 8. [How It Runs — Three Modes](#8-how-it-runs--three-modes)
-9. [From V7 to V10 — The Evolution](#9-from-v7-to-v10--the-evolution)
+9. [From V7 to (Fleet) — The Evolution](#9-from-v7-to-(v1)--the-evolution)
 10. [By the Numbers](#10-by-the-numbers)
 11. [Getting Started](#11-getting-started)
 
 ---
 
-## 1. What SUPERAGENT V10 Is
+## 1. What Fleet Is
 
-SUPERAGENT V10 IRONCLAW is a **sovereign, autonomous, multi-domain agent framework**. In plain terms: it is a single AI operator that can run an entire digital operation end-to-end — earning money, shipping code, producing content, operating on-chain, and performing full-spectrum security work — without needing a different tool for each job.
+Fleet Agent is a **sovereign, autonomous, multi-domain agent framework**. In plain terms: it is a single AI operator that can run an entire digital operation end-to-end — earning money, shipping code, producing content, operating on-chain, and performing full-spectrum security work — without needing a different tool for each job.
 
 It is built on three ideas that most agent frameworks get wrong:
 
-- **Breadth without bloat.** V10 carries **159 specialized skills**, but loads only what a task needs. On boot it costs roughly **4.5k tokens**; every skill beyond that is pulled in on demand when its keywords match the request. You get a huge capability surface without paying for it on every turn.
-- **Autonomy with a conscience.** V10 can act on its own — including *finding its own bug-bounty targets on the open internet* — but every autonomous path passes through hard, code-enforced guardrails before anything happens to a real system.
+- **Breadth without bloat.** (Fleet) carries **159 specialized skills**, but loads only what a task needs. On boot it costs roughly **4.5k tokens**; every skill beyond that is pulled in on demand when its keywords match the request. You get a huge capability surface without paying for it on every turn.
+- **Autonomy with a conscience.** (Fleet) can act on its own — including *finding its own bug-bounty targets on the open internet* — but every autonomous path passes through hard, code-enforced guardrails before anything happens to a real system.
 - **Structure you can trust.** Every skill lives in exactly one place, every flow has a documented next step, and the whole system is described by three complementary maps (flow, folders, architecture). Nothing dead-ends.
 
-The agent is **harness-agnostic**: the skills are plain `SKILL.md`-format Markdown, so V10 runs on OpenClaw, Claude, the Hermes crypto runtime, or any agent host that can read a skill folder.
+The agent is **harness-agnostic**: the skills are plain `SKILL.md`-format Markdown, so (Fleet) runs on OpenClaw, Claude, the Hermes crypto runtime, or any agent host that can read a skill folder.
 
 ---
 
 > **Try it now (offline, 10 seconds):** `./demo.sh` runs the smart router, the Authorization Gate, one autonomous tick, and a hunt plan — live, with zero target contact. Or `python3 tools/selfcheck.py` for a full health report.
 
-## 2. The Problem V10 Solves
+## 2. The Problem (Fleet) Solves
 
 Most "do-everything" agents fail in one of two ways:
 
 1. **The monolith.** One giant prompt that tries to be good at everything and is great at nothing — expensive, unfocused, and impossible to extend.
 2. **The junk drawer.** Dozens of disconnected skill files with cryptic names, duplicated content, and no single flow — powerful on paper, unusable in practice.
 
-V10's predecessor (V7) leaned toward the junk drawer: skills named `sk0`, `m14`, `x1` with no hint of purpose, 21 dead/duplicate files, a split security surface, and 14 failing tests. The capability was there; the *system* was not.
+(Fleet)'s predecessor (V7) leaned toward the junk drawer: skills named `sk0`, `m14`, `x1` with no hint of purpose, 21 dead/duplicate files, a split security surface, and 14 failing tests. The capability was there; the *system* was not.
 
-**V10 fixes the system.** It keeps every ounce of capability, removes the mess, enforces the safety, and wires everything into one coherent machine — then documents it so clearly that a new operator can be productive in minutes.
+**(Fleet) fixes the system.** It keeps every ounce of capability, removes the mess, enforces the safety, and wires everything into one coherent machine — then documents it so clearly that a new operator can be productive in minutes.
 
 ---
 
-## 3. The Five Pillars of V10
+## 3. The Five Pillars of (Fleet)
 
 ### Pillar 1 — An Autonomous Engine That Actually Runs
 
-Conventional agents are **reactive**: they wait for you to hand them a target. V10's security engine is **proactive**: it prospects its own bug-bounty fields across the public internet, qualifies them, clears them through a legal gate, and produces an in-scope hunting plan — around the clock.
+Conventional agents are **reactive**: they wait for you to hand them a target. (Fleet)'s security engine is **proactive**: it prospects its own bug-bounty fields across the public internet, qualifies them, clears them through a legal gate, and produces an in-scope hunting plan — around the clock.
 
 Crucially, this is **not a Markdown diagram pretending to be a feature.** It is three real, stdlib-only Python tools backed by unit tests, plus a **smart router**, a **24/7 autopilot loop**, and a one-command **live demo**:
 
@@ -81,11 +81,11 @@ Autonomy without a hard boundary is reckless. Between *"the agent found a target
 - **HUMAN_CONFIRM** — anything ambiguous. The agent stops and asks a person. It never guesses.
 - **FAIL** — private, out-of-scope, or forbidden. The target is dropped and blacklisted.
 
-The default mode is `strict`: even a clean target requires human confirmation before any testing begins. "A website exists on the internet" is **not** consent. This single design choice is what makes V10's autonomy *safe* rather than *dangerous*.
+The default mode is `strict`: even a clean target requires human confirmation before any testing begins. "A website exists on the internet" is **not** consent. This single design choice is what makes (Fleet)'s autonomy *safe* rather than *dangerous*.
 
 ### Pillar 3 — Clean, Interconnected Structure
 
-V10's 159 skills live in **12 numbered category folders** (`00-core` through `11-team`). You can tell what a skill does from its name — `web3-ops`, `ctf-web-exploit`, `copywriting-mastery` — not a code like `sk43`.
+(Fleet)'s 159 skills live in **12 numbered category folders** (`00-core` through `11-team`). You can tell what a skill does from its name — `web3-ops`, `ctf-web-exploit`, `copywriting-mastery` — not a code like `sk43`.
 
 Security, the largest surface, is a **single unified domain** (`09-security/`, 109 skills) with no overlap or duplication. And the entire system is described by a **documentation trio**:
 
@@ -99,11 +99,11 @@ Every skill and phase ends with a **`→ next`** handoff, so you always know the
 
 ### Pillar 4 — A Smart, Granular Router
 
-The router in `AGENTS.md` scans your input, scores every skill by weighted keyword matches, and loads the single best fit (plus any supporting skill above 50% of the top score). What makes V10's router sharp is **granularity**: it distinguishes `idor` from `xss` from `jwt` from `graphql` — each security playbook is registered individually, not lumped into a generic "security" bucket. The right 800–1,500 tokens load; nothing else.
+The router in `AGENTS.md` scans your input, scores every skill by weighted keyword matches, and loads the single best fit (plus any supporting skill above 50% of the top score). What makes (Fleet)'s router sharp is **granularity**: it distinguishes `idor` from `xss` from `jwt` from `graphql` — each security playbook is registered individually, not lumped into a generic "security" bucket. The right 800–1,500 tokens load; nothing else.
 
 ### Pillar 5 — Guardrails That Are Enforced, Not Just Written
 
-In V10, safety rules are implemented in code, not merely described in prose:
+In (Fleet), safety rules are implemented in code, not merely described in prose:
 
 | Guardrail | Enforced by | What it protects |
 |-----------|-------------|------------------|
@@ -116,11 +116,11 @@ In V10, safety rules are implemented in code, not merely described in prose:
 
 ---
 
-## 4. What Makes V10 Different
+## 4. What Makes (Fleet) Different
 
 ### Versus a typical agent
 
-| Dimension | Typical agent | **SUPERAGENT V10** |
+| Dimension | Typical agent | **Fleet** |
 |-----------|---------------|--------------------|
 | Finding targets | Owner must supply a link | **Prospects its own bug-bounty fields 24/7** |
 | Autonomy | A concept or a document | **Runnable tools + 39 tests** |
@@ -133,13 +133,13 @@ In V10, safety rules are implemented in code, not merely described in prose:
 
 ### The headline difference
 
-Every other "autonomous" agent is really *semi*-autonomous: you must point it at a target. V10 closes that last gap — it **discovers and qualifies its own legitimate work** — while adding the one thing that makes such autonomy responsible: a **non-bypassable legal gate**. That combination, proven by a passing test suite, is what sets V10 apart.
+Every other "autonomous" agent is really *semi*-autonomous: you must point it at a target. (Fleet) closes that last gap — it **discovers and qualifies its own legitimate work** — while adding the one thing that makes such autonomy responsible: a **non-bypassable legal gate**. That combination, proven by a passing test suite, is what sets (Fleet) apart.
 
 ---
 
 ## 5. Capability Map — All 159 Skills
 
-V10 spans **50 general skills + 109 security skills = 159 total**, organized into 12 folders.
+(Fleet) spans **50 general skills + 109 security skills = 159 total**, organized into 12 folders.
 
 ### General domains (50 skills)
 
@@ -182,7 +182,7 @@ Plus supporting material scoped to the domain: `phases/`, `payloads/`, `checklis
 
 ## 6. The Autonomous Bug-Bounty Engine
 
-This is V10's flagship capability. The engine turns a continuous stream of public programs into qualified, in-scope hunting plans — safely.
+This is (Fleet)'s flagship capability. The engine turns a continuous stream of public programs into qualified, in-scope hunting plans — safely.
 
 ### The pipeline
 
@@ -213,7 +213,7 @@ This is V10's flagship capability. The engine turns a continuous stream of publi
 
 ## 7. Safety by Design
 
-V10 treats safety as an architectural property, not an afterthought. The default operating posture for all autonomy is:
+(Fleet) treats safety as an architectural property, not an afterthought. The default operating posture for all autonomy is:
 
 > **Discover automatically · Test only through the gate · Submit only by hand.**
 
@@ -225,7 +225,7 @@ Three enforcement layers stack:
 
 On-chain operations add a fourth layer: Level-0 treasury actions require a verified wallet signature (Rule R13, enforced by `team_auth.py`). And the entire skill set is fingerprinted in `SKILLS.lock`, so tampering is detected at boot.
 
-> ⚠️ SUPERAGENT V10 is for **authorized use only** — your own systems, labs you control, or programs that publicly invite testing. See `docs/USER.md` and `LICENSE`.
+> ⚠️ Fleet is for **authorized use only** — your own systems, labs you control, or programs that publicly invite testing. See `docs/USER.md` and `LICENSE`.
 
 ---
 
@@ -242,9 +242,9 @@ Keywords `H1`–`H10` dispatch into the Hermes runtime (`skills/hermes/`) for on
 
 ---
 
-## 9. From V7 to V10 — The Evolution
+## 9. From V7 to (Fleet) — The Evolution
 
-| Aspect | V7 | **V10** |
+| Aspect | V7 | **(Fleet)** |
 |--------|-----|---------|
 | Skill names | Cryptic codes (`sk0`, `m14`, `x1`) | **Descriptive** (`web3-ops`, `ctf-web-exploit`) |
 | Dead/duplicate files | 21 legacy files | **Removed** |
@@ -256,7 +256,7 @@ Keywords `H1`–`H10` dispatch into the Hermes runtime (`skills/hermes/`) for on
 | Test suite | 248 tests, **14 errors** | **458 tests, 0 errors** |
 | Router | Coarse | **Granular per skill** |
 
-V10 preserves 100% of V7's capability. It adds structure, safety, an autonomous engine, and clarity — and it ships green.
+(Fleet) preserves 100% of V7's capability. It adds structure, safety, an autonomous engine, and clarity — and it ships green.
 
 ---
 
@@ -290,4 +290,4 @@ V10 preserves 100% of V7's capability. It adds structure, safety, an autonomous 
 
 ---
 
-> **V10 in one sentence:** everything V7 could do, rebuilt into a clean, documented, test-backed system — plus an autonomous bug-bounty engine that finds its own work and a legal gate that keeps it honest.
+> **(Fleet) in one sentence:** everything V7 could do, rebuilt into a clean, documented, test-backed system — plus an autonomous bug-bounty engine that finds its own work and a legal gate that keeps it honest.

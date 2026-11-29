@@ -3,7 +3,7 @@ skill: chaining
 title: "Chaining Catalog"
 category: "Security · Bug-Hunt Core"
 load_when: "Phase 04, after any finding, to escalate impact."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Chaining Catalog

@@ -1,6 +1,6 @@
-# SUPERAGENT V10 IRONCLAW 🔥
+# Fleet Agent 🔥
 
-> 📖 **Baru di sini? Baca [`WHY-V10.md`](WHY-V10.md)** — intro, keunggulan, dan apa yang bikin V10 beda.
+> 📖 **Baru di sini? Baca [`WHY-(Fleet).md`](WHY-(Fleet).md)** — intro, keunggulan, dan apa yang bikin (Fleet) beda.
 
 > 🚀 **Setup & demo:** `./install.sh` then `./demo.sh` — see `RELEASE.md` for the full release & demo guide.
 >
@@ -11,30 +11,30 @@
 ## Quick Start
 
 ```bash
-unzip SUPERAGENT-V10.zip && cd SUPERAGENT-V10
+unzip Fleet.zip && cd Fleet
 ./install.sh          # checks Python, verifies integrity, runs 458 tests
 ./demo.sh             # live showcase (router, gate, autopilot, hunt-plan)
 ```
 
-Core needs only **Python 3.8+** (standard library). Optional crypto/web3 tools use `pip install` where flagged. New here? Read [`WHY-V10.md`](WHY-V10.md) → [`GUIDE.md`](GUIDE.md) → [`BUGBOUNTY-GUIDE.md`](BUGBOUNTY-GUIDE.md).
+Core needs only **Python 3.8+** (standard library). Optional crypto/web3 tools use `pip install` where flagged. New here? Read [`WHY-(Fleet).md`](WHY-(Fleet).md) → [`GUIDE.md`](GUIDE.md) → [`BUGBOUNTY-GUIDE.md`](BUGBOUNTY-GUIDE.md).
 
 ## CLI Commands
 
 ```bash
-superagent scan                    # Run revenue engine scan
-superagent auth <challenge> <sig> # Verify team auth signature
-superagent bridge status          # HermesBridge cross-chain status
-superagent treasury [daily|weekly|monthly]  # P&L cost ledger report
-superagent deploy-gateway         # Gateway manager deployment
-superagent dashboard [--serve PORT]  # Live web dashboard
-superagent eval <label>           # Agentic eval suite
-superagent watchdog tick          # Self-healing watchdog check
-superagent reflection cycle       # Self-improvement reflection
-superagent triage                 # Inbox notification triage
-superagent integrity verify       # Skill integrity checks
-superagent model list|add|remove  # LLM model registry
-superagent upgrade <zip> [--dry-run]  # Version upgrade
-superagent version                # Version + tool summary
+Fleet scan                    # Run revenue engine scan
+Fleet auth <challenge> <sig> # Verify team auth signature
+Fleet bridge status          # HermesBridge cross-chain status
+Fleet treasury [daily|weekly|monthly]  # P&L cost ledger report
+Fleet deploy-gateway         # Gateway manager deployment
+Fleet dashboard [--serve PORT]  # Live web dashboard
+Fleet eval <label>           # Agentic eval suite
+Fleet watchdog tick          # Self-healing watchdog check
+Fleet reflection cycle       # Self-improvement reflection
+Fleet triage                 # Inbox notification triage
+Fleet integrity verify       # Skill integrity checks
+Fleet model list|add|remove  # LLM model registry
+Fleet upgrade <zip> [--dry-run]  # Version upgrade
+Fleet version                # Version + tool summary
 ```
 
 ## Architecture

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 tools/payload_gen.py — Contextual payload generator (runnable)
-(V10 bug-bounty — pick a class, get payloads + encoding/WAF-bypass variants)
+((Fleet) bug-bounty — pick a class, get payloads + encoding/WAF-bypass variants)
 
 Generates starter payloads for a vulnerability class and optional encoded
 variants (url, double-url, html-entity, base64, unicode, case) to help defeat

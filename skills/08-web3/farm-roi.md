@@ -3,7 +3,7 @@ skill: farm-roi
 title: "Farming Portfolio & ROI Optimizer"
 category: "Web3 & Crypto"
 load_when: "ROI farming, portfolio airdrop, untung rugi farming, gas vs hasil, farm mana lanjut"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Farming Portfolio & ROI Optimizer

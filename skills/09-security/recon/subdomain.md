@@ -3,7 +3,7 @@ skill: subdomain
 title: "Subdomain Enumeration"
 category: "Security · Recon"
 load_when: "Phase 01 after OSINT, to expand surface."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Subdomain Enumeration

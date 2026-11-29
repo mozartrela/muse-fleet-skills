@@ -3,7 +3,7 @@ skill: security-audit
 title: "Security Audit & Review"
 category: "Security"
 load_when: "audit, vulnerability, exploit, scam check, security, review, safe, malicious"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Security Audit & Review

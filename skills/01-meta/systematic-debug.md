@@ -3,7 +3,7 @@ skill: systematic-debug
 title: "Systematic Debug & Auto-Debug"
 category: "Meta & Self-Improvement"
 load_when: "systematic debug, auto-debug, root cause, trace, stack trace, step through, isolate bug"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Systematic Debug & Auto-Debug

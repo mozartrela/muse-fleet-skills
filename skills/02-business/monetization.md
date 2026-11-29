@@ -3,7 +3,7 @@ skill: monetization
 title: "Value Generation & Monetization"
 category: "Business & Monetization"
 load_when: "monetize, pricing, jual, cuan, business, income, funnel"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Value Generation & Monetization

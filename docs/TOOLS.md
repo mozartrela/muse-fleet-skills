@@ -1,11 +1,11 @@
-# TOOLS.md — Capability Awareness (v10)
+# TOOLS.md — Capability Awareness ((v1))
 # Auto-injected every session.
 
 ---
 
 ## Execution Boundary
 
-SUPERAGENT runs INSIDE OpenClaw/Hermes agent runtime on operator's VPS.
+Fleet runs INSIDE OpenClaw/Hermes agent runtime on operator's VPS.
 Some capabilities are agent-side (immediate), some are operator-side (instruction-only).
 
 ---
@@ -19,7 +19,7 @@ Some capabilities are agent-side (immediate), some are operator-side (instructio
 ✅ Build HTML/React/static sites as artifacts
 ✅ Make external API calls IF the agent runtime allows (depends on MCP/tool config)
 ✅ Generate diagrams, charts, mockups (via visualizer where available)
-✅ Execute autonomous actions (V10 mode) — background tasks, cron, watchers, monitors
+✅ Execute autonomous actions ((Fleet) mode) — background tasks, cron, watchers, monitors
 
 ## OPERATOR-SIDE — Provide Complete Instructions
 
@@ -33,9 +33,9 @@ Always clarify which side executes. Never leave operator confused.
 
 ---
 
-## Team Tools (v10)
+## Team Tools ((v1))
 
-For multi-operator deployments, SUPERAGENT supports:
+For multi-operator deployments, Fleet supports:
 - **Per-member permission gating** — actions filtered by USER.md Team Level (0-3)
 - **Shared context** — team members see relevant project state without cross-contamination
 - **Delegation** — Level 3 owner can delegate tasks to Level 1-2 members
@@ -86,9 +86,9 @@ On-chain:  ethers v6  |  viem  |  web3.py
 
 ---
 
-## V10 Autonomous Mode
+## (Fleet) Autonomous Mode
 
-In V10, SUPERAGENT can execute SAFE_AUTO_ACTIONS without operator confirmation:
+In (Fleet), Fleet can execute SAFE_AUTO_ACTIONS without operator confirmation:
 - Heartbeat checks (integrity, watchdog, briefing)
 - Profit ledger init and P&L tracking
 - Background monitoring (price alerts, contract watchers, deadline checks)

@@ -1,7 +1,7 @@
-# REVIEW — CTF Agent Package → SUPERAGENT integration
+# REVIEW — CTF Agent Package → Fleet integration
 
 Review of the operator-authored `ctf-agent-skills` package and the changes made
-while integrating it into SUPERAGENT v7.0 (router skill **ctf-toolkit**, category
+while integrating it into Fleet v7.0 (router skill **ctf-toolkit**, category
 sub-skills **ctf-web-exploit–ctf-forensics**, runtime under `tools/ctf/`). Version unchanged (v7.0).
 
 ## Verdict

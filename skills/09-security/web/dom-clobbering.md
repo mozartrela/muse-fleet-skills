@@ -3,7 +3,7 @@ skill: dom-clobbering
 title: "DOM Clobbering"
 category: "Security · Web"
 load_when: "dom clobbering, clobbering, named element, html injection, getElementById override, window property override"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

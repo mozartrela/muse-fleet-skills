@@ -3,7 +3,7 @@ skill: offensive-redteam
 title: "Offensive Security & Red-Team Ops"
 category: "Security"
 load_when: "red team, pentest, offensive, exploit dev, post-exploit, C2, payload, phishing campaign, adversary"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Offensive Security & Red-Team Ops
@@ -54,7 +54,7 @@ EDR bypass, living off the land, LOLBAS, misconfiguration scan
 
 ## OVERVIEW
 
-offensive-redteam is the offensive security and red-team operations module for SUPERAGENT V10.
+offensive-redteam is the offensive security and red-team operations module for Fleet.
 It covers the full exploit development lifecycle, C2 infrastructure patterns,
 post-exploitation techniques, payload generation, OPSEC best practices,
 MITRE ATT&CK mapping, red-team infrastructure deployment, and phishing
@@ -722,4 +722,4 @@ offensive_security:
 
 ## VERSION
 
-1.0.0 — 2026-07-08 — Initial release for SUPERAGENT V10
+1.0.0 — 2026-07-08 — Initial release for Fleet

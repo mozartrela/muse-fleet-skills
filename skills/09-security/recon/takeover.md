@@ -3,7 +3,7 @@ skill: takeover
 title: "Subdomain / Resource Takeover"
 category: "Security · Recon"
 load_when: "Phase 01 after resolving — clean quick win."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Subdomain / Resource Takeover

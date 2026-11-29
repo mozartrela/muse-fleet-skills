@@ -1,6 +1,6 @@
 # 📦 MANIFEST — Complete File Inventory
 
-Every file in SUPERAGENT V10, grouped by location, with what each does. Generated to match the shipped pack.
+Every file in Fleet, grouped by location, with what each does. Generated to match the shipped pack.
 
 **Totals:** ~400 files · 159 skills · 77 tools · 41 test files · 458 tests.
 
@@ -16,15 +16,15 @@ Every file in SUPERAGENT V10, grouped by location, with what each does. Generate
 | `GUIDE.md` | Complete user guide — usage, prompting, features, updating, troubleshooting, FAQ. |
 | `FLOWMAP.md` | Global flow graph — how boot, modes, security engine, and guardrails connect. |
 | `IDENTITY.md` | Voice, speed tiers (fast/standard/deep), character modes. |
-| `INDEX.md` | Full file index + the V7→V10 rename map. |
+| `INDEX.md` | Full file index + the V7→(Fleet) rename map. |
 | `LICENSE` | License. |
 | `README.md` | Overview + quickstart. |
-| `RELEASE.md` | Release & demo playbook — how to show V10 off in 3 minutes. |
+| `RELEASE.md` | Release & demo playbook — how to show (Fleet) off in 3 minutes. |
 | `SKILL.md` | Entry-point manifest — a harness loads this first; points to the router/registry. |
 | `SKILLS.lock` | SHA-256 integrity manifest, verified at boot. |
 | `SOUL.md` | Execution doctrine, engineering-first persona, named safeguards. |
 | `STRUCTURE.md` | Folder map of the whole pack. |
-| `WHY-V10.md` | The complete guide — intro, 5 pillars, what makes V10 different, capability map (read first). |
+| `WHY-(Fleet).md` | The complete guide — intro, 5 pillars, what makes (Fleet) different, capability map (read first). |
 | `__init__.py` | Python package marker. |
 | `demo.sh` | One-command live showcase: router + gate + autopilot + hunt-plan (offline). |
 | `install.sh` | One-command local setup: checks Python, verifies health, runs the test suite. |
@@ -92,7 +92,7 @@ Plus domain support: `phases/` (00-scope→10-learn) · `payloads/` · `checklis
 | File | Purpose |
 |------|---------|
 | `docs/ARCHITECTURE.md` | Full design reference — layers, security domain, guardrails. |
-| `docs/CHANGELOG.md` | Version history & the V7→V10 evolution. |
+| `docs/CHANGELOG.md` | Version history & the V7→(Fleet) evolution. |
 | `docs/CONTRIBUTORS.md` | Credits. |
 | `docs/DEPLOY.md` | VPS deployment guide. |
 | `docs/HEARTBEAT.md` | Session continuity + autonomous scan order. |

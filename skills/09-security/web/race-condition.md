@@ -3,7 +3,7 @@ skill: race-condition
 title: "Race Conditions"
 category: "Security · Web Exploitation"
 load_when: "Any limited/idempotency-sensitive action (redeem/withdraw/vote/coupon)."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Race Conditions

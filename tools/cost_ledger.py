@@ -7,7 +7,7 @@ nilai USD on-chain (dari governor), dan API call (dari revenue_engine). Tujuanny
 observability terpusat — dashboard.py / explain.py tinggal baca dari sini.
 
 Desain:
-- SQLite tunggal (default ~/.superagent/ledger.db) → tahan restart, zero-dep.
+- SQLite tunggal (default ~/.Fleet/ledger.db) → tahan restart, zero-dep.
 - record_tokens / record_onchain / record_api → 3 jenis entri, satu tabel.
 - summary(window) → agregasi per kind + per provider/chain, plus estimasi USD.
 - Harga token TIDAK dihitung di sini: caller kasih usd_cost (pakai tarif provider
@@ -28,10 +28,10 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Optional
 
-DEFAULT_DB = Path(os.environ.get("SUPERAGENT_LEDGER_DB", "~/.superagent/ledger.db")).expanduser()
+DEFAULT_DB = Path(os.environ.get("Fleet_LEDGER_DB", "~/.Fleet/ledger.db")).expanduser()
 
 # Estimasi USD per 1k token (input+output digabung). Operator override via env JSON:
-#   SUPERAGENT_PRICE_PER_1K='{"claude":0.009,"gpt-4o":0.005}'
+#   Fleet_PRICE_PER_1K='{"claude":0.009,"gpt-4o":0.005}'
 _DEFAULT_PRICE_PER_1K = {
     "claude": 0.009,
     "kimi": 0.0015,
@@ -42,7 +42,7 @@ _DEFAULT_PRICE_PER_1K = {
 
 
 def _load_price_map() -> dict:
-    raw = os.environ.get("SUPERAGENT_PRICE_PER_1K")
+    raw = os.environ.get("Fleet_PRICE_PER_1K")
     if raw:
         try:
             return {**_DEFAULT_PRICE_PER_1K, **json.loads(raw)}

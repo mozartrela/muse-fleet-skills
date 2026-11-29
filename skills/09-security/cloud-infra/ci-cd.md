@@ -3,7 +3,7 @@ skill: ci-cd
 title: "CI/CD & Supply Chain"
 category: "Security · Cloud/Infra"
 load_when: "Public repos, build configs, package manifests."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # CI/CD & Supply Chain

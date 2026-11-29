@@ -3,7 +3,7 @@ skill: client-side-path-traversal
 title: "Client-Side Path Traversal (CSPT)"
 category: "Security · Web"
 load_when: "client side path traversal, cspt, frontend path traversal, api path manipulation, fetch path traversal, ../ in api call"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

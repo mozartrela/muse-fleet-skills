@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 tools/scope_parser.py — Program scope parser & target validator (runnable)
-(V10 bug-bounty — never test an out-of-scope target by accident)
+((Fleet) bug-bounty — never test an out-of-scope target by accident)
 
 Parses a bug-bounty program's in-scope / out-of-scope lists (wildcards like
 *.example.com supported) and tells you whether a given target is IN, OUT, or

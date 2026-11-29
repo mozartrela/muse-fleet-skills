@@ -3,7 +3,7 @@ skill: csrf
 title: "CSRF"
 category: "Security · Web Exploitation"
 load_when: "Cookie-authed state-changing request without strong anti-CSRF."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # CSRF

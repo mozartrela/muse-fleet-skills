@@ -1,12 +1,12 @@
 # tools/ctf — Autonomous CTF Swarm (whitehat)
 
-Full-auto CTF-solving framework wired into SUPERAGENT. The router skill is
+Full-auto CTF-solving framework wired into Fleet. The router skill is
 **ctf-toolkit** (CTF/whitehat); the category playbooks are **ctf-web-exploit · ctf-pwn · ctf-reverse · ctf-crypto · ctf-forensics · ctf-llm-redteam**
 (web · pwn · rev · crypto · forensics). This directory holds the executable
 runtime + the safety/utility helpers those skills call.
 
 > Original package authored by the original author; integrated into
-> SUPERAGENT v4.2 (paths rewired, consensus + flag-validator fixes,
+> Fleet v4.2 (paths rewired, consensus + flag-validator fixes,
 > gmpy2-optional, offline test suite added). See `REVIEW.md` at repo root.
 
 ## Layout
@@ -52,7 +52,7 @@ python3 run.py approve    # submit all HITL-queued flags (operator action)
 - **Sandboxed** — challenge binaries run only inside the Docker container, default `--network none`.
 - **Verified flags** — `flag_validator.py` requires a full format match and rejects placeholders; flags are scraped from target output, never invented.
 - **HITL by default** — `HITL_SUBMIT=true` queues flags for operator approval. Unattended auto-submit requires `AUTO_SUBMIT_CONSENSUS` independent workers to agree.
-- Aligns with SUPERAGENT ctf-toolkit R9 gate: foreign / out-of-scope targets are held pending operator authorization.
+- Aligns with Fleet ctf-toolkit R9 gate: foreign / out-of-scope targets are held pending operator authorization.
 
 ## Offline tests
 `tools/tests/test_ctf_swarm.py` covers scope_guard, flag_validator, and rsa_attacks

@@ -3,7 +3,7 @@ skill: xxe
 title: "XXE"
 category: "Security · Web Exploitation"
 load_when: "Any XML intake — SOAP, SAML, SVG, DOCX/XLSX, RSS, config import."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # XXE

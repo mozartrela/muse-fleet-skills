@@ -3,7 +3,7 @@ skill: team-orchestration
 title: "Team Orchestration & Multi-User Ops"
 category: "Team & Collaboration"
 load_when: "team, tim, orchestration, orkestrasi, multi-user, multi-client, multi-operator, delegasi"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Team Orchestration & Multi-User Ops
@@ -28,13 +28,13 @@ billing attribution, atribusi billing, operator group, grup operator
 
 ## OVERVIEW
 
-team-orchestration governs multi-user team orchestration within SUPERAGENT. It manages a tiered
+team-orchestration governs multi-user team orchestration within Fleet. It manages a tiered
 access hierarchy (Level 0–3), task assignment and routing across multiple human
 operators, billing attribution per client/operator, conflict detection between
 concurrent sessions, and a unified client dashboard.
 
 Unlike single-operator workflows (default skill-registry–community-intel), team-orchestration activates when >1 human
-operator shares the SUPERAGENT runtime or when a single operator manages multiple
+operator shares the Fleet runtime or when a single operator manages multiple
 clients with segregated contexts.
 
 ---
@@ -381,4 +381,4 @@ team:
 
 ## VERSION
 
-1.0.0 — 2026-07-08 — Initial release for SUPERAGENT V10
+1.0.0 — 2026-07-08 — Initial release for Fleet

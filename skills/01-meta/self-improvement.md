@@ -3,7 +3,7 @@ skill: self-improvement
 title: "Self-Improvement & Autonomous Fix"
 category: "Meta & Self-Improvement"
 load_when: "self-improvement, self-fix, auto-improve, auto-patch, upgrade diri, perbaiki sendiri"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Self-Improvement & Autonomous Fix

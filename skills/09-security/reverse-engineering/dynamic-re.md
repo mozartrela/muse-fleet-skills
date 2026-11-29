@@ -3,7 +3,7 @@ skill: dynamic-re
 title: "Dynamic RE"
 category: "Security · Reverse Engineering"
 load_when: "When static is ambiguous or a runtime check must be defeated."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Dynamic RE

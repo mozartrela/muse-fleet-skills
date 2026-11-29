@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-tools/selfcheck.py — SUPERAGENT health check ("doctor")
-(V10 — one command to prove the whole system is intact)
+tools/selfcheck.py — Fleet health check ("doctor")
+((Fleet) — one command to prove the whole system is intact)
 
 Runs a battery of checks and prints a clean report:
   * counts   — skills, tools, tests, category folders
@@ -121,7 +121,7 @@ def check_docs_counts():
     }
     # a stale number is any 2-3 digit count sitting next to skill/tool wording
     # that is NOT one of the valid current numbers.
-    docs = ["README.md", "GUIDE.md", "WHY-V10.md", "BUGBOUNTY-GUIDE.md",
+    docs = ["README.md", "GUIDE.md", "WHY-(Fleet).md", "BUGBOUNTY-GUIDE.md",
             "RELEASE.md", "STRUCTURE.md", "SKILL.md", "INDEX.md",
             "docs/MANIFEST.md", "docs/ARCHITECTURE.md"]
     stale = []
@@ -192,7 +192,7 @@ def main(argv):
         return 0 if report["healthy"] else 1
 
     c = report["counts"]
-    print("🩺  SUPERAGENT V10 — Health Check")
+    print("🩺  Fleet — Health Check")
     print("─" * 44)
     print(f"  skills      : {c['skills_total']}  ({c['skills_general']} general + {c['skills_security']} security)")
     print(f"  tools       : {c['tools']}")

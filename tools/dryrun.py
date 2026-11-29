@@ -15,7 +15,7 @@ Cara pakai di engine:
     # ... broadcast asli ...
 
 Aktivasi:
-    - env SUPERAGENT_DRY_RUN=1
+    - env Fleet_DRY_RUN=1
     - atau context manager: `with dry_run(): ...`
     - atau set_dry_run(True)
 
@@ -29,13 +29,13 @@ import os
 from contextlib import contextmanager
 from dataclasses import dataclass, field
 
-_DRY = contextvars.ContextVar("superagent_dry_run", default=None)
+_DRY = contextvars.ContextVar("Fleet_dry_run", default=None)
 # Buffer rencana per-run (di-share via list di contextvar biar thread pool ngumpul ke satu tempat)
-_PLAN = contextvars.ContextVar("superagent_dry_plan", default=None)
+_PLAN = contextvars.ContextVar("Fleet_dry_plan", default=None)
 
 
 def _env_default() -> bool:
-    return os.environ.get("SUPERAGENT_DRY_RUN", "0") not in ("0", "", "false", "False")
+    return os.environ.get("Fleet_DRY_RUN", "0") not in ("0", "", "false", "False")
 
 
 def is_dry_run() -> bool:

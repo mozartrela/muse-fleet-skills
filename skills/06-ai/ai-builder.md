@@ -3,7 +3,7 @@ skill: ai-builder
 title: "Inference Systems & AI Builder"
 category: "AI & Inference"
 load_when: "LLM, prompt, claude API, openrouter, add model, AI, agent, model, GPT"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Inference Systems & AI Builder
@@ -120,7 +120,7 @@ async function inferOR(model, spec, input, history = [], opts = {}) {
     headers: {
       'Content-Type': 'application/json',
       'Authorization': `Bearer ${process.env.OPENROUTER_API_KEY}`,
-      'X-Title': 'SUPERAGENT',
+      'X-Title': 'Fleet',
     },
     body: JSON.stringify({
       model,

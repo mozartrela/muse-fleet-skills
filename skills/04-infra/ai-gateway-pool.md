@@ -3,7 +3,7 @@ skill: ai-gateway-pool
 title: "Multi-Provider AI Gateway & Proxy Pool"
 category: "Infrastructure & AI Gateway"
 load_when: "proxy, gateway, Cloudflare, Workers AI, model pool, load balancer, account rotation, neuron, cf-proxy, LLM routing, multi-provider, AI gateway, model fallback, free LLM, Workers AI gateway, reverse proxy AI"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Multi-Provider AI Gateway & Proxy Pool
@@ -21,7 +21,7 @@ ai-gateway-pool builds, deploys, and manages a **multi-provider AI gateway** —
 5. **React dashboard** — pool health, neuron usage, cost tracking, request logs
 6. **Zero-cost operation** — designed to run on free tiers only, maximizing $0 spend
 7. **Drop-in OpenAI SDK compatible** — any code using OpenAI SDK works by changing base_url
-8. **Integrated with SUPERAGENT V10** — feeds into ai-builder (Inference Systems) provider cascade
+8. **Integrated with Fleet** — feeds into ai-builder (Inference Systems) provider cascade
 
 ### Why This Matters
 
@@ -42,7 +42,7 @@ Result:   Virtually unlimited free AI inference for bots, agents, and apps.
 
 ```
                     ┌─────────────────────────────────┐
-                    │      SUPERAGENT V10 (ai-gateway-pool)        │
+                    │      Fleet (ai-gateway-pool)        │
                     │   Multi-Provider AI Gateway      │
                     └─────────────┬───────────────────┘
                                   │
@@ -85,8 +85,8 @@ Result:   Virtually unlimited free AI inference for bots, agents, and apps.
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/your-org/superagent-gateway.git
-cd superagent-gateway
+git clone https://github.com/your-org/Fleet-gateway.git
+cd Fleet-gateway
 npm install
 npm run build  # Builds React dashboard
 
@@ -228,7 +228,7 @@ Tabs:
 └── Config — Provider management, add/remove accounts
 ```
 
-### Phase 7: SUPERAGENT V10 Integration
+### Phase 7: Fleet Integration
 
 The gateway integrates with ai-builder (Inference Systems):
 
@@ -330,7 +330,7 @@ backup: DB replication, config sync
 | Model routing | Single provider | Multi-provider with fallback chain |
 | Account import | 9router DB only | Multiple sources (JSON, CSV, DB, manual) |
 | Neuron tracking | CF neurons only | Provider-agnostic budget tracking |
-| SUPERAGENT V10 | Not integrated | Full ai-builder/model_registry integration |
+| Fleet | Not integrated | Full ai-builder/model_registry integration |
 | Dashboard | Basic (Accounts/Models/Logs) | Extended (Routing/Cost/Config tabs) |
 | Deployment | Manual npm | PM2/systemd/Docker with auto-restart |
 | Auth | Bearer token | Bearer + per-key rate limiting + IP allowlist |
@@ -340,10 +340,10 @@ backup: DB replication, config sync
 
 ---
 
-## Quick Start for SUPERAGENT V10
+## Quick Start for Fleet
 
 ```bash
-# Deploy from SUPERAGENT
+# Deploy from Fleet
 # ai-gateway-pool auto-handles: clone, configure, deploy, integrate
 
 # 1. Deploy gateway

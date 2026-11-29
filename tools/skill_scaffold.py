@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
 tools/skill_scaffold.py — Generate a new skill, fully wired (runnable)
-(V10 — makes the pack extensible: friends can add their own skills in one command)
+((Fleet) — makes the pack extensible: friends can add their own skills in one command)
 
-Creates a new skill with the correct V10 frontmatter, drops it in the right
+Creates a new skill with the correct (Fleet) frontmatter, drops it in the right
 category folder, and tells you exactly how to register it in the router and
 registry. Use --apply to also auto-insert the router keyword row and the
 registry line (otherwise it prints what to add — dry-run by default).
@@ -38,7 +38,7 @@ skill: {name}
 title: "{title}"
 category: "{category_label}"
 load_when: "{keywords}"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # {title}
@@ -123,7 +123,7 @@ def apply_registry(name, title, keywords):
 
 
 def main(argv):
-    ap = argparse.ArgumentParser(description="Scaffold a new SUPERAGENT skill.")
+    ap = argparse.ArgumentParser(description="Scaffold a new Fleet skill.")
     ap.add_argument("--name", required=True, help="slug, e.g. seo-growth")
     ap.add_argument("--category", required=True, choices=VALID_CATEGORIES)
     ap.add_argument("--title", default="", help='e.g. "SEO & Organic Growth"')

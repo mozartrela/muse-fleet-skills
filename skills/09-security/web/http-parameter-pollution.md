@@ -3,7 +3,7 @@ skill: http-parameter-pollution
 title: "HTTP Parameter Pollution (HPP)"
 category: "Security · Web"
 load_when: "http parameter pollution, hpp, duplicate parameter, parameter pollution, array parameter, waf bypass hpp"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

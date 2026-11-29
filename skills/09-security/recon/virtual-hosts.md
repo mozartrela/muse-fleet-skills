@@ -3,7 +3,7 @@ skill: virtual-hosts
 title: "Virtual Host Discovery & Routing Abuse"
 category: "Security · Recon"
 load_when: "virtual host, vhost, vhost fuzzing, host header routing, hidden vhost, internal vhost, host header bypass"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

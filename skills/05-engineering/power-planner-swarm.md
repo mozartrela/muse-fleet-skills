@@ -3,7 +3,7 @@ skill: power-planner-swarm
 title: "Power Pack: Planner/Swarm/Automation"
 category: "Engineering"
 load_when: "rencanain, workflow, otomatis kalau, backtest, dashboard, swarm, voice mode"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Power Pack: Planner/Swarm/Automation

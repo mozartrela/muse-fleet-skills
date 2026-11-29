@@ -3,7 +3,7 @@ skill: static-re
 title: "Static RE"
 category: "Security · Reverse Engineering"
 load_when: "After triage, to map logic & sinks without running."
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 # Static RE

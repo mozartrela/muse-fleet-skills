@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-tools/team_auth.py — Cryptographic Team Authentication (SUPERAGENT V10)
+tools/team_auth.py — Cryptographic Team Authentication (Fleet)
 ═══════════════════════════════════════════════════════════════════════
 
 Real cryptographic enforcement (not prompt-level) for the Level 0–3
@@ -30,7 +30,7 @@ Safety:
   The Spend Governor (governor.py) calls into this module for
   pre-flight authorization and is NOT bypassed by auto_confirm.
 
-Author: SUPERAGENT 4.2 IRONCLAW
+Author: Fleet 4.2 Fleet Agent
 Version: 1.0.0
 Date: 2026-07-08
 """
@@ -54,7 +54,7 @@ LEVEL_OBSERVER   = 3
 LEVEL_NAMES = {0: "Sovereign", 1: "Commander", 2: "Operator", 3: "Observer"}
 
 # ─── Challenge format ───
-CHALLENGE_PREFIX = "SUPERAGENT-V7-AUTH"
+CHALLENGE_PREFIX = "Fleet-V7-AUTH"
 CHALLENGE_TTL_SECONDS = 300  # 5-minute expiry
 
 # Treasury operation types that REQUIRE Level 0 fresh signature
@@ -525,7 +525,7 @@ def _recover_address(message: str, signature: str) -> Optional[str]:
 
 class TeamAuth:
     """
-    Cryptographic team authentication for SUPERAGENT V10.
+    Cryptographic team authentication for Fleet.
 
     Enforces the Level 0–3 hierarchy with real Ethereum wallet
     signature verification (SIWE/EIP-712 pattern). Not prompt-level
@@ -686,10 +686,10 @@ class TeamAuth:
         Generate a unique authentication challenge.
 
         The challenge follows the format:
-          SUPERAGENT-V7-AUTH:{timestamp}:{nonce}
+          Fleet-V7-AUTH:{timestamp}:{nonce}
 
         For treasury operations, additional context is embedded:
-          SUPERAGENT-V7-AUTH:{timestamp}:{nonce}:{scope}
+          Fleet-V7-AUTH:{timestamp}:{nonce}:{scope}
 
         The user signs this message with their Ethereum wallet using
         personal_sign (EIP-191).

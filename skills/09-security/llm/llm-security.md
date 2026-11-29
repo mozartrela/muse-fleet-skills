@@ -3,7 +3,7 @@ skill: llm-security
 title: "LLM Application Security (Prompt Injection & AI App Testing)"
 category: "Security · LLM/AI"
 load_when: "prompt injection, llm security, jailbreak, ai app pentest, rag poisoning, system prompt leak, indirect injection, OWASP LLM, agent tool abuse, data exfiltration llm, model dos"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

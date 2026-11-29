@@ -3,7 +3,7 @@ skill: ldap-xpath-injection
 title: "LDAP & XPath Injection"
 category: "Security · Web"
 load_when: "ldap injection, xpath injection, directory injection, ldap filter, xpath query, xpath auth bypass, ldap auth bypass"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

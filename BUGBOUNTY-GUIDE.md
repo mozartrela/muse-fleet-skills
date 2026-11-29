@@ -1,6 +1,6 @@
-# 🛡️ SUPERAGENT V10 — Bug Bounty Guide (Full Walkthrough)
+# 🛡️ Fleet — Bug Bounty Guide (Full Walkthrough)
 
-> The complete, hands-on guide to bug-bounty hunting with SUPERAGENT V10 — from "I have no target" to "I submitted a paid report." Every one of the **108 security playbooks**, the autonomous engine, the phases, payloads, checklists, and reporting — explained and tied together.
+> The complete, hands-on guide to bug-bounty hunting with Fleet — from "I have no target" to "I submitted a paid report." Every one of the **108 security playbooks**, the autonomous engine, the phases, payloads, checklists, and reporting — explained and tied together.
 >
 > This is the deep-dive companion to `GUIDE.md`. If you only read one security doc, read this.
 
@@ -27,7 +27,7 @@
 
 ## 1. The big picture
 
-SUPERAGENT's bug-bounty capability lives in **one place**: `skills/09-security/`. It has three layers that work together:
+Fleet's bug-bounty capability lives in **one place**: `skills/09-security/`. It has three layers that work together:
 
 ```
 ┌───────────────────────────────────────────────────────────────┐
@@ -103,7 +103,7 @@ Each phase file (`09-security/phases/NN-*.md`) tells the agent exactly what to d
 
 ## 4. Mode A — Autonomous: let it find & plan targets
 
-This is V10's signature. The agent sources its own public programs and plans the work — safely.
+This is (Fleet)'s signature. The agent sources its own public programs and plans the work — safely.
 
 ### Run one autonomous tick (safe, offline demo)
 ```bash
@@ -423,4 +423,4 @@ Copy, adapt, use. Always state that the target is authorized/in-scope.
 - ✅ Reports are prepared; **you** submit, by hand.
 - ✅ When unsure → the answer is *stop and confirm*, never *proceed*.
 
-> **Where to go next:** `WHY-V10.md` (the why) · `GUIDE.md` (general usage) · `FLOWMAP.md` (how it all connects) · `skills/09-security/README.md` (the domain index) · `skills/09-security/FLOWMAP.md` (the security flow graph).
+> **Where to go next:** `WHY-(Fleet).md` (the why) · `GUIDE.md` (general usage) · `FLOWMAP.md` (how it all connects) · `skills/09-security/README.md` (the domain index) · `skills/09-security/FLOWMAP.md` (the security flow graph).

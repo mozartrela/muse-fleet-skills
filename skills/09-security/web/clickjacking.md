@@ -3,7 +3,7 @@ skill: clickjacking
 title: "Clickjacking / UI Redress"
 category: "Security · Web"
 load_when: "clickjacking, ui redress, iframe, x-frame-options, frame-busting, csp frame-ancestors, drag-drop"
-pack: SUPERAGENT V10
+pack: Fleet
 bughunt: true
 ---
 

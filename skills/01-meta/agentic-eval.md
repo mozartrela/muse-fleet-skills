@@ -3,7 +3,7 @@ skill: agentic-eval
 title: "Agentic Eval & Self-Critique"
 category: "Meta & Self-Improvement"
 load_when: "eval, evaluation, critique, self-critique, review output, critique response, audit jawaban"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Agentic Eval & Self-Critique

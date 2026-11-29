@@ -3,12 +3,12 @@ skill: bug-bounty-autonomy
 title: "Autonomous Bug-Bounty Hunter (24/7 self-sourcing)"
 category: "Security"
 load_when: "bug bounty, bounty hunting, VDP, program discovery, cari ladang bug, security.txt, auto hunt, hunt 24/7, authorization gate, scope guard, autonomous hunting, responsible disclosure"
-pack: SUPERAGENT V10
+pack: Fleet
 ---
 
 # Autonomous Bug-Bounty Hunter (24/7)
 
-A self-driving bug-bounty operator. Unlike a conventional agent that waits for the owner to supply a target, this skill lets SUPERAGENT **prospect its own public bug-bounty fields on the internet, around the clock** — discover → qualify → gate → hunt → validate → report → learn — forever.
+A self-driving bug-bounty operator. Unlike a conventional agent that waits for the owner to supply a target, this skill lets Fleet **prospect its own public bug-bounty fields on the internet, around the clock** — discover → qualify → gate → hunt → validate → report → learn — forever.
 
 > ⚠️ **Authorized testing only.** The engine only queues *publicly listed* programs / VDPs / `security.txt` invitations, and a hard **Authorization Gate** sits between discovery and any testing. See `authorization-gate.md`. Everything before the gate is passive (search + read public policy text); everything after it is governed by the Spend Governor, scope-guard, and operator policy.
 
@@ -30,7 +30,7 @@ REPORT → DISCLOSE → LEARN ────────────────�
 | Memory & dedupe | `memory-dedupe.md` | `memory/` JSONL |
 | Safety killswitch | `safety-killswitch.md` | Spend Governor + scope-guard |
 
-## How it plugs into SUPERAGENT
+## How it plugs into Fleet
 
 - **Autonomous trigger:** register row *"Bounty queue low → discover + qualify new fields"* (🟢 Cruise) and *"Qualified field passes gate → run hunt pipeline"* (🟡 Hunter) in AGENTS.md triggers table.
 - **Hunting engine:** delegates per-class work to the existing security skills — `security-audit`, `ctf-web-exploit`, `ctf-pwn`, `ctf-reverse`, `offensive-redteam`, plus `api-integration` (httpx/requests, in-scope only).
